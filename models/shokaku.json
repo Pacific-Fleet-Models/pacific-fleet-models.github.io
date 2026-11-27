@@ -1,0 +1,674 @@
+{
+	"aabb": [
+		-15.5,
+		-8.9,
+		-128.75,
+		31.837344631162487,
+		38.8,
+		257.53
+	],
+	"catalog": "ship_models",
+	"id": "shokaku",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Shokaku",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.18,
+				"barrels": 2
+			},
+			"name": "T0",
+			"origin": [
+				-13.0,
+				11.5,
+				-92.7
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.18,
+				"barrels": 2
+			},
+			"name": "T1",
+			"origin": [
+				-13.0,
+				11.5,
+				-82.4
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.18,
+				"barrels": 2
+			},
+			"name": "T2",
+			"origin": [
+				-13.0,
+				11.5,
+				77.25000000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.18,
+				"barrels": 2
+			},
+			"name": "T3",
+			"origin": [
+				-13.0,
+				11.5,
+				87.55
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.18,
+				"barrels": 2
+			},
+			"name": "T4",
+			"origin": [
+				13.0,
+				11.5,
+				-92.7
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.18,
+				"barrels": 2
+			},
+			"name": "T5",
+			"origin": [
+				13.0,
+				11.5,
+				-82.4
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.18,
+				"barrels": 2
+			},
+			"name": "T6",
+			"origin": [
+				13.0,
+				11.5,
+				77.25000000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.18,
+				"barrels": 2
+			},
+			"name": "T7",
+			"origin": [
+				13.0,
+				11.5,
+				87.55
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "shokaku_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/Guns",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:shokaku"
+}

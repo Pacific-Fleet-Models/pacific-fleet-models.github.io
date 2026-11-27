@@ -1,0 +1,5327 @@
+{
+	"aabb": [
+		-20.75,
+		-11.348020334207577,
+		-131.5,
+		41.5,
+		54.94802033420758,
+		263.03
+	],
+	"catalog": "hull_variant_models",
+	"id": "yamato_1945",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Yamato1945",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 17.3266,
+				"barrel_r": 0.62,
+				"barrels": 3
+			},
+			"name": "T0",
+			"origin": [
+				0.0,
+				7.478235294117647,
+				-52.337
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.1,
+				-4.383532114630904
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 17.3266,
+				"barrel_r": 0.62,
+				"barrels": 3
+			},
+			"name": "T1",
+			"origin": [
+				0.0,
+				11.061176470588235,
+				-29.455999999999996
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.1,
+				-4.383532114630904
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 7.888399999999999,
+				"barrel_r": 0.24,
+				"barrels": 3
+			},
+			"name": "T2",
+			"origin": [
+				0.0,
+				16.245941176470588,
+				-9.0209
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.4,
+				-2.041709623134524
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 7.888399999999999,
+				"barrel_r": 0.24,
+				"barrels": 3
+			},
+			"name": "T3",
+			"origin": [
+				0.0,
+				12.40313725490196,
+				48.39200000000002
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret2_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret2_guns",
+			"name": "Guns",
+			"origin": [
+				-2.5003731547600435e-16,
+				1.4,
+				2.041709623134524
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 17.3266,
+				"barrel_r": 0.62,
+				"barrels": 3
+			},
+			"name": "T4",
+			"origin": [
+				0.0,
+				7.6,
+				62.330999999999996
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret3_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret3_guns",
+			"name": "Guns",
+			"origin": [
+				-5.3682785731423645e-16,
+				2.1,
+				4.383532114630904
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T5",
+			"origin": [
+				-8.8,
+				14.777450980392157,
+				11.703499999999996
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T6",
+			"origin": [
+				-8.8,
+				14.777450980392157,
+				23.538500000000006
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T7",
+			"origin": [
+				-8.8,
+				14.777450980392157,
+				31.823
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret5_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret5_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T8",
+			"origin": [
+				-13.0,
+				10.477450980392158,
+				7.495499999999992
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret6_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T8",
+			"path": "Turrets/T8/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret6_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T8",
+			"path": "Turrets/T8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T9",
+			"origin": [
+				-13.0,
+				10.477450980392158,
+				18.015500000000003
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret6_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T9",
+			"path": "Turrets/T9/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret6_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T9",
+			"path": "Turrets/T9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T10",
+			"origin": [
+				-13.0,
+				10.477450980392158,
+				27.614999999999995
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret7_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T10",
+			"path": "Turrets/T10/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret7_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T10",
+			"path": "Turrets/T10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T11",
+			"origin": [
+				8.8,
+				14.777450980392157,
+				11.703499999999996
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T11",
+			"path": "Turrets/T11/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T11",
+			"path": "Turrets/T11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T12",
+			"origin": [
+				8.8,
+				14.777450980392157,
+				23.538500000000006
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T12",
+			"path": "Turrets/T12/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T12",
+			"path": "Turrets/T12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T13",
+			"origin": [
+				8.8,
+				14.777450980392157,
+				31.823
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret5_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T13",
+			"path": "Turrets/T13/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret5_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T13",
+			"path": "Turrets/T13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T14",
+			"origin": [
+				13.0,
+				10.477450980392158,
+				7.495499999999992
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret6_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T14",
+			"path": "Turrets/T14/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret6_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T14",
+			"path": "Turrets/T14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T15",
+			"origin": [
+				13.0,
+				10.477450980392158,
+				18.015500000000003
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret6_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T15",
+			"path": "Turrets/T15/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret6_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T15",
+			"path": "Turrets/T15/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.13,
+				"barrels": 2
+			},
+			"name": "T16",
+			"origin": [
+				13.0,
+				10.477450980392158,
+				27.614999999999995
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T16",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret7_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T16",
+			"path": "Turrets/T16/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_turret7_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T16",
+			"path": "Turrets/T16/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.3623577544766736,
+				0.0,
+				-0.9320390859672263,
+				0.0,
+				1.0,
+				0.0,
+				0.9320390859672263,
+				0.0,
+				0.3623577544766736
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.2
+			},
+			"name": "A0",
+			"origin": [
+				-6.2,
+				25.3,
+				7.232499999999992
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.3623577544766736,
+				0.0,
+				0.9320390859672263,
+				0.0,
+				1.0,
+				0.0,
+				-0.9320390859672263,
+				0.0,
+				0.3623577544766736
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.2
+			},
+			"name": "A1",
+			"origin": [
+				6.2,
+				25.3,
+				7.232499999999992
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.4161468365471424,
+				0.0,
+				-0.9092974268256817,
+				0.0,
+				1.0,
+				0.0,
+				0.9092974268256817,
+				0.0,
+				-0.4161468365471424
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 2.0
+			},
+			"name": "A2",
+			"origin": [
+				-9.2,
+				10.607450980392157,
+				52.59999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.029199522301288815,
+				0.0,
+				-0.9995736030415051,
+				0.0,
+				1.0,
+				0.0,
+				0.9995736030415051,
+				0.0,
+				-0.029199522301288815
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.6
+			},
+			"name": "A3",
+			"origin": [
+				-6.4,
+				16.157450980392156,
+				35.242000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.029199522301288815,
+				0.0,
+				-0.9995736030415051,
+				0.0,
+				1.0,
+				0.0,
+				0.9995736030415051,
+				0.0,
+				-0.029199522301288815
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.6
+			},
+			"name": "A4",
+			"origin": [
+				-6.4,
+				16.157450980392156,
+				39.976000000000006
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.4
+			},
+			"name": "A5",
+			"origin": [
+				-14.3,
+				10.407450980392158,
+				12.755499999999996
+			],
+			"parent": "AA",
+			"path": "AA/A5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.4
+			},
+			"name": "A6",
+			"origin": [
+				-14.6,
+				10.407450980392158,
+				22.749500000000005
+			],
+			"parent": "AA",
+			"path": "AA/A6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.4
+			},
+			"name": "A7",
+			"origin": [
+				-10.6,
+				10.407450980392158,
+				0.26300000000000023
+			],
+			"parent": "AA",
+			"path": "AA/A7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.4
+			},
+			"name": "A8",
+			"origin": [
+				-15.0,
+				8.907450980392158,
+				2.4984999999999875
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.4
+			},
+			"name": "A9",
+			"origin": [
+				-9.4,
+				12.107450980392157,
+				38.79249999999999
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.4
+			},
+			"name": "A10",
+			"origin": [
+				-12.6,
+				10.407450980392158,
+				36.557
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.4
+			},
+			"name": "A11",
+			"origin": [
+				-15.6,
+				8.907450980392158,
+				33.401
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.2272020946930871,
+				0.0,
+				-0.9738476308781951,
+				0.0,
+				1.0,
+				0.0,
+				0.9738476308781951,
+				0.0,
+				-0.2272020946930871
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.8
+			},
+			"name": "A12",
+			"origin": [
+				-13.0,
+				7.1000000000000005,
+				57.33399999999999
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.2272020946930871,
+				0.0,
+				-0.9738476308781951,
+				0.0,
+				1.0,
+				0.0,
+				0.9738476308781951,
+				0.0,
+				-0.2272020946930871
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.8
+			},
+			"name": "A13",
+			"origin": [
+				-13.0,
+				7.1000000000000005,
+				69.69500000000001
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.5
+			},
+			"name": "A14",
+			"origin": [
+				-18.55,
+				7.614803921568628,
+				5.917499999999991
+			],
+			"parent": "AA",
+			"path": "AA/A14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.5
+			},
+			"name": "A15",
+			"origin": [
+				-18.55,
+				7.610588235294117,
+				11.57200000000001
+			],
+			"parent": "AA",
+			"path": "AA/A15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.5
+			},
+			"name": "A16",
+			"origin": [
+				-18.55,
+				7.606372549019608,
+				17.2265
+			],
+			"parent": "AA",
+			"path": "AA/A16",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.5
+			},
+			"name": "A17",
+			"origin": [
+				-18.55,
+				7.602156862745098,
+				22.88099999999999
+			],
+			"parent": "AA",
+			"path": "AA/A17",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.5
+			},
+			"name": "A18",
+			"origin": [
+				-18.55,
+				7.6000000000000005,
+				28.53550000000001
+			],
+			"parent": "AA",
+			"path": "AA/A18",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.3
+			},
+			"name": "A19",
+			"origin": [
+				-17.05,
+				7.15,
+				-11.834999999999996
+			],
+			"parent": "AA",
+			"path": "AA/A19",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.3
+			},
+			"name": "A20",
+			"origin": [
+				-17.05,
+				7.1000000000000005,
+				43.39500000000001
+			],
+			"parent": "AA",
+			"path": "AA/A20",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A20",
+			"path": "AA/A20/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A20",
+			"path": "AA/A20/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.3
+			},
+			"name": "A21",
+			"origin": [
+				-12.5,
+				7.164313725490196,
+				-60.489999999999995
+			],
+			"parent": "AA",
+			"path": "AA/A21",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A21",
+			"path": "AA/A21/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A21",
+			"path": "AA/A21/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.3
+			},
+			"name": "A22",
+			"origin": [
+				-15.5,
+				7.158431372549019,
+				-52.6
+			],
+			"parent": "AA",
+			"path": "AA/A22",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A22",
+			"path": "AA/A22/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A22",
+			"path": "AA/A22/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.3
+			},
+			"name": "A23",
+			"origin": [
+				-14.5,
+				7.15,
+				-39.45
+			],
+			"parent": "AA",
+			"path": "AA/A23",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A23",
+			"path": "AA/A23/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A23",
+			"path": "AA/A23/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.3
+			},
+			"name": "A24",
+			"origin": [
+				-15.5,
+				7.15,
+				-21.040000000000003
+			],
+			"parent": "AA",
+			"path": "AA/A24",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A24",
+			"path": "AA/A24/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A24",
+			"path": "AA/A24/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.3
+			},
+			"name": "A25",
+			"origin": [
+				-15.0,
+				7.1000000000000005,
+				97.70450000000001
+			],
+			"parent": "AA",
+			"path": "AA/A25",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A25",
+			"path": "AA/A25/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A25",
+			"path": "AA/A25/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.3
+			},
+			"name": "A26",
+			"origin": [
+				-13.199374999999995,
+				7.1000000000000005,
+				103.80610000000001
+			],
+			"parent": "AA",
+			"path": "AA/A26",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A26",
+			"path": "AA/A26/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A26",
+			"path": "AA/A26/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": 1.3
+			},
+			"name": "A27",
+			"origin": [
+				-2.6,
+				5.300000000000001,
+				127.55499999999999
+			],
+			"parent": "AA",
+			"path": "AA/A27",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A27",
+			"path": "AA/A27/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A27",
+			"path": "AA/A27/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.4161468365471424,
+				0.0,
+				0.9092974268256817,
+				0.0,
+				1.0,
+				0.0,
+				-0.9092974268256817,
+				0.0,
+				-0.4161468365471424
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -2.0
+			},
+			"name": "A28",
+			"origin": [
+				9.2,
+				10.607450980392157,
+				52.59999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A28",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A28",
+			"path": "AA/A28/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A28",
+			"path": "AA/A28/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.029199522301288815,
+				0.0,
+				0.9995736030415051,
+				0.0,
+				1.0,
+				0.0,
+				-0.9995736030415051,
+				0.0,
+				-0.029199522301288815
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.6
+			},
+			"name": "A29",
+			"origin": [
+				6.4,
+				16.157450980392156,
+				35.242000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A29",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A29",
+			"path": "AA/A29/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A29",
+			"path": "AA/A29/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.029199522301288815,
+				0.0,
+				0.9995736030415051,
+				0.0,
+				1.0,
+				0.0,
+				-0.9995736030415051,
+				0.0,
+				-0.029199522301288815
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.6
+			},
+			"name": "A30",
+			"origin": [
+				6.4,
+				16.157450980392156,
+				39.976000000000006
+			],
+			"parent": "AA",
+			"path": "AA/A30",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A30",
+			"path": "AA/A30/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A30",
+			"path": "AA/A30/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.4
+			},
+			"name": "A31",
+			"origin": [
+				14.3,
+				10.407450980392158,
+				12.755499999999996
+			],
+			"parent": "AA",
+			"path": "AA/A31",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A31",
+			"path": "AA/A31/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A31",
+			"path": "AA/A31/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.4
+			},
+			"name": "A32",
+			"origin": [
+				14.6,
+				10.407450980392158,
+				22.749500000000005
+			],
+			"parent": "AA",
+			"path": "AA/A32",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A32",
+			"path": "AA/A32/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A32",
+			"path": "AA/A32/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.4
+			},
+			"name": "A33",
+			"origin": [
+				10.6,
+				10.407450980392158,
+				0.26300000000000023
+			],
+			"parent": "AA",
+			"path": "AA/A33",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A33",
+			"path": "AA/A33/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A33",
+			"path": "AA/A33/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.4
+			},
+			"name": "A34",
+			"origin": [
+				15.0,
+				8.907450980392158,
+				2.4984999999999875
+			],
+			"parent": "AA",
+			"path": "AA/A34",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A34",
+			"path": "AA/A34/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A34",
+			"path": "AA/A34/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.4
+			},
+			"name": "A35",
+			"origin": [
+				9.4,
+				12.107450980392157,
+				38.79249999999999
+			],
+			"parent": "AA",
+			"path": "AA/A35",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A35",
+			"path": "AA/A35/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A35",
+			"path": "AA/A35/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.4
+			},
+			"name": "A36",
+			"origin": [
+				12.6,
+				10.407450980392158,
+				36.557
+			],
+			"parent": "AA",
+			"path": "AA/A36",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A36",
+			"path": "AA/A36/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A36",
+			"path": "AA/A36/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.16996714290024104,
+				0.0,
+				0.9854497299884601,
+				0.0,
+				1.0,
+				0.0,
+				-0.9854497299884601,
+				0.0,
+				0.16996714290024104
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.4
+			},
+			"name": "A37",
+			"origin": [
+				15.6,
+				8.907450980392158,
+				33.401
+			],
+			"parent": "AA",
+			"path": "AA/A37",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A37",
+			"path": "AA/A37/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A37",
+			"path": "AA/A37/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.2272020946930871,
+				0.0,
+				0.9738476308781951,
+				0.0,
+				1.0,
+				0.0,
+				-0.9738476308781951,
+				0.0,
+				-0.2272020946930871
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.8
+			},
+			"name": "A38",
+			"origin": [
+				13.0,
+				7.1000000000000005,
+				57.33399999999999
+			],
+			"parent": "AA",
+			"path": "AA/A38",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A38",
+			"path": "AA/A38/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A38",
+			"path": "AA/A38/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.2272020946930871,
+				0.0,
+				0.9738476308781951,
+				0.0,
+				1.0,
+				0.0,
+				-0.9738476308781951,
+				0.0,
+				-0.2272020946930871
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.8
+			},
+			"name": "A39",
+			"origin": [
+				13.0,
+				7.1000000000000005,
+				69.69500000000001
+			],
+			"parent": "AA",
+			"path": "AA/A39",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A39",
+			"path": "AA/A39/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A39",
+			"path": "AA/A39/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.5
+			},
+			"name": "A40",
+			"origin": [
+				18.55,
+				7.614803921568628,
+				5.917499999999991
+			],
+			"parent": "AA",
+			"path": "AA/A40",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A40",
+			"path": "AA/A40/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A40",
+			"path": "AA/A40/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.5
+			},
+			"name": "A41",
+			"origin": [
+				18.55,
+				7.610588235294117,
+				11.57200000000001
+			],
+			"parent": "AA",
+			"path": "AA/A41",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A41",
+			"path": "AA/A41/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A41",
+			"path": "AA/A41/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.5
+			},
+			"name": "A42",
+			"origin": [
+				18.55,
+				7.606372549019608,
+				17.2265
+			],
+			"parent": "AA",
+			"path": "AA/A42",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A42",
+			"path": "AA/A42/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A42",
+			"path": "AA/A42/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.5
+			},
+			"name": "A43",
+			"origin": [
+				18.55,
+				7.602156862745098,
+				22.88099999999999
+			],
+			"parent": "AA",
+			"path": "AA/A43",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A43",
+			"path": "AA/A43/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A43",
+			"path": "AA/A43/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0707372016677029,
+				0.0,
+				0.9974949866040544,
+				0.0,
+				1.0,
+				0.0,
+				-0.9974949866040544,
+				0.0,
+				0.0707372016677029
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.5
+			},
+			"name": "A44",
+			"origin": [
+				18.55,
+				7.6000000000000005,
+				28.53550000000001
+			],
+			"parent": "AA",
+			"path": "AA/A44",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A44",
+			"path": "AA/A44/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A44",
+			"path": "AA/A44/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.3
+			},
+			"name": "A45",
+			"origin": [
+				17.05,
+				7.15,
+				-11.834999999999996
+			],
+			"parent": "AA",
+			"path": "AA/A45",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A45",
+			"path": "AA/A45/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A45",
+			"path": "AA/A45/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.3
+			},
+			"name": "A46",
+			"origin": [
+				17.05,
+				7.1000000000000005,
+				43.39500000000001
+			],
+			"parent": "AA",
+			"path": "AA/A46",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A46",
+			"path": "AA/A46/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A46",
+			"path": "AA/A46/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.3
+			},
+			"name": "A47",
+			"origin": [
+				12.5,
+				7.164313725490196,
+				-60.489999999999995
+			],
+			"parent": "AA",
+			"path": "AA/A47",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A47",
+			"path": "AA/A47/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A47",
+			"path": "AA/A47/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.3
+			},
+			"name": "A48",
+			"origin": [
+				15.5,
+				7.158431372549019,
+				-52.6
+			],
+			"parent": "AA",
+			"path": "AA/A48",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A48",
+			"path": "AA/A48/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A48",
+			"path": "AA/A48/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.3
+			},
+			"name": "A49",
+			"origin": [
+				14.5,
+				7.15,
+				-39.45
+			],
+			"parent": "AA",
+			"path": "AA/A49",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A49",
+			"path": "AA/A49/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A49",
+			"path": "AA/A49/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.3
+			},
+			"name": "A50",
+			"origin": [
+				15.5,
+				7.15,
+				-21.040000000000003
+			],
+			"parent": "AA",
+			"path": "AA/A50",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A50",
+			"path": "AA/A50/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A50",
+			"path": "AA/A50/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.3
+			},
+			"name": "A51",
+			"origin": [
+				15.0,
+				7.1000000000000005,
+				97.70450000000001
+			],
+			"parent": "AA",
+			"path": "AA/A51",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A51",
+			"path": "AA/A51/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A51",
+			"path": "AA/A51/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.3
+			},
+			"name": "A52",
+			"origin": [
+				13.199374999999995,
+				7.1000000000000005,
+				103.80610000000001
+			],
+			"parent": "AA",
+			"path": "AA/A52",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A52",
+			"path": "AA/A52/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A52",
+			"path": "AA/A52/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.26749882862458735,
+				0.0,
+				0.963558185417193,
+				0.0,
+				1.0,
+				0.0,
+				-0.963558185417193,
+				0.0,
+				0.26749882862458735
+			],
+			"meta": {
+				"elev": 0.4363323129985824,
+				"kind": "25mm",
+				"yaw": -1.3
+			},
+			"name": "A53",
+			"origin": [
+				2.6,
+				5.300000000000001,
+				127.55499999999999
+			],
+			"parent": "AA",
+			"path": "AA/A53",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A53",
+			"path": "AA/A53/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A53",
+			"path": "AA/A53/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "yamato_1945_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:yamato_1945"
+}

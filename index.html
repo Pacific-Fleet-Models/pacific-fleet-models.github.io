@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pacific Fleet Ship Models</title>
+<meta name="description" content="Interactive 3D models of the warships, auxiliaries and landing craft in Pacific Fleet, a WWII Pacific naval strategy game.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Archivo:wght@500;700;800&family=Inter:wght@400;500&display=swap">
+<style>
+/* One dark look, matching the viewer pages. */
+:root {
+  --sea: #101820;
+  --deep: #0b1218;
+  --plate: #16222e;
+  --line: #2c3a46;
+  --ink: #e4e8ea;
+  --dim: #8d9aa3;
+  --accent: #c9a24a;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "Inter", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--deep); }
+body { margin: 0; background: var(--sea); color: var(--ink); font: 400 1rem/1.5 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+header { border-bottom: 1px solid var(--line); background: linear-gradient(180deg, var(--deep), var(--sea)); }
+header .wrap { padding-top: 56px; padding-bottom: 36px; }
+.eyebrow { font: 500 0.78rem var(--mono); color: var(--accent); letter-spacing: 0.14em; text-transform: uppercase; margin: 0; }
+h1 { font: 800 clamp(2rem, 6vw, 3.4rem)/1.05 var(--display); letter-spacing: 0.01em; margin: 10px 0 14px; text-wrap: balance; }
+.lede { color: var(--dim); max-width: 62ch; margin: 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 22px 0 0; padding: 0; list-style: none; font: 500 0.8rem var(--mono); color: var(--dim); letter-spacing: 0.04em; }
+.stats b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+nav.filter { position: sticky; top: 0; z-index: 2; background: rgba(16, 24, 32, 0.92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+nav.filter .wrap { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding-top: 10px; padding-bottom: 10px; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 500 0.8rem var(--mono); color: var(--dim); background: transparent; border: 0; padding: 7px 12px; cursor: pointer; letter-spacing: 0.04em; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { color: var(--sea); background: var(--accent); }
+.seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+main .wrap { padding-top: 8px; padding-bottom: 64px; }
+h2 { font: 700 1.15rem var(--display); letter-spacing: 0.03em; margin: 40px 0 14px; display: flex; align-items: center; gap: 12px; }
+h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 16px; }
+.ship a { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; background: var(--plate); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; transition: border-color 0.15s, transform 0.15s; }
+.ship a:hover, .ship a:focus-visible { border-color: var(--accent); transform: translateY(-2px); outline: none; }
+.ship img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: #16222e; }
+.navy { font: 500 0.68rem var(--mono); color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 14px 0; }
+.ship h3 { font: 700 1.05rem var(--display); margin: 4px 14px 0; }
+.ship p { margin: 4px 14px 0; color: var(--dim); font-size: 0.82rem; min-width: 0; overflow-wrap: anywhere; }
+.fits { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: auto 0 0; padding: 12px 14px 14px; }
+.fits li { font: 0.7rem var(--mono); color: var(--dim); border: 1px solid var(--line); border-radius: 4px; padding: 2px 6px; }
+.ship[hidden], section[hidden] { display: none; }
+footer { border-top: 1px solid var(--line); color: var(--dim); font-size: 0.82rem; }
+footer .wrap { padding-top: 24px; padding-bottom: 40px; }
+@media (prefers-reduced-motion: reduce) { .ship a { transition: none; } .ship a:hover { transform: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Pacific Fleet</p>
+    <h1>Ship Models</h1>
+    <p class="lede">Interactive 3D models of the ships in Pacific Fleet, a WWII Pacific naval strategy game in development. Open a class to turn it, zoom in, and switch between its fits.</p>
+    <ul class="stats"><li><b>48</b> classes and types</li><li><b>119</b> models</li><li>US Navy and Imperial Japanese Navy, 1941 to 1945</li></ul>
+  </div>
+</header>
+<nav class="filter" aria-label="Filter">
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Navy">
+      <button data-f="all" aria-pressed="true">All</button>
+      <button data-f="us" aria-pressed="false">US Navy</button>
+      <button data-f="jp" aria-pressed="false">Japanese Navy</button>
+    </div>
+  </div>
+</nav>
+<main>
+  <div class="wrap">
+<section data-section>
+<h2>Battleships</h2>
+<ul class="grid">
+<li class="ship" data-navy="us">
+  <a href="wyoming-class/">
+    <img src="thumbs/wyoming-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Wyoming class</h3>
+    <p>USN battleship · 6 × twin 12&quot;</p>
+    <ul class="fits"><li>1943</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="new-york-class/">
+    <img src="thumbs/new-york-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>New York class</h3>
+    <p>USN battleship · 5 × twin 14&quot;</p>
+    <ul class="fits"><li>1943</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="nevada-class/">
+    <img src="thumbs/nevada-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Nevada class</h3>
+    <p>USN battleship · 2 × triple, 2 × twin 14&quot;</p>
+    <ul class="fits"><li>1941</li><li>Nevada 1943</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="pennsylvania-class/">
+    <img src="thumbs/pennsylvania-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Pennsylvania class</h3>
+    <p>USN battleship · 4 × triple 14&quot;</p>
+    <ul class="fits"><li>1941</li><li>Pennsylvania 1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="new-mexico-class/">
+    <img src="thumbs/new-mexico-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>New Mexico class</h3>
+    <p>USN battleship · 4 × triple 14&quot;</p>
+    <ul class="fits"><li>1943</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="tennessee-class/">
+    <img src="thumbs/tennessee-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Tennessee class</h3>
+    <p>USN battleship · 4 × triple 14&quot;</p>
+    <ul class="fits"><li>1941</li><li>1943 rebuild</li><li>West Virginia 1944</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="colorado-class/">
+    <img src="thumbs/colorado-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Colorado class</h3>
+    <p>Colorado, Maryland and West Virginia. USN battleship · 4 × twin 16&quot;</p>
+    <ul class="fits"><li>1941 to 1943</li><li>1944</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="north-carolina-class/">
+    <img src="thumbs/north-carolina-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>North Carolina class</h3>
+    <p>North Carolina and Washington. USN fast battleship · 3 × triple 16&quot;</p>
+    <ul class="fits"><li>1942</li><li>1944</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="south-dakota-class/">
+    <img src="thumbs/south-dakota-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>South Dakota class</h3>
+    <p>USN fast battleship · 3 × triple 16&quot;</p>
+    <ul class="fits"><li>1943</li><li>South Dakota</li><li>Alabama 1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="iowa-class/">
+    <img src="thumbs/iowa-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Iowa class</h3>
+    <p>USN fast battleship · 3 × triple 16&quot;</p>
+    <ul class="fits"><li>1944</li><li>Iowa 1945</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="kongo-class/">
+    <img src="thumbs/kongo-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Kongō class</h3>
+    <p>Kongō, Haruna, Kirishima and Hiei. IJN fast battleship · 4 × twin 35.6 cm</p>
+    <ul class="fits"><li>Dec 1941</li><li>Hiei 1941</li><li>Jun 1944</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="fuso-class/">
+    <img src="thumbs/fuso-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Fusō class</h3>
+    <p>Fusō and Yamashiro. IJN battleship · 6 × twin 35.6 cm</p>
+    <ul class="fits"><li>Dec 1941</li><li>Jul 1943</li><li>Aug 1944</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="ise-class/">
+    <img src="thumbs/ise-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Ise class</h3>
+    <p>Ise and Hyūga. IJN battleship, rebuilt as a hybrid carrier in 1943</p>
+    <ul class="fits"><li>Dec 1941</li><li>1943</li><li>Jun 1944</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="nagato-class/">
+    <img src="thumbs/nagato-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Nagato class</h3>
+    <p>IJN battleship · 4 × twin 41 cm</p>
+    <ul class="fits"><li>1941</li><li>1943</li><li>1944</li><li>1945</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="yamato-class/">
+    <img src="thumbs/yamato-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Yamato class</h3>
+    <p>IJN battleship · 3 × triple 46 cm</p>
+    <ul class="fits"><li>1941</li><li>1944</li><li>1945</li></ul>
+  </a>
+</li>
+</ul>
+</section>
+<section data-section>
+<h2>Aircraft carriers</h2>
+<ul class="grid">
+<li class="ship" data-navy="jp">
+  <a href="shokaku-class/">
+    <img src="thumbs/shokaku-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Shōkaku class</h3>
+    <p>IJN fleet carrier · 8 × twin 12.7 cm</p>
+    <ul class="fits"><li>1941</li><li>1942</li><li>1943</li><li>1944</li><li>Zuikaku late 1944</li></ul>
+  </a>
+</li>
+</ul>
+</section>
+<section data-section>
+<h2>Heavy cruisers</h2>
+<ul class="grid">
+<li class="ship" data-navy="us">
+  <a href="pensacola-class/">
+    <img src="thumbs/pensacola-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Pensacola class</h3>
+    <p>USN heavy cruiser · 2 × triple, 2 × twin 8&quot;</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="northampton-class/">
+    <img src="thumbs/northampton-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Northampton class</h3>
+    <p>USN heavy cruiser · 3 × triple 8&quot;</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="portland-class/">
+    <img src="thumbs/portland-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Portland class</h3>
+    <p>USN heavy cruiser · 3 × triple 8&quot;</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="new-orleans-class/">
+    <img src="thumbs/new-orleans-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>New Orleans class</h3>
+    <p>USN heavy cruiser · 3 × triple 8&quot;</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="wichita/">
+    <img src="thumbs/wichita.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Wichita</h3>
+    <p>USN heavy cruiser · 3 × triple 8&quot;</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="baltimore-class/">
+    <img src="thumbs/baltimore-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Baltimore class</h3>
+    <p>USN heavy cruiser · 3 × triple 8&quot;</p>
+    <ul class="fits"><li>1944</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="alaska-class/">
+    <img src="thumbs/alaska-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Alaska class</h3>
+    <p>USN large cruiser · 3 × triple 12&quot;</p>
+    <ul class="fits"><li>1945</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="furutaka-class/">
+    <img src="thumbs/furutaka-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Furutaka class</h3>
+    <p>IJN heavy cruiser · 3 × twin 20.3 cm</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="aoba-class/">
+    <img src="thumbs/aoba-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Aoba class</h3>
+    <p>IJN heavy cruiser · 3 × twin 20.3 cm</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="myoko-class/">
+    <img src="thumbs/myoko-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Myōkō class</h3>
+    <p>IJN heavy cruiser · 5 × twin 20.3 cm</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="takao-class/">
+    <img src="thumbs/takao-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Takao class</h3>
+    <p>IJN heavy cruiser · 5 × twin 20.3 cm</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="mogami-class/">
+    <img src="thumbs/mogami-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Mogami class</h3>
+    <p>IJN heavy cruiser · 5 × twin 20.3 cm</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="tone-class/">
+    <img src="thumbs/tone-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Tone class</h3>
+    <p>IJN heavy cruiser · 4 × twin 20.3 cm</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+</ul>
+</section>
+<section data-section>
+<h2>Light cruisers</h2>
+<ul class="grid">
+<li class="ship" data-navy="us">
+  <a href="omaha-class/">
+    <img src="thumbs/omaha-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Omaha class</h3>
+    <p>USN light cruiser · 10 × 6&quot;</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="brooklyn-class/">
+    <img src="thumbs/brooklyn-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Brooklyn class</h3>
+    <p>USN light cruiser · 5 × triple 6&quot;</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="st-louis-class/">
+    <img src="thumbs/st-louis-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>St. Louis class</h3>
+    <p>USN light cruiser · 5 × triple 6&quot;</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="atlanta-class/">
+    <img src="thumbs/atlanta-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Atlanta class</h3>
+    <p>USN anti-aircraft cruiser · 8 × twin 5&quot;</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="cleveland-class/">
+    <img src="thumbs/cleveland-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Cleveland class</h3>
+    <p>USN light cruiser · 4 × triple 6&quot;</p>
+    <ul class="fits"><li>1943</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="sendai-class/">
+    <img src="thumbs/sendai-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Sendai class</h3>
+    <p>IJN light cruiser · 7 × 14 cm</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="nagara-class/">
+    <img src="thumbs/nagara-class.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Nagara class</h3>
+    <p>IJN light cruiser · 7 × 14 cm</p>
+    <ul class="fits"><li>1942</li></ul>
+  </a>
+</li>
+</ul>
+</section>
+<section data-section>
+<h2>Destroyers and escorts</h2>
+<ul class="grid">
+<li class="ship" data-navy="us">
+  <a href="us-prewar-destroyers/">
+    <img src="thumbs/us-prewar-destroyers.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>US Prewar Destroyers</h3>
+    <p>Clemson to Bagley: the flush-deckers and the first destroyers of the 1930s</p>
+    <ul class="fits"><li>Clemson class</li><li>Farragut class</li><li>Porter class</li><li>Mahan class</li><li>Bagley class</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="us-destroyers-1938-42/">
+    <img src="thumbs/us-destroyers-1938-42.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>US Destroyers 1938-42</h3>
+    <p>Sims, Benham, Benson and Gleaves</p>
+    <ul class="fits"><li>Sims class</li><li>Benham class</li><li>Benson class</li><li>Gleaves class</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="us-war-built-destroyers/">
+    <img src="thumbs/us-war-built-destroyers.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>US War-built Destroyers</h3>
+    <p>Fletcher, Allen M. Sumner and Gearing</p>
+    <ul class="fits"><li>Fletcher class</li><li>Allen M. Sumner class</li><li>Gearing class</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="us-destroyer-escorts/">
+    <img src="thumbs/us-destroyer-escorts.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>US Destroyer Escorts</h3>
+    <p>Evarts, Buckley, Cannon and John C. Butler, and the Little class fast transport</p>
+    <ul class="fits"><li>Evarts class</li><li>Buckley class</li><li>Cannon class</li><li>John C. Butler class</li><li>Little class APD</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp">
+  <a href="japanese-destroyers/">
+    <img src="thumbs/japanese-destroyers.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy</span>
+    <h3>Japanese Destroyers</h3>
+    <p>Fubuki, Shiratsuyu, Asashio and Kagerō, and Patrol Boat No. 1</p>
+    <ul class="fits"><li>Fubuki class</li><li>Shiratsuyu class</li><li>Asashio class</li><li>Kagero class</li><li>Patrol Boat No. 1 class</li></ul>
+  </a>
+</li>
+</ul>
+</section>
+<section data-section>
+<h2>Submarines and small craft</h2>
+<ul class="grid">
+<li class="ship" data-navy="jp us">
+  <a href="submarines/">
+    <img src="thumbs/submarines.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy · US Navy</span>
+    <h3>Submarines</h3>
+    <p>US fleet and S-boats, and the Japanese Type B1 and Ro-100</p>
+    <ul class="fits"><li>S-class</li><li>Tambor</li><li>Gato</li><li>Balao</li><li>Tench</li><li>+2 more</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="minecraft-and-patrol-craft/">
+    <img src="thumbs/minecraft-and-patrol-craft.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Minecraft and Patrol Craft</h3>
+    <p>US minesweepers, a minelayer, a patrol frigate and the PT boat</p>
+    <ul class="fits"><li>Auk</li><li>Admirable</li><li>Oglala</li><li>Tacoma</li><li>PT boat</li></ul>
+  </a>
+</li>
+</ul>
+</section>
+<section data-section>
+<h2>Auxiliaries and amphibious ships</h2>
+<ul class="grid">
+<li class="ship" data-navy="us">
+  <a href="seaplane-tenders/">
+    <img src="thumbs/seaplane-tenders.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Seaplane Tenders</h3>
+    <p>US seaplane tenders</p>
+    <ul class="fits"><li>Curtiss</li><li>Langley</li><li>Barnegat</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="fleet-auxiliaries/">
+    <img src="thumbs/fleet-auxiliaries.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Fleet Auxiliaries</h3>
+    <p>US oilers, tenders, repair, hospital and target ships</p>
+    <ul class="fits"><li>Cimarron</li><li>Kennebec</li><li>Dobbin</li><li>Vestal</li><li>Solace</li><li>+1 more</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="jp us">
+  <a href="merchant-ships/">
+    <img src="thumbs/merchant-ships.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">Imperial Japanese Navy · US Navy</span>
+    <h3>Merchant Ships</h3>
+    <p>US and Japanese merchant ships</p>
+    <ul class="fits"><li>Liberty</li><li>Victory</li><li>Cargo Maru</li><li>Army transport</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="attack-transports-and-cargo-ships/">
+    <img src="thumbs/attack-transports-and-cargo-ships.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Attack Transports and Cargo Ships</h3>
+    <p>US Navy transports and attack cargo ships</p>
+    <ul class="fits"><li>President Jackson</li><li>Haskell</li><li>Bayfield</li><li>Alchiba</li><li>Tolland</li></ul>
+  </a>
+</li>
+<li class="ship" data-navy="us">
+  <a href="landing-ships-and-craft/">
+    <img src="thumbs/landing-ships-and-craft.png" alt="" width="480" height="320" loading="lazy">
+    <span class="navy">US Navy</span>
+    <h3>Landing Ships and Craft</h3>
+    <p>US amphibious ships, from the LST to the LCT</p>
+    <ul class="fits"><li>LST</li><li>LSD</li><li>LSM</li><li>LSM(R)</li><li>LCI(L)</li><li>+2 more</li></ul>
+  </a>
+</li>
+</ul>
+</section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">Models are built for the game and shown as they stand in development. Drag to orbit, scroll or pinch to zoom, right-drag to pan.</div>
+</footer>
+<script>
+const btns = document.querySelectorAll(".seg button");
+function filter(f) {
+  btns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.f === f)));
+  document.querySelectorAll(".ship").forEach(s => { s.hidden = f !== "all" && !s.dataset.navy.split(" ").includes(f); });
+  document.querySelectorAll("[data-section]").forEach(sec => { sec.hidden = !sec.querySelector(".ship:not([hidden])"); });
+}
+btns.forEach(b => b.addEventListener("click", () => filter(b.dataset.f)));
+</script>
+</body>
+</html>

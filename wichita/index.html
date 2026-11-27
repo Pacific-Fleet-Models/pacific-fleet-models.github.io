@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Wichita: USN heavy cruiser · 3 × triple 8&quot;">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Wichita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Archivo:wght@500;700&family=Inter:wght@400;500&display=swap">
+<style>
+/* Layout: full-bleed 3D viewport, a slim plate of controls over it, a spec card that folds away on phones. Single dark look by choice. */
+:root {
+  --sea: #101820;
+  --plate: rgba(16, 24, 32, 0.86);
+  --line: #2c3a46;
+  --ink: #e4e8ea;
+  --dim: #8d9aa3;
+  --accent: #c9a24a;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "Inter", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body { background: var(--sea); color: var(--ink); font-family: var(--body); overflow: hidden; }
+#view { position: fixed; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; }
+.bar {
+  position: fixed; left: 0; right: 0; top: 0; z-index: 2;
+  padding-top: calc(env(safe-area-inset-top, 0px) + 12px); padding-bottom: 12px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center;
+  background: linear-gradient(var(--plate), rgba(16, 24, 32, 0));
+  pointer-events: none;
+}
+.bar > * { pointer-events: auto; }
+h1 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.25rem; letter-spacing: 0.02em; text-wrap: balance; }
+h1 small { font-family: var(--mono); font-weight: 400; font-size: 0.75rem; color: var(--dim); margin-left: 8px; letter-spacing: 0.06em; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--plate); }
+.seg button {
+  font: 500 0.8rem var(--mono); color: var(--dim); background: transparent; border: 0;
+  padding: 7px 12px; cursor: pointer; letter-spacing: 0.04em;
+}
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { color: var(--sea); background: var(--accent); }
+.seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.card {
+  position: fixed; z-index: 2; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+  width: min(330px, calc(100% - 32px)); background: var(--plate); border: 1px solid var(--line); border-radius: 8px;
+  padding: 14px 16px; font-size: 0.82rem; line-height: 1.45; backdrop-filter: blur(6px);
+}
+.card dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; margin: 8px 0 0; }
+.card dt { color: var(--dim); font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; padding-top: 2px; }
+.card dd { margin: 0; font-variant-numeric: tabular-nums; min-width: 0; }
+.card p { margin: 10px 0 0; color: var(--dim); font-size: 0.75rem; }
+.card details summary { cursor: pointer; font: 700 0.95rem var(--display); list-style: none; }
+.card details summary::-webkit-details-marker { display: none; }
+.card details summary::after { content: " ▾"; color: var(--dim); font-size: 0.8rem; }
+.card details[open] summary::after { content: " ▴"; }
+.status {
+  position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 3;
+  font: 500 0.85rem var(--mono); color: var(--dim); letter-spacing: 0.05em; text-align: center;
+}
+.hint { position: fixed; z-index: 2; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 16px); font: 0.72rem var(--mono); color: var(--dim); }
+@media (max-width: 640px) { .hint { display: none; } h1 small { display: block; margin: 2px 0 0; } }
+body { margin: 0; }
+.back { font: 500 0.8rem var(--mono); color: var(--dim); text-decoration: none; letter-spacing: 0.04em; border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; background: var(--plate); }
+.back:hover, .back:focus-visible { color: var(--ink); border-color: var(--accent); outline: none; }
+</style>
+</head>
+<body>
+
+<canvas id="view" aria-label="3D model of Wichita"></canvas>
+
+<div class="bar">
+  <a class="back" href="../">&larr; All ships</a>
+  <h1 id="name">Wichita <small>USN heavy cruiser · 3 × triple 8&quot;</small></h1>
+  <div class="seg" role="group" aria-label="Fit" id="fits"></div>
+  <div class="seg" role="group" aria-label="Camera">
+    <button id="camQ" aria-pressed="false">Bow quarter</button>
+    <button id="camS" aria-pressed="false">Side</button>
+    <button id="camT" aria-pressed="false">Top</button>
+  </div>
+  <div class="seg" role="group" aria-label="View">
+    <button id="water" aria-pressed="true">Water</button>
+    <button id="spin" aria-pressed="false">Turn</button>
+  </div>
+</div>
+
+<div class="status" id="status">Loading hull…</div>
+<div class="hint">Drag to orbit · scroll or pinch to zoom · right-drag to pan</div>
+
+<aside class="card">
+  <details id="spec" open>
+    <summary id="specTitle"></summary>
+    <dl id="specList"></dl>
+    <p id="specNote"></p>
+  </details>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+const CONFIG = {"fits": [{"id": "wichita", "label": "1942", "title": "Wichita", "rows": [["Main", "9 × 8\" (3 triple)"], ["Secondary", "8 × 5\" (8 single)"], ["AA", "16 × 28 mm (4 quad); 12 × 20 mm (12 single)"], ["Radar", "15 km"], ["Speed", "33 kn"], ["Armor", "belt 152 mm, deck 57 mm, turret 203 mm"], ["Size", "185.4 × 18.8 m, 10,200 t"]], "note": "Wichita"}], "length": 185.72853145016927, "mid_y": 9.934999999999999};
+const FITS = CONFIG.fits;
+const L = CONFIG.length;
+
+const canvas = document.getElementById("view");
+const statusEl = document.getElementById("status");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+renderer.outputEncoding = THREE.sRGBEncoding;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x101820);
+scene.fog = new THREE.Fog(0x101820, L * 2.7, L * 6);
+
+const camera = new THREE.PerspectiveCamera(32, 1, 0.5, L * 16);
+const controls = new THREE.OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.dampingFactor = 0.08;
+controls.minDistance = L * 0.1;
+controls.maxDistance = L * 3.5;
+controls.maxPolarAngle = Math.PI * 0.495;
+controls.autoRotateSpeed = 0.6;
+
+scene.add(new THREE.HemisphereLight(0xdfe8f0, 0x2a3340, 0.9));
+const sun = new THREE.DirectionalLight(0xfff2dc, 2.1);
+sun.position.set(-180, 260, -120);
+scene.add(sun);
+const fill = new THREE.DirectionalLight(0xbcd0e6, 0.6);
+fill.position.set(200, 90, 160);
+scene.add(fill);
+
+const water = new THREE.Mesh(
+  new THREE.CircleGeometry(L * 5.4, 96),
+  new THREE.MeshBasicMaterial({ color: 0x1a3042, transparent: true, opacity: 0.9 })
+);
+water.rotation.x = -Math.PI / 2;
+water.position.y = 0.02;
+scene.add(water);
+
+const loader = new THREE.GLTFLoader();
+const meshCache = {};
+function loadMesh(name) {
+  if (!meshCache[name]) {
+    meshCache[name] = new Promise((resolve, reject) =>
+      loader.load("../meshes/" + name + ".glb", g => resolve(g.scene), undefined, reject));
+  }
+  return meshCache[name];
+}
+
+const ships = {};
+async function buildShip(id) {
+  if (ships[id]) return ships[id];
+  const model = await fetch("../models/" + id + ".json").then(r => { if (!r.ok) throw new Error(id); return r.json(); });
+  const root = new THREE.Group();
+  const groups = { "": root };
+  const pending = [];
+  for (const n of model.nodes) {
+    if (!n.path) continue;
+    const b = n.basis, o = n.origin;
+    const g = new THREE.Group();
+    g.matrixAutoUpdate = false;
+    // basis is stored as three columns (x axis, y axis, z axis)
+    g.matrix.set(b[0], b[3], b[6], o[0], b[1], b[4], b[7], o[1], b[2], b[5], b[8], o[2], 0, 0, 0, 1);
+    (groups[n.parent] || root).add(g);
+    groups[n.path] = g;
+    if (n.mesh && n.path !== "AAFar") {
+      pending.push(loadMesh(n.mesh).then(src => g.add(src.clone())));
+    }
+  }
+  await Promise.all(pending);
+  root.visible = false;
+  scene.add(root);
+  ships[id] = root;
+  return root;
+}
+
+const fitBox = document.getElementById("fits");
+for (const f of FITS) {
+  const b = document.createElement("button");
+  b.id = "fit-" + f.id;
+  b.textContent = f.label;
+  b.setAttribute("aria-pressed", "false");
+  b.onclick = () => show(f.id);
+  fitBox.appendChild(b);
+}
+if (FITS.length < 2) fitBox.hidden = true;
+
+async function show(id) {
+  const f = FITS.find(x => x.id === id);
+  for (const x of FITS) document.getElementById("fit-" + x.id).setAttribute("aria-pressed", String(x.id === id));
+  statusEl.hidden = false;
+  statusEl.textContent = "Loading " + f.title + "…";
+  try {
+    const ship = await buildShip(id);
+    for (const k in ships) ships[k].visible = false;
+    ship.visible = true;
+    statusEl.hidden = true;
+  } catch (e) {
+    statusEl.textContent = "The model files did not load. Reload the page to try again.";
+    return;
+  }
+  document.getElementById("specTitle").textContent = f.title;
+  const dl = document.getElementById("specList");
+  dl.textContent = "";
+  for (const r of f.rows) {
+    const dt = document.createElement("dt"); dt.textContent = r[0];
+    const dd = document.createElement("dd"); dd.textContent = r[1];
+    dl.append(dt, dd);
+  }
+  document.getElementById("specNote").textContent = f.note || "";
+}
+
+const target = new THREE.Vector3(0, CONFIG.mid_y, 0);
+function cam(kind) {
+  const p = { q: [-0.86, 0.31, -0.97], s: [-1.8, 0.09, 0.0], t: [0, 2.15, 0.001] }[kind];
+  camera.position.set(p[0] * L, p[1] * L, p[2] * L);
+  controls.target.copy(target);
+  controls.update();
+  ["camQ", "camS", "camT"].forEach(b => document.getElementById(b).setAttribute("aria-pressed", "false"));
+  document.getElementById({ q: "camQ", s: "camS", t: "camT" }[kind]).setAttribute("aria-pressed", "true");
+}
+controls.addEventListener("start", () => ["camQ", "camS", "camT"].forEach(b => document.getElementById(b).setAttribute("aria-pressed", "false")));
+document.getElementById("camQ").onclick = () => cam("q");
+document.getElementById("camS").onclick = () => cam("s");
+document.getElementById("camT").onclick = () => cam("t");
+const waterBtn = document.getElementById("water");
+waterBtn.onclick = () => { water.visible = !water.visible; waterBtn.setAttribute("aria-pressed", String(water.visible)); };
+const spinBtn = document.getElementById("spin");
+spinBtn.onclick = () => { controls.autoRotate = !controls.autoRotate; spinBtn.setAttribute("aria-pressed", String(controls.autoRotate)); };
+
+if (window.innerWidth < 640) document.getElementById("spec").open = false;
+
+function resize() {
+  const w = window.innerWidth, h = window.innerHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.fov = w < h ? 48 : 32;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener("resize", resize);
+resize();
+cam("q");
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+show(FITS[0].id).then(() => Promise.all(FITS.slice(1).map(f => buildShip(f.id).catch(() => {}))));
+</script>
+</body>
+</html>
