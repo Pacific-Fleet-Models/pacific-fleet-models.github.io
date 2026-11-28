@@ -1,10 +1,10 @@
 {
 	"aabb": [
-		-15.9770120489833,
-		-8.8,
+		-16.810388275429247,
+		-9.944,
 		-92.65,
-		31.9540240979666,
-		53.72152779091027,
+		33.60577655157278,
+		57.36564451928378,
 		185.6290314501693
 	],
 	"catalog": "battleships_1941",
@@ -91,8 +91,8 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 15.6,
-				"barrel_r": 0.36,
+				"barrel_len": 13.382399999999999,
+				"barrel_r": 0.21359999999999998,
 				"barrels": 3
 			},
 			"name": "T0",
@@ -144,8 +144,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.53,
-				-3.78
+				1.55,
+				-2.7440144877229153
 			],
 			"parent": "Turrets/T0",
 			"path": "Turrets/T0/Guns",
@@ -165,8 +165,8 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 15.6,
-				"barrel_r": 0.36,
+				"barrel_len": 13.382399999999999,
+				"barrel_r": 0.21359999999999998,
 				"barrels": 3
 			},
 			"name": "T1",
@@ -218,8 +218,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.53,
-				-3.78
+				1.55,
+				-2.7440144877229153
 			],
 			"parent": "Turrets/T1",
 			"path": "Turrets/T1/Guns",
@@ -239,8 +239,8 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 15.6,
-				"barrel_r": 0.36,
+				"barrel_len": 13.382399999999999,
+				"barrel_r": 0.21359999999999998,
 				"barrels": 3
 			},
 			"name": "T2",
@@ -291,9 +291,9 @@
 			"mesh": "pennsylvania_turret1_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.53,
-				3.78
+				-3.3604485592038324e-16,
+				1.55,
+				2.7440144877229153
 			],
 			"parent": "Turrets/T2",
 			"path": "Turrets/T2/Guns",
@@ -313,8 +313,8 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 15.6,
-				"barrel_r": 0.36,
+				"barrel_len": 13.382399999999999,
+				"barrel_r": 0.21359999999999998,
 				"barrels": 3
 			},
 			"name": "T3",
@@ -339,7 +339,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_turret1_house",
+			"mesh": "pennsylvania_turret2_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -362,15 +362,644 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_turret1_guns",
+			"mesh": "pennsylvania_turret2_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.53,
-				3.78
+				-3.3604485592038324e-16,
+				1.55,
+				2.7440144877229153
 			],
 			"parent": "Turrets/T3",
 			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A0",
+			"origin": [
+				4.5,
+				13.05,
+				-13.341600000000003
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A1",
+			"origin": [
+				4.5,
+				13.05,
+				-11.118
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A2",
+			"origin": [
+				4.5,
+				13.05,
+				11.118000000000011
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A3",
+			"origin": [
+				4.5,
+				13.05,
+				13.341599999999993
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A4",
+			"origin": [
+				-4.5,
+				13.05,
+				-13.341600000000003
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A5",
+			"origin": [
+				-4.5,
+				13.05,
+				-11.118
+			],
+			"parent": "AA",
+			"path": "AA/A5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A6",
+			"origin": [
+				-4.5,
+				13.05,
+				11.118000000000011
+			],
+			"parent": "AA",
+			"path": "AA/A6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A7",
+			"origin": [
+				-4.5,
+				13.05,
+				13.341599999999993
+			],
+			"parent": "AA",
+			"path": "AA/A7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
 			"visible": true
 		}
 	],
