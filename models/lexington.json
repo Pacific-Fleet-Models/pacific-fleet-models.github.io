@@ -1,0 +1,3433 @@
+{
+	"aabb": [
+		-17.11795345802523,
+		-9.625,
+		-135.33,
+		35.93778715782181,
+		64.625,
+		273.6336249255982
+	],
+	"catalog": "us_pacific_models",
+	"id": "lexington",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Lexington",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T0",
+			"origin": [
+				14.6,
+				11.42,
+				-69.33000000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T1",
+			"origin": [
+				14.6,
+				11.42,
+				-76.33000000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T2",
+			"origin": [
+				14.6,
+				11.42,
+				-83.33000000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T3",
+			"origin": [
+				-14.6,
+				11.42,
+				-61.93000000000002
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T4",
+			"origin": [
+				-14.6,
+				11.42,
+				-68.83000000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T5",
+			"origin": [
+				-14.6,
+				11.42,
+				-75.03000000000002
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T6",
+			"origin": [
+				14.6,
+				11.42,
+				88.07
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T7",
+			"origin": [
+				14.6,
+				11.42,
+				80.86999999999998
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T8",
+			"origin": [
+				14.6,
+				11.42,
+				74.26999999999998
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T8",
+			"path": "Turrets/T8/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T8",
+			"path": "Turrets/T8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T9",
+			"origin": [
+				-14.6,
+				11.42,
+				88.07
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T9",
+			"path": "Turrets/T9/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T9",
+			"path": "Turrets/T9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T10",
+			"origin": [
+				-14.6,
+				11.42,
+				80.86999999999998
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T10",
+			"path": "Turrets/T10/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T10",
+			"path": "Turrets/T10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T11",
+			"origin": [
+				-14.6,
+				11.42,
+				74.26999999999998
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T11",
+			"path": "Turrets/T11/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T11",
+			"path": "Turrets/T11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 3.2479999999999998,
+				"barrel_r": 0.045599999999999995,
+				"barrels": 1
+			},
+			"name": "T12",
+			"origin": [
+				14.4,
+				12.150000000000002,
+				-107.83000000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret2_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T12",
+			"path": "Turrets/T12/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "Turrets/T12",
+			"path": "Turrets/T12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 3.2479999999999998,
+				"barrel_r": 0.045599999999999995,
+				"barrels": 1
+			},
+			"name": "T13",
+			"origin": [
+				-14.4,
+				12.150000000000002,
+				-107.83000000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret2_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T13",
+			"path": "Turrets/T13/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "Turrets/T13",
+			"path": "Turrets/T13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 3.2479999999999998,
+				"barrel_r": 0.045599999999999995,
+				"barrels": 1
+			},
+			"name": "T14",
+			"origin": [
+				14.4,
+				12.150000000000002,
+				120.16999999999999
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret3_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T14",
+			"path": "Turrets/T14/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret3_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "Turrets/T14",
+			"path": "Turrets/T14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 3.2479999999999998,
+				"barrel_r": 0.045599999999999995,
+				"barrels": 1
+			},
+			"name": "T15",
+			"origin": [
+				-14.4,
+				12.150000000000002,
+				120.16999999999999
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret3_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T15",
+			"path": "Turrets/T15/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret3_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "Turrets/T15",
+			"path": "Turrets/T15/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 9.3562,
+				"barrel_r": 0.1218,
+				"barrels": 2
+			},
+			"name": "T16",
+			"origin": [
+				11.8,
+				14.5,
+				-55.73000000000002
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T16",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T16",
+			"path": "Turrets/T16/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.35,
+				-1.8086401837406272
+			],
+			"parent": "Turrets/T16",
+			"path": "Turrets/T16/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 9.3562,
+				"barrel_r": 0.1218,
+				"barrels": 2
+			},
+			"name": "T17",
+			"origin": [
+				11.8,
+				17.5,
+				-44.63000000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T17",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T17",
+			"path": "Turrets/T17/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.35,
+				-1.8086401837406272
+			],
+			"parent": "Turrets/T17",
+			"path": "Turrets/T17/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 9.3562,
+				"barrel_r": 0.1218,
+				"barrels": 2
+			},
+			"name": "T18",
+			"origin": [
+				11.8,
+				17.7,
+				22.66999999999996
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T18",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret5_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T18",
+			"path": "Turrets/T18/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret5_guns",
+			"name": "Guns",
+			"origin": [
+				-2.21494541182724e-16,
+				1.35,
+				1.8086401837406272
+			],
+			"parent": "Turrets/T18",
+			"path": "Turrets/T18/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 9.3562,
+				"barrel_r": 0.1218,
+				"barrels": 2
+			},
+			"name": "T19",
+			"origin": [
+				11.8,
+				14.5,
+				33.16999999999999
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T19",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret5_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T19",
+			"path": "Turrets/T19/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret5_guns",
+			"name": "Guns",
+			"origin": [
+				-2.21494541182724e-16,
+				1.35,
+				1.8086401837406272
+			],
+			"parent": "Turrets/T19",
+			"path": "Turrets/T19/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 3.2479999999999998,
+				"barrel_r": 0.045599999999999995,
+				"barrels": 1
+			},
+			"name": "T20",
+			"origin": [
+				11.8,
+				17.05,
+				-18.830000000000013
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T20",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret2_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T20",
+			"path": "Turrets/T20/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_turret2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "Turrets/T20",
+			"path": "Turrets/T20/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 0.0
+			},
+			"name": "A0",
+			"origin": [
+				6.5,
+				25.200000000000003,
+				-14.730000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 0.0
+			},
+			"name": "A1",
+			"origin": [
+				8.5,
+				25.200000000000003,
+				-14.730000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 0.0
+			},
+			"name": "A2",
+			"origin": [
+				10.5,
+				25.200000000000003,
+				-14.730000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 0.0
+			},
+			"name": "A3",
+			"origin": [
+				12.5,
+				25.200000000000003,
+				-14.730000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 0.0
+			},
+			"name": "A4",
+			"origin": [
+				14.5,
+				25.200000000000003,
+				-14.730000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 0.0
+			},
+			"name": "A5",
+			"origin": [
+				16.5,
+				25.200000000000003,
+				-14.730000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 3.141592653589793
+			},
+			"name": "A6",
+			"origin": [
+				6.5,
+				25.200000000000003,
+				18.169999999999987
+			],
+			"parent": "AA",
+			"path": "AA/A6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 3.141592653589793
+			},
+			"name": "A7",
+			"origin": [
+				8.5,
+				25.200000000000003,
+				18.169999999999987
+			],
+			"parent": "AA",
+			"path": "AA/A7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 3.141592653589793
+			},
+			"name": "A8",
+			"origin": [
+				10.5,
+				25.200000000000003,
+				18.169999999999987
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 3.141592653589793
+			},
+			"name": "A9",
+			"origin": [
+				12.5,
+				25.200000000000003,
+				18.169999999999987
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 3.141592653589793
+			},
+			"name": "A10",
+			"origin": [
+				14.5,
+				25.200000000000003,
+				18.169999999999987
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 3.141592653589793
+			},
+			"name": "A11",
+			"origin": [
+				16.5,
+				25.200000000000003,
+				18.169999999999987
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A12",
+			"origin": [
+				14.678260869565218,
+				12.05,
+				-90.83000000000001
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A13",
+			"origin": [
+				15.02608695652174,
+				12.05,
+				-88.83000000000001
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A14",
+			"origin": [
+				13.9,
+				12.05,
+				97.16999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A15",
+			"origin": [
+				13.9,
+				12.05,
+				99.66999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A16",
+			"origin": [
+				13.9,
+				12.05,
+				102.66999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A16",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A17",
+			"origin": [
+				13.9,
+				12.05,
+				105.66999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A17",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A18",
+			"origin": [
+				-14.678260869565218,
+				12.05,
+				-90.83000000000001
+			],
+			"parent": "AA",
+			"path": "AA/A18",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A19",
+			"origin": [
+				-15.02608695652174,
+				12.100000000000001,
+				-88.83000000000001
+			],
+			"parent": "AA",
+			"path": "AA/A19",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A20",
+			"origin": [
+				-13.9,
+				12.05,
+				97.16999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A20",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A20",
+			"path": "AA/A20/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A20",
+			"path": "AA/A20/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A21",
+			"origin": [
+				-13.9,
+				12.05,
+				99.66999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A21",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A21",
+			"path": "AA/A21/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A21",
+			"path": "AA/A21/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A22",
+			"origin": [
+				-13.9,
+				12.05,
+				102.66999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A22",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A22",
+			"path": "AA/A22/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A22",
+			"path": "AA/A22/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "50cal",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A23",
+			"origin": [
+				-13.9,
+				12.05,
+				105.66999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A23",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A23",
+			"path": "AA/A23/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "AA/A23",
+			"path": "AA/A23/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lexington_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:lexington"
+}

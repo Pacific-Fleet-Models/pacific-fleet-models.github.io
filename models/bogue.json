@@ -1,0 +1,1297 @@
+{
+	"aabb": [
+		-17.4916,
+		-7.09,
+		-75.55,
+		35.8916,
+		45.09,
+		151.9916
+	],
+	"catalog": "us_pacific_models",
+	"id": "bogue",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Bogue",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 5.312,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T0",
+			"origin": [
+				11.2,
+				7.68,
+				55.45
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 5.312,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T1",
+			"origin": [
+				-11.2,
+				7.68,
+				55.45
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.25,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": 0.0
+			},
+			"name": "A0",
+			"origin": [
+				0.0,
+				13.100000000000001,
+				-71.64999999999999
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.1,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A1",
+			"origin": [
+				11.548563368630045,
+				8.4,
+				-39.55
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A2",
+			"origin": [
+				11.548563368630045,
+				8.4,
+				-29.549999999999997
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A3",
+			"origin": [
+				-11.548563368630045,
+				8.4,
+				-39.55
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A4",
+			"origin": [
+				-11.548563368630045,
+				8.4,
+				-29.549999999999997
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": 3.141592653589793
+			},
+			"name": "A5",
+			"origin": [
+				0.0,
+				10.3,
+				66.05
+			],
+			"parent": "AA",
+			"path": "AA/A5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.1,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": 3.141592653589793
+			},
+			"name": "A6",
+			"origin": [
+				0.0,
+				8.8,
+				73.05
+			],
+			"parent": "AA",
+			"path": "AA/A6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.1,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A7",
+			"origin": [
+				-14.1,
+				13.8,
+				36.45
+			],
+			"parent": "AA",
+			"path": "AA/A7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.1,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A8",
+			"origin": [
+				-13.549999999999999,
+				13.950000000000001,
+				-51.55
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A9",
+			"origin": [
+				-13.549999999999999,
+				13.950000000000001,
+				-42.55
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A10",
+			"origin": [
+				13.549999999999999,
+				13.950000000000001,
+				-47.55
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A11",
+			"origin": [
+				-13.549999999999999,
+				13.950000000000001,
+				-3.549999999999997
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A12",
+			"origin": [
+				13.549999999999999,
+				13.950000000000001,
+				-3.549999999999997
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A13",
+			"origin": [
+				-13.549999999999999,
+				13.950000000000001,
+				52.95
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:bogue"
+}

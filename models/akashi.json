@@ -1,0 +1,421 @@
+{
+	"aabb": [
+		-10.712207540113301,
+		-6.93745709337019,
+		-79.27547367404095,
+		21.424415080226602,
+		40.65327949892873,
+		158.98850512421023
+	],
+	"catalog": "transport_models",
+	"id": "akashi",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Akashi",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T0",
+			"origin": [
+				0.0,
+				10.1,
+				-65.7775
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T1",
+			"origin": [
+				0.0,
+				9.49,
+				68.155
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.029199522301288815,
+				0.0,
+				-0.9995736030415051,
+				0.0,
+				1.0,
+				0.0,
+				0.9995736030415051,
+				0.0,
+				-0.029199522301288815
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.6
+			},
+			"name": "A0",
+			"origin": [
+				-8.0,
+				10.2,
+				47.550000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.029199522301288815,
+				0.0,
+				0.9995736030415051,
+				0.0,
+				1.0,
+				0.0,
+				-0.9995736030415051,
+				0.0,
+				-0.029199522301288815
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.6
+			},
+			"name": "A1",
+			"origin": [
+				8.0,
+				10.2,
+				47.550000000000004
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akashi_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:akashi"
+}

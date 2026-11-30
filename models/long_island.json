@@ -1,0 +1,1809 @@
+{
+	"aabb": [
+		-13.770199999999999,
+		-7.8,
+		-75.0,
+		27.5702,
+		34.06,
+		150.40000000000003
+	],
+	"catalog": "us_pacific_models",
+	"id": "long_island",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "LongIsland",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 3.2479999999999998,
+				"barrel_r": 0.045599999999999995,
+				"barrels": 1
+			},
+			"name": "T0",
+			"origin": [
+				4.6,
+				11.78,
+				-66.6
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 3.2479999999999998,
+				"barrel_r": 0.045599999999999995,
+				"barrels": 1
+			},
+			"name": "T1",
+			"origin": [
+				-4.6,
+				11.78,
+				-66.6
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.544,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T2",
+			"origin": [
+				0.0,
+				8.6,
+				70.0
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.37,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A0",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				-44.0
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A1",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				-38.666666666666664
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A2",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				-33.333333333333336
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A3",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				-28.0
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A4",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				-44.0
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A5",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				-38.666666666666664
+			],
+			"parent": "AA",
+			"path": "AA/A5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A6",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				-33.333333333333336
+			],
+			"parent": "AA",
+			"path": "AA/A6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A7",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				-28.0
+			],
+			"parent": "AA",
+			"path": "AA/A7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A8",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				1.0
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A9",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				9.0
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A10",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				17.0
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A11",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				1.0
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A12",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				9.0
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A13",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				17.0
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A14",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				49.0
+			],
+			"parent": "AA",
+			"path": "AA/A14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A15",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				54.0
+			],
+			"parent": "AA",
+			"path": "AA/A15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A16",
+			"origin": [
+				-12.049999999999999,
+				13.55,
+				59.0
+			],
+			"parent": "AA",
+			"path": "AA/A16",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A17",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				54.0
+			],
+			"parent": "AA",
+			"path": "AA/A17",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A18",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				57.5
+			],
+			"parent": "AA",
+			"path": "AA/A18",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A19",
+			"origin": [
+				12.049999999999999,
+				13.55,
+				61.0
+			],
+			"parent": "AA",
+			"path": "AA/A19",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "long_island_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:long_island"
+}

@@ -1293,6 +1293,222 @@
 			"parent": "",
 			"path": "AAFar",
 			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Planes",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Planes",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.9800665778412415,
+				0.0,
+				-0.19866933079506152,
+				0.0,
+				0.9999999999999999,
+				0.0,
+				0.19866933079506152,
+				0.0,
+				-0.9800665778412415
+			],
+			"meta": {
+				"plane": "os2u"
+			},
+			"name": "P0",
+			"origin": [
+				0.39401854533466185,
+				8.195,
+				78.89124549201067
+			],
+			"parent": "Planes",
+			"path": "Planes/P0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_mesh",
+			"name": "Plane",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Planes/P0",
+			"path": "Planes/P0/Plane",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				2.9,
+				-2.98
+			],
+			"parent": "Planes/P0",
+			"path": "Planes/P0/Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_cradle",
+			"name": "Cradle",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Planes/P0",
+			"path": "Planes/P0/Cradle",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"plane": "os2u"
+			},
+			"name": "P1",
+			"origin": [
+				-3.061616997868383e-16,
+				5.025,
+				1.5
+			],
+			"parent": "Turrets/T2/House",
+			"path": "Turrets/T2/House/P1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_mesh",
+			"name": "Plane",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2/House/P1",
+			"path": "Turrets/T2/House/P1/Plane",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				2.9,
+				-2.98
+			],
+			"parent": "Turrets/T2/House/P1",
+			"path": "Turrets/T2/House/P1/Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_cradle",
+			"name": "Cradle",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2/House/P1",
+			"path": "Turrets/T2/House/P1/Cradle",
+			"visible": true
 		}
 	],
 	"scene": "pfkit:colorado"

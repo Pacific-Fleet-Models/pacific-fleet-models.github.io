@@ -1,0 +1,788 @@
+{
+	"aabb": [
+		-6.664981446536602,
+		-4.98160497640189,
+		-67.22267367404095,
+		13.329962893073205,
+		29.271427381960432,
+		134.9072051242102
+	],
+	"catalog": "ijn_destroyer_models",
+	"id": "akizuki",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Akizuki",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T0",
+			"origin": [
+				0.0,
+				5.660000000000001,
+				-43.212399999999995
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.35,
+				-1.191561005436087
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T1",
+			"origin": [
+				0.0,
+				7.453333333333333,
+				-35.294599999999996
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.35,
+				-1.191561005436087
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T2",
+			"origin": [
+				0.0,
+				5.1675,
+				30.463399999999993
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				-1.4592413712961058e-16,
+				1.35,
+				1.191561005436087
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T3",
+			"origin": [
+				0.0,
+				3.0475,
+				39.589
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				-1.4592413712961058e-16,
+				1.35,
+				1.191561005436087
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.6216099682706644,
+				0.0,
+				-0.7833269096274834,
+				0.0,
+				1.0,
+				0.0,
+				0.7833269096274834,
+				0.0,
+				0.6216099682706644
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 0.9
+			},
+			"name": "A0",
+			"origin": [
+				-4.95,
+				7.283333333333333,
+				-18.8551
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.6216099682706644,
+				0.0,
+				0.7833269096274834,
+				0.0,
+				1.0,
+				0.0,
+				-0.7833269096274834,
+				0.0,
+				0.6216099682706644
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -0.9
+			},
+			"name": "A1",
+			"origin": [
+				4.95,
+				7.283333333333333,
+				-18.8551
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0007963267107332633,
+				0.0,
+				-0.9999996829318346,
+				0.0,
+				1.0,
+				0.0,
+				0.9999996829318346,
+				0.0,
+				0.0007963267107332633
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.57
+			},
+			"name": "A2",
+			"origin": [
+				-2.35,
+				5.279333333333334,
+				3.489200000000003
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.0007963267107332633,
+				0.0,
+				0.9999996829318346,
+				0.0,
+				1.0,
+				0.0,
+				-0.9999996829318346,
+				0.0,
+				0.0007963267107332633
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.57
+			},
+			"name": "A3",
+			"origin": [
+				2.35,
+				5.279333333333334,
+				3.489200000000003
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 3.141592653589793
+			},
+			"name": "A4",
+			"origin": [
+				0.0,
+				3.5745000000000005,
+				52.203799999999994
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akizuki_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:akizuki"
+}

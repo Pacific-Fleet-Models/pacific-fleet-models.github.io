@@ -1,9 +1,9 @@
 {
 	"aabb": [
-		-11.312113158949396,
+		-10.172108131160318,
 		-7.2200176845745645,
 		-93.0,
-		22.624226317898792,
+		20.344216262320636,
 		54.2872904118473,
 		186.32553145016925
 	],
@@ -1072,6 +1072,222 @@
 			],
 			"parent": "",
 			"path": "AAFar",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Planes",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Planes",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.9950041652780258,
+				0.0,
+				-0.09983341664682815,
+				0.0,
+				1.0,
+				0.0,
+				0.09983341664682815,
+				0.0,
+				0.9950041652780258
+			],
+			"meta": {
+				"plane": "os2u"
+			},
+			"name": "P0",
+			"origin": [
+				-5.87714371645911,
+				12.56621212121212,
+				-4.622192876088537
+			],
+			"parent": "Planes",
+			"path": "Planes/P0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_mesh",
+			"name": "Plane",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Planes/P0",
+			"path": "Planes/P0/Plane",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				2.9,
+				-2.98
+			],
+			"parent": "Planes/P0",
+			"path": "Planes/P0/Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_cradle",
+			"name": "Cradle",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Planes/P0",
+			"path": "Planes/P0/Cradle",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.9950041652780258,
+				0.0,
+				0.09983341664682815,
+				0.0,
+				1.0,
+				0.0,
+				-0.09983341664682815,
+				0.0,
+				0.9950041652780258
+			],
+			"meta": {
+				"plane": "os2u"
+			},
+			"name": "P1",
+			"origin": [
+				5.87714371645911,
+				12.56621212121212,
+				-4.622192876088537
+			],
+			"parent": "Planes",
+			"path": "Planes/P1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_mesh",
+			"name": "Plane",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Planes/P1",
+			"path": "Planes/P1/Plane",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				2.9,
+				-2.98
+			],
+			"parent": "Planes/P1",
+			"path": "Planes/P1/Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_cradle",
+			"name": "Cradle",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Planes/P1",
+			"path": "Planes/P1/Cradle",
 			"visible": true
 		}
 	],

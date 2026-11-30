@@ -1,10 +1,10 @@
 {
 	"aabb": [
-		-15.377012048983298,
-		-8.7,
+		-17.862,
+		-9.557999999999998,
 		-85.65,
-		30.754024097966596,
-		48.620447516434055,
+		35.724,
+		59.618,
 		171.6990314501693
 	],
 	"catalog": "us_pacific_models",
@@ -92,14 +92,14 @@
 			"meta": {
 				"aft": false,
 				"barrel_len": 12.6444,
-				"barrel_r": 0.3,
+				"barrel_r": 0.183,
 				"barrels": 2
 			},
 			"name": "T0",
 			"origin": [
 				0.0,
-				7.72,
-				-53.103
+				6.861333333333333,
+				-51.2187
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T0",
@@ -166,14 +166,14 @@
 			"meta": {
 				"aft": false,
 				"barrel_len": 12.6444,
-				"barrel_r": 0.3,
+				"barrel_r": 0.183,
 				"barrels": 2
 			},
 			"name": "T1",
 			"origin": [
 				0.0,
-				10.396666666666668,
-				-41.9685
+				9.5872,
+				-41.4546
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T1",
@@ -191,7 +191,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret0_house",
+			"mesh": "wyoming_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -214,7 +214,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret0_guns",
+			"mesh": "wyoming_turret1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -240,14 +240,14 @@
 			"meta": {
 				"aft": true,
 				"barrel_len": 12.6444,
-				"barrel_r": 0.3,
+				"barrel_r": 0.183,
 				"barrels": 2
 			},
 			"name": "T2",
 			"origin": [
 				0.0,
-				7.213333333333334,
-				5.139000000000005
+				9.1724,
+				7.091819999999999
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T2",
@@ -265,7 +265,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret1_house",
+			"mesh": "wyoming_turret2_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -288,7 +288,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret1_guns",
+			"mesh": "wyoming_turret2_guns",
 			"name": "Guns",
 			"origin": [
 				-3.0057956450468545e-16,
@@ -314,14 +314,14 @@
 			"meta": {
 				"aft": true,
 				"barrel_len": 12.6444,
-				"barrel_r": 0.3,
+				"barrel_r": 0.183,
 				"barrels": 2
 			},
 			"name": "T3",
 			"origin": [
 				0.0,
-				7.160606060606061,
-				19.6995
+				6.127466666666667,
+				18.63744
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T3",
@@ -339,7 +339,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret1_house",
+			"mesh": "wyoming_turret3_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -362,7 +362,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret1_guns",
+			"mesh": "wyoming_turret3_guns",
 			"name": "Guns",
 			"origin": [
 				-3.0057956450468545e-16,
@@ -388,14 +388,14 @@
 			"meta": {
 				"aft": true,
 				"barrel_len": 12.6444,
-				"barrel_r": 0.3,
+				"barrel_r": 0.183,
 				"barrels": 2
 			},
 			"name": "T4",
 			"origin": [
 				0.0,
-				10.075757575757576,
-				43.68150000000001
+				9.016666666666666,
+				47.10750000000001
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T4",
@@ -413,7 +413,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret1_house",
+			"mesh": "wyoming_turret4_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -436,7 +436,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret1_guns",
+			"mesh": "wyoming_turret4_guns",
 			"name": "Guns",
 			"origin": [
 				-3.0057956450468545e-16,
@@ -462,14 +462,14 @@
 			"meta": {
 				"aft": true,
 				"barrel_len": 12.6444,
-				"barrel_r": 0.3,
+				"barrel_r": 0.183,
 				"barrels": 2
 			},
 			"name": "T5",
 			"origin": [
 				0.0,
-				7.03030303030303,
-				56.528999999999996
+				6.0,
+				59.955
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T5",
@@ -487,7 +487,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret1_house",
+			"mesh": "wyoming_turret3_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -510,7 +510,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wyoming_turret1_guns",
+			"mesh": "wyoming_turret3_guns",
 			"name": "Guns",
 			"origin": [
 				-3.0057956450468545e-16,
@@ -519,6 +519,3214 @@
 			],
 			"parent": "Turrets/T5",
 			"path": "Turrets/T5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.2617993877991494,
+				"kind": "40mm",
+				"yaw": 0.0
+			},
+			"name": "A0",
+			"origin": [
+				8.6,
+				11.86,
+				-31.1766
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A1",
+			"origin": [
+				8.6,
+				10.75,
+				-31.1766
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.2617993877991494,
+				"kind": "40mm",
+				"yaw": 0.0
+			},
+			"name": "A2",
+			"origin": [
+				9.6,
+				8.5,
+				2.5695000000000023
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A3",
+			"origin": [
+				9.6,
+				7.4,
+				2.5695000000000023
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.2617993877991494,
+				"kind": "40mm",
+				"yaw": 0.0
+			},
+			"name": "A4",
+			"origin": [
+				9.8,
+				8.160666666666668,
+				35.8017
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A5",
+			"origin": [
+				9.8,
+				7.1000000000000005,
+				35.8017
+			],
+			"parent": "AA",
+			"path": "AA/A5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A6",
+			"origin": [
+				5.798,
+				7.2,
+				-62.568
+			],
+			"parent": "AA",
+			"path": "AA/A6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A7",
+			"origin": [
+				5.798,
+				7.15,
+				-60.768
+			],
+			"parent": "AA",
+			"path": "AA/A7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A8",
+			"origin": [
+				8.850349999999999,
+				6.75,
+				-48.00750000000001
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A9",
+			"origin": [
+				8.850349999999999,
+				6.7,
+				-46.20750000000001
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A10",
+			"origin": [
+				14.749999999999998,
+				6.15,
+				16.166437499999997
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A11",
+			"origin": [
+				14.749999999999998,
+				6.1000000000000005,
+				19.378312500000007
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A12",
+			"origin": [
+				14.749999999999998,
+				6.1000000000000005,
+				22.590187499999995
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A13",
+			"origin": [
+				14.749999999999998,
+				6.1000000000000005,
+				25.8020625
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A14",
+			"origin": [
+				14.023249999999999,
+				6.0,
+				45.39450000000001
+			],
+			"parent": "AA",
+			"path": "AA/A14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A15",
+			"origin": [
+				14.023249999999999,
+				6.0,
+				48.82050000000001
+			],
+			"parent": "AA",
+			"path": "AA/A15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A16",
+			"origin": [
+				10.238093749999994,
+				6.0,
+				65.73637500000001
+			],
+			"parent": "AA",
+			"path": "AA/A16",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A17",
+			"origin": [
+				10.238093749999994,
+				6.0,
+				68.734125
+			],
+			"parent": "AA",
+			"path": "AA/A17",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A18",
+			"origin": [
+				4.2,
+				11.950000000000001,
+				-8.350875000000004
+			],
+			"parent": "AA",
+			"path": "AA/A18",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A19",
+			"origin": [
+				4.2,
+				11.950000000000001,
+				-6.209625000000001
+			],
+			"parent": "AA",
+			"path": "AA/A19",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.2617993877991494,
+				"kind": "40mm",
+				"yaw": 0.0
+			},
+			"name": "A20",
+			"origin": [
+				-8.6,
+				11.86,
+				-31.1766
+			],
+			"parent": "AA",
+			"path": "AA/A20",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A20",
+			"path": "AA/A20/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A20",
+			"path": "AA/A20/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A21",
+			"origin": [
+				-8.6,
+				10.75,
+				-31.1766
+			],
+			"parent": "AA",
+			"path": "AA/A21",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A21",
+			"path": "AA/A21/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A21",
+			"path": "AA/A21/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.2617993877991494,
+				"kind": "40mm",
+				"yaw": 0.0
+			},
+			"name": "A22",
+			"origin": [
+				-9.6,
+				8.5,
+				2.5695000000000023
+			],
+			"parent": "AA",
+			"path": "AA/A22",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A22",
+			"path": "AA/A22/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A22",
+			"path": "AA/A22/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A23",
+			"origin": [
+				-9.6,
+				7.4,
+				2.5695000000000023
+			],
+			"parent": "AA",
+			"path": "AA/A23",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A23",
+			"path": "AA/A23/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A23",
+			"path": "AA/A23/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.2617993877991494,
+				"kind": "40mm",
+				"yaw": 0.0
+			},
+			"name": "A24",
+			"origin": [
+				-9.8,
+				8.160666666666668,
+				35.8017
+			],
+			"parent": "AA",
+			"path": "AA/A24",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A24",
+			"path": "AA/A24/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A24",
+			"path": "AA/A24/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A25",
+			"origin": [
+				-9.8,
+				7.1000000000000005,
+				35.8017
+			],
+			"parent": "AA",
+			"path": "AA/A25",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A25",
+			"path": "AA/A25/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A25",
+			"path": "AA/A25/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A26",
+			"origin": [
+				-5.798,
+				7.2,
+				-62.568
+			],
+			"parent": "AA",
+			"path": "AA/A26",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A26",
+			"path": "AA/A26/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A26",
+			"path": "AA/A26/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A27",
+			"origin": [
+				-5.798,
+				7.15,
+				-60.768
+			],
+			"parent": "AA",
+			"path": "AA/A27",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A27",
+			"path": "AA/A27/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A27",
+			"path": "AA/A27/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A28",
+			"origin": [
+				-8.850349999999999,
+				6.75,
+				-48.00750000000001
+			],
+			"parent": "AA",
+			"path": "AA/A28",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A28",
+			"path": "AA/A28/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A28",
+			"path": "AA/A28/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A29",
+			"origin": [
+				-8.850349999999999,
+				6.7,
+				-46.20750000000001
+			],
+			"parent": "AA",
+			"path": "AA/A29",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A29",
+			"path": "AA/A29/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A29",
+			"path": "AA/A29/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A30",
+			"origin": [
+				-14.749999999999998,
+				6.15,
+				16.166437499999997
+			],
+			"parent": "AA",
+			"path": "AA/A30",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A30",
+			"path": "AA/A30/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A30",
+			"path": "AA/A30/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A31",
+			"origin": [
+				-14.749999999999998,
+				6.1000000000000005,
+				19.378312500000007
+			],
+			"parent": "AA",
+			"path": "AA/A31",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A31",
+			"path": "AA/A31/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A31",
+			"path": "AA/A31/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A32",
+			"origin": [
+				-14.749999999999998,
+				6.1000000000000005,
+				22.590187499999995
+			],
+			"parent": "AA",
+			"path": "AA/A32",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A32",
+			"path": "AA/A32/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A32",
+			"path": "AA/A32/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A33",
+			"origin": [
+				-14.749999999999998,
+				6.1000000000000005,
+				25.8020625
+			],
+			"parent": "AA",
+			"path": "AA/A33",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A33",
+			"path": "AA/A33/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A33",
+			"path": "AA/A33/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A34",
+			"origin": [
+				-14.023249999999999,
+				6.0,
+				45.39450000000001
+			],
+			"parent": "AA",
+			"path": "AA/A34",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A34",
+			"path": "AA/A34/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A34",
+			"path": "AA/A34/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A35",
+			"origin": [
+				-14.023249999999999,
+				6.0,
+				48.82050000000001
+			],
+			"parent": "AA",
+			"path": "AA/A35",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A35",
+			"path": "AA/A35/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A35",
+			"path": "AA/A35/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A36",
+			"origin": [
+				-10.238093749999994,
+				6.0,
+				65.73637500000001
+			],
+			"parent": "AA",
+			"path": "AA/A36",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A36",
+			"path": "AA/A36/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A36",
+			"path": "AA/A36/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A37",
+			"origin": [
+				-10.238093749999994,
+				6.0,
+				68.734125
+			],
+			"parent": "AA",
+			"path": "AA/A37",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A37",
+			"path": "AA/A37/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A37",
+			"path": "AA/A37/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A38",
+			"origin": [
+				-4.2,
+				11.950000000000001,
+				-8.350875000000004
+			],
+			"parent": "AA",
+			"path": "AA/A38",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A38",
+			"path": "AA/A38/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A38",
+			"path": "AA/A38/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A39",
+			"origin": [
+				-4.2,
+				11.950000000000001,
+				-6.209625000000001
+			],
+			"parent": "AA",
+			"path": "AA/A39",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A39",
+			"path": "AA/A39/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A39",
+			"path": "AA/A39/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.2617993877991494,
+				"kind": "40mm",
+				"yaw": 0.0
+			},
+			"name": "A40",
+			"origin": [
+				0.0,
+				7.9,
+				76.2285
+			],
+			"parent": "AA",
+			"path": "AA/A40",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A40",
+			"path": "AA/A40/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A40",
+			"path": "AA/A40/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "40mm",
+				"yaw": 3.141592653589793
+			},
+			"name": "A41",
+			"origin": [
+				0.0,
+				6.800000000000001,
+				76.2285
+			],
+			"parent": "AA",
+			"path": "AA/A41",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A41",
+			"path": "AA/A41/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.15,
+				0.0
+			],
+			"parent": "AA/A41",
+			"path": "AA/A41/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wyoming_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		},
+		{
+			"basis": [
+				-1.0,
+				0.0,
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
+			],
+			"meta": {
+				"plane": "os2u"
+			},
+			"name": "P0",
+			"origin": [
+				-3.061616997868384e-16,
+				4.625,
+				1.5000000000000009
+			],
+			"parent": "Turrets/T2/House",
+			"path": "Turrets/T2/House/P0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_mesh",
+			"name": "Plane",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2/House/P0",
+			"path": "Turrets/T2/House/P0/Plane",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				2.9,
+				-2.98
+			],
+			"parent": "Turrets/T2/House/P0",
+			"path": "Turrets/T2/House/P0/Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_cradle",
+			"name": "Cradle",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2/House/P0",
+			"path": "Turrets/T2/House/P0/Cradle",
 			"visible": true
 		}
 	],

@@ -147,8 +147,17 @@ const loader = new THREE.GLTFLoader();
 const meshCache = {};
 function loadMesh(name) {
   if (!meshCache[name]) {
-    meshCache[name] = new Promise((resolve, reject) =>
-      loader.load("../meshes/" + name + ".glb", g => resolve(g.scene), undefined, reject));
+    // the meshes are stored gzipped
+    meshCache[name] = (async () => {
+      const r = await fetch("../meshes/" + name + ".glb.gz");
+      if (!r.ok) throw new Error(name);
+      let raw = await r.arrayBuffer();
+      const h = new Uint8Array(raw, 0, 2);
+      if (h[0] === 0x1f && h[1] === 0x8b) {
+        raw = await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+      }
+      return new Promise((resolve, reject) => loader.parse(raw, "", g => resolve(g.scene), reject));
+    })();
   }
   return meshCache[name];
 }
