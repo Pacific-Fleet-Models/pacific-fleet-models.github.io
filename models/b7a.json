@@ -1,0 +1,129 @@
+{
+	"aabb": [
+		-7.2,
+		-2.3182083540439145,
+		-5.565,
+		14.4,
+		4.488208354043916,
+		11.07
+	],
+	"catalog": "aircraft_models",
+	"id": "b7a",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "B7a",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b7a_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b7a_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				0.0,
+				-5.115
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b7a_part_gear_down",
+			"name": "GearDown",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "GearDown",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b7a_part_torpedo",
+			"name": "Torpedo",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Torpedo",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:b7a"
+}

@@ -1,0 +1,129 @@
+{
+	"aabb": [
+		-6.25,
+		-2.148293670518014,
+		-5.32,
+		12.5,
+		4.108293670518014,
+		10.670000000000009
+	],
+	"catalog": "aircraft_models",
+	"id": "c6n",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "C6n",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "c6n_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "c6n_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				0.0,
+				-4.87
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "c6n_part_gear_down",
+			"name": "GearDown",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "GearDown",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "c6n_part_stores",
+			"name": "Stores",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Stores",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:c6n"
+}

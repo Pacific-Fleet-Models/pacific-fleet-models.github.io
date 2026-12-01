@@ -1,0 +1,129 @@
+{
+	"aabb": [
+		-11.3,
+		-3.047653796962269,
+		-7.95000000000001,
+		22.6,
+		6.067653796962269,
+		15.800000000000022
+	],
+	"catalog": "aircraft_models",
+	"id": "ki57",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Ki57",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "ki57_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "ki57_part_prop",
+			"name": "Prop",
+			"origin": [
+				-2.7,
+				-0.65,
+				-5.670000000000001
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "ki57_part_prop2",
+			"name": "Prop2",
+			"origin": [
+				2.7,
+				-0.65,
+				-5.670000000000001
+			],
+			"parent": "",
+			"path": "Prop2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "ki57_part_gear_down",
+			"name": "GearDown",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "GearDown",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:ki57"
+}

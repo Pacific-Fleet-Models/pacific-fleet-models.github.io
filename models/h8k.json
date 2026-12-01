@@ -1,0 +1,221 @@
+{
+	"aabb": [
+		-19.0,
+		-2.6030000000000006,
+		-15.062574355270478,
+		38.0,
+		8.353000000000002,
+		29.845273606409005
+	],
+	"catalog": "aircraft_models",
+	"id": "h8k",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "H8k",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h8k_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h8k_part_turret",
+			"name": "Turret",
+			"origin": [
+				0.0,
+				0.75,
+				-13.665
+			],
+			"parent": "",
+			"path": "Turret",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h8k_part_turret2",
+			"name": "Turret2",
+			"origin": [
+				0.0,
+				2.35,
+				-1.2649999999999988
+			],
+			"parent": "",
+			"path": "Turret2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h8k_part_turret3",
+			"name": "Turret3",
+			"origin": [
+				0.0,
+				1.15,
+				13.435
+			],
+			"parent": "",
+			"path": "Turret3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h8k_part_prop",
+			"name": "Prop",
+			"origin": [
+				-4.1,
+				2.2,
+				-9.385
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h8k_part_prop2",
+			"name": "Prop2",
+			"origin": [
+				4.1,
+				2.2,
+				-9.385
+			],
+			"parent": "",
+			"path": "Prop2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h8k_part_prop3",
+			"name": "Prop3",
+			"origin": [
+				-8.4,
+				2.45,
+				-9.385
+			],
+			"parent": "",
+			"path": "Prop3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h8k_part_prop4",
+			"name": "Prop4",
+			"origin": [
+				8.4,
+				2.45,
+				-9.385
+			],
+			"parent": "",
+			"path": "Prop4",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:h8k"
+}

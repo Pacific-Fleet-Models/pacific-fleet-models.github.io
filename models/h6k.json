@@ -1,0 +1,175 @@
+{
+	"aabb": [
+		-20.0,
+		-1.903,
+		-13.012323300515265,
+		40.0,
+		6.660766814643798,
+		26.445272343389888
+	],
+	"catalog": "aircraft_models",
+	"id": "h6k",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "H6k",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h6k_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h6k_part_turret",
+			"name": "Turret",
+			"origin": [
+				0.0,
+				0.8,
+				12.185
+			],
+			"parent": "",
+			"path": "Turret",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h6k_part_prop",
+			"name": "Prop",
+			"origin": [
+				-3.6,
+				3.05,
+				-7.835
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h6k_part_prop2",
+			"name": "Prop2",
+			"origin": [
+				3.6,
+				3.05,
+				-7.835
+			],
+			"parent": "",
+			"path": "Prop2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h6k_part_prop3",
+			"name": "Prop3",
+			"origin": [
+				-8.0,
+				3.25,
+				-7.835
+			],
+			"parent": "",
+			"path": "Prop3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "h6k_part_prop4",
+			"name": "Prop4",
+			"origin": [
+				8.0,
+				3.25,
+				-7.835
+			],
+			"parent": "",
+			"path": "Prop4",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:h6k"
+}

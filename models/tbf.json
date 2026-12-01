@@ -1,0 +1,198 @@
+{
+	"aabb": [
+		-8.26599979400635,
+		-1.85925531387329,
+		-6.23999977111816,
+		16.5319995880127,
+		4.25660085678101,
+		12.4799995422363
+	],
+	"catalog": "aircraft_models",
+	"id": "tbf",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Tbf",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbf_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbf_part_bay_door_l",
+			"name": "BayDoorL",
+			"origin": [
+				-0.385079979896545,
+				-1.05010616779327,
+				-0.998399972915649
+			],
+			"parent": "",
+			"path": "BayDoorL",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbf_part_bay_door_r",
+			"name": "BayDoorR",
+			"origin": [
+				0.385079979896545,
+				-1.05010616779327,
+				-0.998399972915649
+			],
+			"parent": "",
+			"path": "BayDoorR",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbf_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				0.0,
+				-6.23999977111816
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbf_part_turret",
+			"name": "Turret",
+			"origin": [
+				0.0,
+				0.996914267539978,
+				0.249599993228912
+			],
+			"parent": "",
+			"path": "Turret",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbf_part_turret_gun",
+			"name": "TurretGun",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turret",
+			"path": "Turret/TurretGun",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbf_part_ventral_gun",
+			"name": "VentralGun",
+			"origin": [
+				0.0,
+				-0.791956305503845,
+				1.68480002880096
+			],
+			"parent": "",
+			"path": "VentralGun",
+			"visible": true
+		}
+	],
+	"scene": "res://assets/aircraft/tbf.tscn"
+}

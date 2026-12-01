@@ -1,0 +1,267 @@
+{
+	"aabb": [
+		-15.81,
+		-3.497013923406524,
+		-11.341265609549666,
+		31.62,
+		8.147013923406528,
+		23.007916901285675
+	],
+	"catalog": "aircraft_models",
+	"id": "b17",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "B17",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_part_turret",
+			"name": "Turret",
+			"origin": [
+				0.0,
+				1.22,
+				-5.19
+			],
+			"parent": "",
+			"path": "Turret",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_part_turret2",
+			"name": "Turret2",
+			"origin": [
+				0.0,
+				-1.28,
+				0.009999999999999787
+			],
+			"parent": "",
+			"path": "Turret2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_part_turret3",
+			"name": "Turret3",
+			"origin": [
+				0.0,
+				0.42,
+				10.46
+			],
+			"parent": "",
+			"path": "Turret3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_part_turret4",
+			"name": "Turret4",
+			"origin": [
+				0.0,
+				-1.0,
+				-9.89
+			],
+			"parent": "",
+			"path": "Turret4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_part_prop",
+			"name": "Prop",
+			"origin": [
+				-3.35,
+				-0.35,
+				-8.31
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_part_prop2",
+			"name": "Prop2",
+			"origin": [
+				3.35,
+				-0.35,
+				-8.31
+			],
+			"parent": "",
+			"path": "Prop2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_part_prop3",
+			"name": "Prop3",
+			"origin": [
+				-6.9,
+				-0.08,
+				-7.71
+			],
+			"parent": "",
+			"path": "Prop3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_part_prop4",
+			"name": "Prop4",
+			"origin": [
+				6.9,
+				-0.08,
+				-7.71
+			],
+			"parent": "",
+			"path": "Prop4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b17_part_gear_down",
+			"name": "GearDown",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "GearDown",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:b17"
+}

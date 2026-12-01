@@ -1,0 +1,175 @@
+{
+	"aabb": [
+		-17.985000000000007,
+		-2.452660751546785,
+		-13.281001833222152,
+		35.97000000000001,
+		7.07578591174919,
+		26.022153541485963
+	],
+	"catalog": "aircraft_models",
+	"id": "pbm",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Pbm",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pbm_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pbm_part_turret",
+			"name": "Turret",
+			"origin": [
+				0.0,
+				0.1,
+				-11.815
+			],
+			"parent": "",
+			"path": "Turret",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pbm_part_turret2",
+			"name": "Turret2",
+			"origin": [
+				0.0,
+				1.8,
+				-1.9649999999999999
+			],
+			"parent": "",
+			"path": "Turret2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pbm_part_turret3",
+			"name": "Turret3",
+			"origin": [
+				0.0,
+				0.95,
+				11.335
+			],
+			"parent": "",
+			"path": "Turret3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pbm_part_prop",
+			"name": "Prop",
+			"origin": [
+				-4.2,
+				2.55,
+				-9.084999999999999
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pbm_part_prop2",
+			"name": "Prop2",
+			"origin": [
+				4.2,
+				2.55,
+				-9.084999999999999
+			],
+			"parent": "",
+			"path": "Prop2",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:pbm"
+}

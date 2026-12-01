@@ -1,0 +1,290 @@
+{
+	"aabb": [
+		-21.52500000000001,
+		-3.7468006322212757,
+		-15.04201673681334,
+		43.05000000000002,
+		9.846800632221276,
+		30.54844321598686
+	],
+	"catalog": "aircraft_models",
+	"id": "b29",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "B29",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_turret",
+			"name": "Turret",
+			"origin": [
+				0.0,
+				1.42,
+				-10.49
+			],
+			"parent": "",
+			"path": "Turret",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_turret2",
+			"name": "Turret2",
+			"origin": [
+				0.0,
+				1.42,
+				3.91
+			],
+			"parent": "",
+			"path": "Turret2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_turret3",
+			"name": "Turret3",
+			"origin": [
+				0.0,
+				-1.43,
+				-10.09
+			],
+			"parent": "",
+			"path": "Turret3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_turret4",
+			"name": "Turret4",
+			"origin": [
+				0.0,
+				-1.2,
+				4.309999999999999
+			],
+			"parent": "",
+			"path": "Turret4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_turret5",
+			"name": "Turret5",
+			"origin": [
+				0.0,
+				0.5,
+				14.21
+			],
+			"parent": "",
+			"path": "Turret5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_prop",
+			"name": "Prop",
+			"origin": [
+				-4.7,
+				0.05,
+				-8.709999999999999
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_prop2",
+			"name": "Prop2",
+			"origin": [
+				4.7,
+				0.05,
+				-8.709999999999999
+			],
+			"parent": "",
+			"path": "Prop2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_prop3",
+			"name": "Prop3",
+			"origin": [
+				-9.35,
+				0.4,
+				-7.909999999999999
+			],
+			"parent": "",
+			"path": "Prop3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_prop4",
+			"name": "Prop4",
+			"origin": [
+				9.35,
+				0.4,
+				-7.909999999999999
+			],
+			"parent": "",
+			"path": "Prop4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "b29_part_gear_down",
+			"name": "GearDown",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "GearDown",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:b29"
+}

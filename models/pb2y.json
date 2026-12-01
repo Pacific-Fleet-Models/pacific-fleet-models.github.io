@@ -1,0 +1,221 @@
+{
+	"aabb": [
+		-17.525,
+		-2.603,
+		-13.075926895701324,
+		35.05,
+		6.743473092389509,
+		25.822028645617912
+	],
+	"catalog": "aircraft_models",
+	"id": "pb2y",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Pb2y",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pb2y_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pb2y_part_turret",
+			"name": "Turret",
+			"origin": [
+				0.0,
+				0.1,
+				-11.58
+			],
+			"parent": "",
+			"path": "Turret",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pb2y_part_turret2",
+			"name": "Turret2",
+			"origin": [
+				0.0,
+				2.05,
+				-0.6799999999999997
+			],
+			"parent": "",
+			"path": "Turret2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pb2y_part_turret3",
+			"name": "Turret3",
+			"origin": [
+				0.0,
+				0.85,
+				11.319999999999999
+			],
+			"parent": "",
+			"path": "Turret3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pb2y_part_prop",
+			"name": "Prop",
+			"origin": [
+				-3.9,
+				2.2,
+				-8.0
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pb2y_part_prop2",
+			"name": "Prop2",
+			"origin": [
+				3.9,
+				2.2,
+				-8.0
+			],
+			"parent": "",
+			"path": "Prop2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pb2y_part_prop3",
+			"name": "Prop3",
+			"origin": [
+				-7.9,
+				2.35,
+				-8.0
+			],
+			"parent": "",
+			"path": "Prop3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pb2y_part_prop4",
+			"name": "Prop4",
+			"origin": [
+				7.9,
+				2.35,
+				-8.0
+			],
+			"parent": "",
+			"path": "Prop4",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:pb2y"
+}

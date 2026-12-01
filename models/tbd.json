@@ -1,0 +1,106 @@
+{
+	"aabb": [
+		-7.6269998550415,
+		-1.56672358512878,
+		-5.33500003814697,
+		15.2540006637573,
+		3.65435290336609,
+		10.6700010299683
+	],
+	"catalog": "aircraft_models",
+	"id": "tbd",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Tbd",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbd_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbd_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				0.0,
+				-5.33500003814697
+			],
+			"parent": "",
+			"path": "Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "tbd_part_rear_gun",
+			"name": "RearGun",
+			"origin": [
+				0.0,
+				0.617421269416809,
+				2.26203989982605
+			],
+			"parent": "",
+			"path": "RearGun",
+			"visible": true
+		}
+	],
+	"scene": "res://assets/aircraft/tbd.tscn"
+}
