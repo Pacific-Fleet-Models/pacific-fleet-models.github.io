@@ -1,1 +1,2766 @@
-{"aabb": [-18.67459003716505, -9.7785, -109.86000000000003, 41.615024295094265, 46.978500000000004, 219.55], "catalog": "ship_models", "id": "hiyo_1944", "nodes": [{"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "name": "Hiyo1944", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_mesh", "name": "Model", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "Model", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "name": "Turrets", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "Turrets", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": false, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T0", "origin": [15.25, 12.5, -52.198159999999994], "parent": "Turrets", "path": "Turrets/T0", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret0_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T0", "path": "Turrets/T0/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret0_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T0", "path": "Turrets/T0/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": false, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T1", "origin": [15.25, 12.5, -35.52983999999999], "parent": "Turrets", "path": "Turrets/T1", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret0_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T1", "path": "Turrets/T1/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret0_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T1", "path": "Turrets/T1/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": true, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T2", "origin": [15.25, 12.5, 35.09120000000001], "parent": "Turrets", "path": "Turrets/T2", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret1_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T2", "path": "Turrets/T2/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret1_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T2", "path": "Turrets/T2/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": false, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T3", "origin": [-15.25, 12.5, -52.198159999999994], "parent": "Turrets", "path": "Turrets/T3", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret0_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T3", "path": "Turrets/T3/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret0_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T3", "path": "Turrets/T3/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": false, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T4", "origin": [-15.25, 12.5, -35.52983999999999], "parent": "Turrets", "path": "Turrets/T4", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret0_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T4", "path": "Turrets/T4/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret0_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T4", "path": "Turrets/T4/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": true, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T5", "origin": [-15.25, 12.5, 35.09120000000001], "parent": "Turrets", "path": "Turrets/T5", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret1_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T5", "path": "Turrets/T5/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_turret1_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T5", "path": "Turrets/T5/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "name": "AA", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "AA", "visible": true}, {"basis": [1.0, 0.0, -0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 0.0}, "name": "A0", "origin": [-4.8, 12.4, 105.71224], "parent": "AA", "path": "AA/A0", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A0", "path": "AA/A0/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A0", "path": "AA/A0/Guns", "visible": true}, {"basis": [1.0, 0.0, -0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 0.0}, "name": "A1", "origin": [4.8, 12.4, 105.71224], "parent": "AA", "path": "AA/A1", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A1", "path": "AA/A1/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A1", "path": "AA/A1/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A2", "origin": [14.950000000000001, 13.68, -60.313], "parent": "AA", "path": "AA/A2", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A2", "path": "AA/A2/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A2", "path": "AA/A2/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A3", "origin": [14.950000000000001, 13.68, 21.931999999999995], "parent": "AA", "path": "AA/A3", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A3", "path": "AA/A3/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A3", "path": "AA/A3/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A4", "origin": [14.950000000000001, 13.68, 43.86399999999999], "parent": "AA", "path": "AA/A4", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A4", "path": "AA/A4/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A4", "path": "AA/A4/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A5", "origin": [14.950000000000001, 13.68, 60.313], "parent": "AA", "path": "AA/A5", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A5", "path": "AA/A5/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A5", "path": "AA/A5/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A6", "origin": [14.950000000000001, 13.68, 28.5116], "parent": "AA", "path": "AA/A6", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A6", "path": "AA/A6/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A6", "path": "AA/A6/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A7", "origin": [14.950000000000001, 13.68, 66.8926], "parent": "AA", "path": "AA/A7", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A7", "path": "AA/A7/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A7", "path": "AA/A7/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A8", "origin": [14.950000000000001, 13.68, -28.5116], "parent": "AA", "path": "AA/A8", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A8", "path": "AA/A8/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A8", "path": "AA/A8/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A9", "origin": [14.950000000000001, 13.68, 15.79103999999999], "parent": "AA", "path": "AA/A9", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A9", "path": "AA/A9/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A9", "path": "AA/A9/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A10", "origin": [-14.950000000000001, 13.68, -21.931999999999995], "parent": "AA", "path": "AA/A10", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A10", "path": "AA/A10/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A10", "path": "AA/A10/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A11", "origin": [-14.950000000000001, 13.68, -8.772799999999995], "parent": "AA", "path": "AA/A11", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A11", "path": "AA/A11/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A11", "path": "AA/A11/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A12", "origin": [-14.950000000000001, 13.68, 16.44899999999999], "parent": "AA", "path": "AA/A12", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A12", "path": "AA/A12/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A12", "path": "AA/A12/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A13", "origin": [-14.950000000000001, 13.68, 60.313], "parent": "AA", "path": "AA/A13", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A13", "path": "AA/A13/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A13", "path": "AA/A13/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A14", "origin": [-14.950000000000001, 13.68, -15.352400000000001], "parent": "AA", "path": "AA/A14", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A14", "path": "AA/A14/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A14", "path": "AA/A14/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A15", "origin": [-14.950000000000001, 13.68, 23.028599999999994], "parent": "AA", "path": "AA/A15", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A15", "path": "AA/A15/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A15", "path": "AA/A15/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A16", "origin": [14.35, 15.3, -76.76199999999999], "parent": "AA", "path": "AA/A16", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A16", "path": "AA/A16/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A16", "path": "AA/A16/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A17", "origin": [14.35, 15.3, -71.93696], "parent": "AA", "path": "AA/A17", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A17", "path": "AA/A17/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A17", "path": "AA/A17/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A18", "origin": [14.35, 15.3, 40.57420000000001], "parent": "AA", "path": "AA/A18", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A18", "path": "AA/A18/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A18", "path": "AA/A18/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A19", "origin": [14.35, 15.3, 78.95519999999999], "parent": "AA", "path": "AA/A19", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A19", "path": "AA/A19/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A19", "path": "AA/A19/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A20", "origin": [14.35, 15.3, 85.09616], "parent": "AA", "path": "AA/A20", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A20", "path": "AA/A20/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A20", "path": "AA/A20/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A21", "origin": [14.35, 15.3, 91.23712], "parent": "AA", "path": "AA/A21", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A21", "path": "AA/A21/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A21", "path": "AA/A21/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A22", "origin": [-14.35, 15.3, -76.76199999999999], "parent": "AA", "path": "AA/A22", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A22", "path": "AA/A22/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A22", "path": "AA/A22/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A23", "origin": [-14.35, 15.3, -71.93696], "parent": "AA", "path": "AA/A23", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A23", "path": "AA/A23/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A23", "path": "AA/A23/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A24", "origin": [-14.35, 15.3, 40.57420000000001], "parent": "AA", "path": "AA/A24", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A24", "path": "AA/A24/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A24", "path": "AA/A24/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A25", "origin": [-14.35, 15.3, 78.95519999999999], "parent": "AA", "path": "AA/A25", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A25", "path": "AA/A25/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A25", "path": "AA/A25/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A26", "origin": [-14.35, 15.3, 85.09616], "parent": "AA", "path": "AA/A26", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A26", "path": "AA/A26/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A26", "path": "AA/A26/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A27", "origin": [-14.35, 15.3, 91.23712], "parent": "AA", "path": "AA/A27", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A27", "path": "AA/A27/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa1_guns", "name": "Guns", "origin": [0.0, 0.95, 0.0], "parent": "AA/A27", "path": "AA/A27/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "hiyo_1944_aa_far", "name": "AAFar", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "AAFar", "visible": true}], "scene": "pfkit:hiyo_1944"}
+{
+	"aabb": [
+		-19.127790037165052,
+		-9.7785,
+		-109.86000000000003,
+		42.06822429509427,
+		46.978500000000004,
+		219.55
+	],
+	"catalog": "ship_models",
+	"id": "hiyo_1944",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Hiyo1944",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_lift0",
+			"name": "Lift0",
+			"origin": [
+				0.0,
+				16.2,
+				-50.445
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.0,
+				16.2,
+				51.545
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T0",
+			"origin": [
+				15.7032,
+				12.5,
+				-52.198159999999994
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T1",
+			"origin": [
+				15.7032,
+				12.5,
+				-35.52983999999999
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T2",
+			"origin": [
+				15.7032,
+				12.5,
+				35.09120000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T3",
+			"origin": [
+				-15.7032,
+				12.5,
+				-52.198159999999994
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T4",
+			"origin": [
+				-15.7032,
+				12.5,
+				-35.52983999999999
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T5",
+			"origin": [
+				-15.7032,
+				12.5,
+				35.09120000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_part_mast0",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast0",
+			"origin": [
+				14.049999999999999,
+				13.299999999999999,
+				26.318399999999997
+			],
+			"parent": "",
+			"path": "Mast0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_part_mast1",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast1",
+			"origin": [
+				14.049999999999999,
+				13.299999999999999,
+				48.25039999999999
+			],
+			"parent": "",
+			"path": "Mast1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_part_mast2",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast2",
+			"origin": [
+				14.049999999999999,
+				13.299999999999999,
+				70.18239999999999
+			],
+			"parent": "",
+			"path": "Mast2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_part_mast3",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast3",
+			"origin": [
+				-14.049999999999999,
+				13.299999999999999,
+				13.159200000000011
+			],
+			"parent": "",
+			"path": "Mast3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_part_mast4",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast4",
+			"origin": [
+				-14.049999999999999,
+				13.299999999999999,
+				29.6082
+			],
+			"parent": "",
+			"path": "Mast4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_part_mast5",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast5",
+			"origin": [
+				-14.049999999999999,
+				13.299999999999999,
+				72.37559999999999
+			],
+			"parent": "",
+			"path": "Mast5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 0.0
+			},
+			"name": "A0",
+			"origin": [
+				-4.8,
+				12.4,
+				105.71224
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 0.0
+			},
+			"name": "A1",
+			"origin": [
+				4.8,
+				12.4,
+				105.71224
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A2",
+			"origin": [
+				14.950000000000001,
+				13.68,
+				-60.313
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A3",
+			"origin": [
+				14.950000000000001,
+				13.68,
+				21.931999999999995
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A4",
+			"origin": [
+				14.950000000000001,
+				13.68,
+				43.86399999999999
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A5",
+			"origin": [
+				14.950000000000001,
+				13.68,
+				60.313
+			],
+			"parent": "AA",
+			"path": "AA/A5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A6",
+			"origin": [
+				14.950000000000001,
+				13.68,
+				28.5116
+			],
+			"parent": "AA",
+			"path": "AA/A6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A7",
+			"origin": [
+				14.950000000000001,
+				13.68,
+				66.8926
+			],
+			"parent": "AA",
+			"path": "AA/A7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A8",
+			"origin": [
+				14.950000000000001,
+				13.68,
+				-28.5116
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A9",
+			"origin": [
+				14.950000000000001,
+				13.68,
+				15.79103999999999
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A10",
+			"origin": [
+				-14.950000000000001,
+				13.68,
+				-21.931999999999995
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A11",
+			"origin": [
+				-14.950000000000001,
+				13.68,
+				-8.772799999999995
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A12",
+			"origin": [
+				-14.950000000000001,
+				13.68,
+				16.44899999999999
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A13",
+			"origin": [
+				-14.950000000000001,
+				13.68,
+				60.313
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A14",
+			"origin": [
+				-14.950000000000001,
+				13.68,
+				-15.352400000000001
+			],
+			"parent": "AA",
+			"path": "AA/A14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A15",
+			"origin": [
+				-14.950000000000001,
+				13.68,
+				23.028599999999994
+			],
+			"parent": "AA",
+			"path": "AA/A15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A16",
+			"origin": [
+				14.35,
+				15.3,
+				-76.76199999999999
+			],
+			"parent": "AA",
+			"path": "AA/A16",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A17",
+			"origin": [
+				14.35,
+				15.3,
+				-71.93696
+			],
+			"parent": "AA",
+			"path": "AA/A17",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A17",
+			"path": "AA/A17/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A18",
+			"origin": [
+				14.35,
+				15.3,
+				78.95519999999999
+			],
+			"parent": "AA",
+			"path": "AA/A18",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A18",
+			"path": "AA/A18/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A19",
+			"origin": [
+				14.35,
+				15.3,
+				85.09616
+			],
+			"parent": "AA",
+			"path": "AA/A19",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A19",
+			"path": "AA/A19/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A20",
+			"origin": [
+				14.35,
+				15.3,
+				91.23712
+			],
+			"parent": "AA",
+			"path": "AA/A20",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A20",
+			"path": "AA/A20/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A20",
+			"path": "AA/A20/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A21",
+			"origin": [
+				-14.35,
+				15.3,
+				-76.76199999999999
+			],
+			"parent": "AA",
+			"path": "AA/A21",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A21",
+			"path": "AA/A21/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A21",
+			"path": "AA/A21/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A22",
+			"origin": [
+				-14.35,
+				15.3,
+				-71.93696
+			],
+			"parent": "AA",
+			"path": "AA/A22",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A22",
+			"path": "AA/A22/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A22",
+			"path": "AA/A22/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A23",
+			"origin": [
+				-14.35,
+				15.3,
+				41.17420000000002
+			],
+			"parent": "AA",
+			"path": "AA/A23",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A23",
+			"path": "AA/A23/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A23",
+			"path": "AA/A23/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A24",
+			"origin": [
+				-14.35,
+				15.3,
+				78.95519999999999
+			],
+			"parent": "AA",
+			"path": "AA/A24",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A24",
+			"path": "AA/A24/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A24",
+			"path": "AA/A24/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A25",
+			"origin": [
+				-14.35,
+				15.3,
+				85.09616
+			],
+			"parent": "AA",
+			"path": "AA/A25",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A25",
+			"path": "AA/A25/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A25",
+			"path": "AA/A25/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A26",
+			"origin": [
+				-14.35,
+				15.3,
+				91.23712
+			],
+			"parent": "AA",
+			"path": "AA/A26",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A26",
+			"path": "AA/A26/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				0.95,
+				0.0
+			],
+			"parent": "AA/A26",
+			"path": "AA/A26/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hiyo_1944_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:hiyo_1944"
+}

@@ -67,6 +67,74 @@
 				0.0,
 				1.0
 			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wasp_early_1942_lift0",
+			"name": "Lift0",
+			"origin": [
+				0.25,
+				17.1,
+				-8.585
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wasp_early_1942_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.3999999999999999,
+				17.1,
+				90.57
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
 			"name": "Turrets",
 			"origin": [
 				0.0,
@@ -757,7 +825,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A0",
@@ -830,7 +898,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A1",
@@ -903,7 +971,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A2",
@@ -976,7 +1044,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A3",

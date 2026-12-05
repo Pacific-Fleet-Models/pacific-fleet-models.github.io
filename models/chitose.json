@@ -1,1 +1,1351 @@
-{"aabb": [-15.2, -9.416250000000002, -96.45, 30.05000000000001, 35.36625000000003, 192.73000000000002], "catalog": "ship_models", "id": "chitose", "nodes": [{"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "name": "Chitose", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_mesh", "name": "Model", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "Model", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "name": "Turrets", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "Turrets", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": false, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T0", "origin": [12.1, 8.05, -25.025000000000002], "parent": "Turrets", "path": "Turrets/T0", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_turret0_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T0", "path": "Turrets/T0/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_turret0_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T0", "path": "Turrets/T0/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": true, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T1", "origin": [12.1, 8.05, 42.349999999999994], "parent": "Turrets", "path": "Turrets/T1", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_turret1_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T1", "path": "Turrets/T1/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_turret1_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T1", "path": "Turrets/T1/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": false, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T2", "origin": [-12.1, 8.05, -9.624999999999998], "parent": "Turrets", "path": "Turrets/T2", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_turret0_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T2", "path": "Turrets/T2/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_turret0_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T2", "path": "Turrets/T2/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": true, "barrel_len": 4.224, "barrel_r": 0.0762, "barrels": 2}, "name": "T3", "origin": [-12.1, 8.05, 53.900000000000006], "parent": "Turrets", "path": "Turrets/T3", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_turret1_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T3", "path": "Turrets/T3/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_turret1_guns", "name": "Guns", "origin": [0.0, 2.49, 0.0], "parent": "Turrets/T3", "path": "Turrets/T3/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "name": "AA", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "AA", "visible": true}, {"basis": [1.0, 0.0, -0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 0.0}, "name": "A0", "origin": [-3.8, 8.65, 92.015], "parent": "AA", "path": "AA/A0", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A0", "path": "AA/A0/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A0", "path": "AA/A0/Guns", "visible": true}, {"basis": [1.0, 0.0, -0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 0.0}, "name": "A1", "origin": [3.8, 8.65, 92.015], "parent": "AA", "path": "AA/A1", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A1", "path": "AA/A1/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A1", "path": "AA/A1/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A2", "origin": [12.5, 9.13, -17.325000000000006], "parent": "AA", "path": "AA/A2", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A2", "path": "AA/A2/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A2", "path": "AA/A2/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A3", "origin": [12.5, 9.13, 3.272500000000003], "parent": "AA", "path": "AA/A3", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A3", "path": "AA/A3/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A3", "path": "AA/A3/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A4", "origin": [12.5, 9.13, 12.127499999999989], "parent": "AA", "path": "AA/A4", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A4", "path": "AA/A4/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A4", "path": "AA/A4/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A5", "origin": [12.5, 9.13, 20.212499999999995], "parent": "AA", "path": "AA/A5", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A5", "path": "AA/A5/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A5", "path": "AA/A5/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A6", "origin": [-12.5, 9.13, 8.662500000000009], "parent": "AA", "path": "AA/A6", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A6", "path": "AA/A6/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A6", "path": "AA/A6/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A7", "origin": [-12.5, 9.13, 16.362499999999994], "parent": "AA", "path": "AA/A7", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A7", "path": "AA/A7/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A7", "path": "AA/A7/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A8", "origin": [-12.5, 9.13, 24.0625], "parent": "AA", "path": "AA/A8", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A8", "path": "AA/A8/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A8", "path": "AA/A8/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A9", "origin": [-12.5, 9.13, 31.762500000000006], "parent": "AA", "path": "AA/A9", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A9", "path": "AA/A9/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A9", "path": "AA/A9/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "chitose_aa_far", "name": "AAFar", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "AAFar", "visible": true}], "scene": "pfkit:chitose"}
+{
+	"aabb": [
+		-16.153200000000002,
+		-9.416250000000002,
+		-96.45,
+		32.306400000000004,
+		35.36625000000003,
+		192.73000000000002
+	],
+	"catalog": "ship_models",
+	"id": "chitose",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Chitose",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_lift0",
+			"name": "Lift0",
+			"origin": [
+				0.0,
+				11.65,
+				-36.58
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.0,
+				11.65,
+				45.24
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T0",
+			"origin": [
+				13.5532,
+				8.05,
+				-25.025000000000002
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T1",
+			"origin": [
+				13.5532,
+				8.05,
+				42.349999999999994
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T2",
+			"origin": [
+				-13.5532,
+				8.05,
+				-9.624999999999998
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 4.224,
+				"barrel_r": 0.0762,
+				"barrels": 2
+			},
+			"name": "T3",
+			"origin": [
+				-13.5532,
+				8.05,
+				53.900000000000006
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				2.49,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_part_mast0",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast0",
+			"origin": [
+				11.899999999999999,
+				8.75,
+				-33.6875
+			],
+			"parent": "",
+			"path": "Mast0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_part_mast1",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast1",
+			"origin": [
+				11.899999999999999,
+				8.75,
+				7.700000000000006
+			],
+			"parent": "",
+			"path": "Mast1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_part_mast2",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast2",
+			"origin": [
+				11.899999999999999,
+				8.75,
+				35.61250000000001
+			],
+			"parent": "",
+			"path": "Mast2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_part_mast3",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast3",
+			"origin": [
+				-11.899999999999999,
+				8.75,
+				5.775000000000005
+			],
+			"parent": "",
+			"path": "Mast3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_part_mast4",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast4",
+			"origin": [
+				-11.899999999999999,
+				8.75,
+				36.57499999999999
+			],
+			"parent": "",
+			"path": "Mast4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 0.0
+			},
+			"name": "A0",
+			"origin": [
+				-3.8,
+				8.65,
+				92.015
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 0.0
+			},
+			"name": "A1",
+			"origin": [
+				3.8,
+				8.65,
+				92.015
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A2",
+			"origin": [
+				12.5,
+				9.13,
+				-17.325000000000006
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A3",
+			"origin": [
+				12.5,
+				9.13,
+				3.272500000000003
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A4",
+			"origin": [
+				12.5,
+				9.13,
+				12.127499999999989
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A5",
+			"origin": [
+				12.5,
+				9.13,
+				20.212499999999995
+			],
+			"parent": "AA",
+			"path": "AA/A5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A6",
+			"origin": [
+				-12.5,
+				9.13,
+				8.662500000000009
+			],
+			"parent": "AA",
+			"path": "AA/A6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A7",
+			"origin": [
+				-12.5,
+				9.13,
+				16.362499999999994
+			],
+			"parent": "AA",
+			"path": "AA/A7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A8",
+			"origin": [
+				-12.5,
+				9.13,
+				24.0625
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A9",
+			"origin": [
+				-12.5,
+				9.13,
+				31.762500000000006
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "chitose_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:chitose"
+}

@@ -67,6 +67,74 @@
 				0.0,
 				1.0
 			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "unyo_1943_lift0",
+			"name": "Lift0",
+			"origin": [
+				0.0,
+				15.6,
+				-32.1
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "unyo_1943_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.0,
+				15.6,
+				46.9
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
 			"name": "Turrets",
 			"origin": [
 				0.0,
@@ -371,6 +439,162 @@
 			],
 			"parent": "Turrets/T3",
 			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "unyo_1943_part_mast0",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast0",
+			"origin": [
+				12.149999999999999,
+				12.7,
+				-6.8999999999999915
+			],
+			"parent": "",
+			"path": "Mast0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "unyo_1943_part_mast1",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast1",
+			"origin": [
+				12.149999999999999,
+				12.7,
+				3.3000000000000114
+			],
+			"parent": "",
+			"path": "Mast1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "unyo_1943_part_mast2",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast2",
+			"origin": [
+				12.149999999999999,
+				12.7,
+				33.5
+			],
+			"parent": "",
+			"path": "Mast2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "unyo_1943_part_mast3",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast3",
+			"origin": [
+				12.149999999999999,
+				12.7,
+				52.900000000000006
+			],
+			"parent": "",
+			"path": "Mast3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "unyo_1943_part_mast4",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast4",
+			"origin": [
+				-12.149999999999999,
+				12.7,
+				-6.099999999999994
+			],
+			"parent": "",
+			"path": "Mast4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "unyo_1943_part_mast5",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast5",
+			"origin": [
+				-12.149999999999999,
+				12.7,
+				32.89999999999999
+			],
+			"parent": "",
+			"path": "Mast5",
 			"visible": true
 		},
 		{

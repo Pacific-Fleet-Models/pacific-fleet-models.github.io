@@ -5,7 +5,7 @@
 		-138.6,
 		37.34003369979658,
 		51.625,
-		277.0
+		277.9202
 	],
 	"catalog": "us_pacific_models",
 	"id": "saratoga_1943",
@@ -53,6 +53,74 @@
 			],
 			"parent": "",
 			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "saratoga_1943_lift0",
+			"name": "Lift0",
+			"origin": [
+				-1.85,
+				14.0,
+				-42.5
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "saratoga_1943_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.2999999999999998,
+				14.0,
+				16.0
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
 			"visible": true
 		},
 		{
@@ -1053,7 +1121,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A0",
@@ -1126,7 +1194,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A1",
@@ -1199,7 +1267,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A2",
@@ -1272,7 +1340,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A3",
@@ -1345,7 +1413,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A4",
@@ -1418,7 +1486,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A5",
@@ -1491,7 +1559,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A6",
@@ -1564,7 +1632,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A7",
@@ -1637,7 +1705,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A8",
@@ -3855,7 +3923,7 @@
 			"origin": [
 				-6.0,
 				11.15,
-				136.4
+				137.6
 			],
 			"parent": "AA",
 			"path": "AA/A39",
@@ -3928,7 +3996,7 @@
 			"origin": [
 				6.0,
 				11.15,
-				136.4
+				137.6
 			],
 			"parent": "AA",
 			"path": "AA/A40",

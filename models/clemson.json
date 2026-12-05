@@ -313,7 +313,7 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.2,
+				"barrel_len": 1.4800000000000002,
 				"barrel_r": 0.09,
 				"barrels": 1
 			},
@@ -339,7 +339,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "clemson_turret1_house",
+			"mesh": "clemson_turret2_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -362,11 +362,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "clemson_turret1_guns",
+			"mesh": "clemson_turret2_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.2,
+				1.05,
 				0.0
 			],
 			"parent": "Turrets/T3",

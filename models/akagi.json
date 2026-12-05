@@ -67,6 +67,97 @@
 				0.0,
 				1.0
 			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akagi_lift0",
+			"name": "Lift0",
+			"origin": [
+				0.0,
+				20.3,
+				-52.14
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akagi_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.0,
+				20.3,
+				10.43
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akagi_lift2",
+			"name": "Lift2",
+			"origin": [
+				0.0,
+				20.3,
+				73.0
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
 			"name": "Turrets",
 			"origin": [
 				0.0,
@@ -519,6 +610,133 @@
 			],
 			"parent": "Turrets/T5",
 			"path": "Turrets/T5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akagi_part_mast0",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast0",
+			"origin": [
+				-16.55,
+				17.6,
+				31.284
+			],
+			"parent": "",
+			"path": "Mast0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akagi_part_mast1",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast1",
+			"origin": [
+				-16.55,
+				17.6,
+				88.63799999999999
+			],
+			"parent": "",
+			"path": "Mast1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akagi_part_mast2",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast2",
+			"origin": [
+				16.55,
+				17.6,
+				36.498000000000005
+			],
+			"parent": "",
+			"path": "Mast2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akagi_part_mast3",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast3",
+			"origin": [
+				16.55,
+				17.6,
+				93.85199999999999
+			],
+			"parent": "",
+			"path": "Mast3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "akagi_part_mast_wires",
+			"name": "MastWires",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "MastWires",
 			"visible": true
 		},
 		{

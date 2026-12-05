@@ -67,6 +67,74 @@
 				0.0,
 				1.0
 			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "casablanca_1945_lift0",
+			"name": "Lift0",
+			"origin": [
+				-0.20000000000000018,
+				15.0,
+				-29.65
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "casablanca_1945_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.0,
+				15.0,
+				56.45
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
 			"name": "Turrets",
 			"origin": [
 				0.0,
@@ -677,7 +745,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A6",
@@ -750,7 +818,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A7",
@@ -823,7 +891,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A8",
@@ -896,7 +964,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A9",
@@ -969,7 +1037,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A10",
@@ -1042,7 +1110,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A11",
@@ -1115,7 +1183,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A12",
@@ -1188,7 +1256,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A13",

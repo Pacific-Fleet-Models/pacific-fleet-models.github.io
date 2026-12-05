@@ -67,6 +67,74 @@
 				0.0,
 				1.0
 			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "kaiyo_lift0",
+			"name": "Lift0",
+			"origin": [
+				0.0,
+				15.6,
+				-35.3
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "kaiyo_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.0,
+				15.6,
+				38.7
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
 			"name": "Turrets",
 			"origin": [
 				0.0,
@@ -371,6 +439,110 @@
 			],
 			"parent": "Turrets/T3",
 			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "kaiyo_part_mast0",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast0",
+			"origin": [
+				-11.899999999999999,
+				12.7,
+				6.700000000000003
+			],
+			"parent": "",
+			"path": "Mast0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "kaiyo_part_mast1",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast1",
+			"origin": [
+				-11.899999999999999,
+				12.7,
+				28.700000000000003
+			],
+			"parent": "",
+			"path": "Mast1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "kaiyo_part_mast2",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast2",
+			"origin": [
+				11.899999999999999,
+				12.7,
+				4.700000000000003
+			],
+			"parent": "",
+			"path": "Mast2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "kaiyo_part_mast3",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast3",
+			"origin": [
+				11.899999999999999,
+				12.7,
+				34.7
+			],
+			"parent": "",
+			"path": "Mast3",
 			"visible": true
 		},
 		{

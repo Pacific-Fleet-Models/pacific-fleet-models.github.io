@@ -67,6 +67,74 @@
 				0.0,
 				1.0
 			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_1944_lift0",
+			"name": "Lift0",
+			"origin": [
+				-1.1,
+				15.8,
+				-36.15
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "bogue_1944_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.20000000000000018,
+				15.8,
+				41.650000000000006
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
 			"name": "Turrets",
 			"origin": [
 				0.0,
@@ -313,7 +381,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A0",
@@ -1262,7 +1330,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A13",
@@ -1335,7 +1403,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A14",
@@ -1408,7 +1476,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A15",
@@ -1481,7 +1549,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A16",
@@ -1554,7 +1622,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A17",
@@ -1627,7 +1695,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A18",
@@ -1700,7 +1768,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.1,
+				1.25,
 				0.0
 			],
 			"parent": "AA/A19",

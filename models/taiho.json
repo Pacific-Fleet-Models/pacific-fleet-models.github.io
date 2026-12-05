@@ -1,1 +1,1984 @@
-{"aabb": [-21.200000000000003, -10.951630318580555, -130.56, 45.1615807296598, 51.201630318580555, 260.89], "catalog": "ship_models", "id": "taiho", "nodes": [{"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "name": "Taiho", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_mesh", "name": "Model", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "Model", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "name": "Turrets", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "Turrets", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": false, "barrel_len": 5.5186, "barrel_r": 0.06, "barrels": 2}, "name": "T0", "origin": [16.6, 9.5, -58.1138], "parent": "Turrets", "path": "Turrets/T0", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret0_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T0", "path": "Turrets/T0/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret0_guns", "name": "Guns", "origin": [0.0, 1.35, -1.191561005436087], "parent": "Turrets/T0", "path": "Turrets/T0/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": true, "barrel_len": 5.5186, "barrel_r": 0.06, "barrels": 2}, "name": "T1", "origin": [16.6, 9.5, 42.73840000000001], "parent": "Turrets", "path": "Turrets/T1", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret1_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T1", "path": "Turrets/T1/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret1_guns", "name": "Guns", "origin": [-1.4592413712961058e-16, 1.35, 1.191561005436087], "parent": "Turrets/T1", "path": "Turrets/T1/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": true, "barrel_len": 5.5186, "barrel_r": 0.06, "barrels": 2}, "name": "T2", "origin": [16.6, 9.5, 66.1924], "parent": "Turrets", "path": "Turrets/T2", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret1_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T2", "path": "Turrets/T2/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret1_guns", "name": "Guns", "origin": [-1.4592413712961058e-16, 1.35, 1.191561005436087], "parent": "Turrets/T2", "path": "Turrets/T2/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": false, "barrel_len": 5.5186, "barrel_r": 0.06, "barrels": 2}, "name": "T3", "origin": [-17.4, 9.5, -58.1138], "parent": "Turrets", "path": "Turrets/T3", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret0_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T3", "path": "Turrets/T3/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret0_guns", "name": "Guns", "origin": [0.0, 1.35, -1.191561005436087], "parent": "Turrets/T3", "path": "Turrets/T3/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": false, "barrel_len": 5.5186, "barrel_r": 0.06, "barrels": 2}, "name": "T4", "origin": [-17.4, 9.5, -40.914199999999994], "parent": "Turrets", "path": "Turrets/T4", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret0_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T4", "path": "Turrets/T4/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret0_guns", "name": "Guns", "origin": [0.0, 1.35, -1.191561005436087], "parent": "Turrets/T4", "path": "Turrets/T4/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"aft": true, "barrel_len": 5.5186, "barrel_r": 0.06, "barrels": 2}, "name": "T5", "origin": [-18.2, 9.5, 59.4168], "parent": "Turrets", "path": "Turrets/T5", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret1_house", "name": "House", "origin": [0.0, 0.0, 0.0], "parent": "Turrets/T5", "path": "Turrets/T5/House", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_turret1_guns", "name": "Guns", "origin": [-1.4592413712961058e-16, 1.35, 1.191561005436087], "parent": "Turrets/T5", "path": "Turrets/T5/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "name": "AA", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "AA", "visible": true}, {"basis": [1.0, 0.0, -0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 0.0}, "name": "A0", "origin": [-3.6, 9.4, 127.17280000000001], "parent": "AA", "path": "AA/A0", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A0", "path": "AA/A0/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A0", "path": "AA/A0/Guns", "visible": true}, {"basis": [1.0, 0.0, -0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 0.0}, "name": "A1", "origin": [3.6, 9.4, 127.17280000000001], "parent": "AA", "path": "AA/A1", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A1", "path": "AA/A1/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A1", "path": "AA/A1/Guns", "visible": true}, {"basis": [1.0, 0.0, -0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 0.0}, "name": "A2", "origin": [15.6, 12.65, -45.2141], "parent": "AA", "path": "AA/A2", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A2", "path": "AA/A2/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A2", "path": "AA/A2/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A3", "origin": [20.9, 10.28, -35.702200000000005], "parent": "AA", "path": "AA/A3", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A3", "path": "AA/A3/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A3", "path": "AA/A3/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A4", "origin": [20.9, 10.28, -31.272000000000002], "parent": "AA", "path": "AA/A4", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A4", "path": "AA/A4/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A4", "path": "AA/A4/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A5", "origin": [20.9, 10.28, -26.841799999999996], "parent": "AA", "path": "AA/A5", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A5", "path": "AA/A5/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A5", "path": "AA/A5/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A6", "origin": [-18.6, 10.28, -20.848000000000006], "parent": "AA", "path": "AA/A6", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A6", "path": "AA/A6/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A6", "path": "AA/A6/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A7", "origin": [-18.6, 10.28, -16.2875], "parent": "AA", "path": "AA/A7", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A7", "path": "AA/A7/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A7", "path": "AA/A7/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A8", "origin": [-18.6, 10.28, -11.726999999999997], "parent": "AA", "path": "AA/A8", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A8", "path": "AA/A8/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A8", "path": "AA/A8/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A9", "origin": [-18.6, 10.28, -7.166500000000007], "parent": "AA", "path": "AA/A9", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A9", "path": "AA/A9/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A9", "path": "AA/A9/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A10", "origin": [-18.6, 10.28, -2.6060000000000025], "parent": "AA", "path": "AA/A10", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A10", "path": "AA/A10/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A10", "path": "AA/A10/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A11", "origin": [-19.0, 10.28, 32.3144], "parent": "AA", "path": "AA/A11", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A11", "path": "AA/A11/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A11", "path": "AA/A11/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A12", "origin": [-19.0, 10.28, 37.265800000000006], "parent": "AA", "path": "AA/A12", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A12", "path": "AA/A12/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A12", "path": "AA/A12/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, -1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": 1.5707963267948966}, "name": "A13", "origin": [-19.0, 10.28, 42.21720000000001], "parent": "AA", "path": "AA/A13", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A13", "path": "AA/A13/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A13", "path": "AA/A13/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A14", "origin": [16.6, 10.28, 16.417799999999986], "parent": "AA", "path": "AA/A14", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A14", "path": "AA/A14/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A14", "path": "AA/A14/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A15", "origin": [16.6, 10.28, 21.49950000000001], "parent": "AA", "path": "AA/A15", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A15", "path": "AA/A15/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A15", "path": "AA/A15/Guns", "visible": true}, {"basis": [6.123233995736766e-17, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 6.123233995736766e-17], "meta": {"elev": 0.0, "kind": "25mm", "yaw": -1.5707963267948966}, "name": "A16", "origin": [16.6, 10.28, 26.581199999999995], "parent": "AA", "path": "AA/A16", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_mount", "name": "Mount", "origin": [0.0, 0.0, 0.0], "parent": "AA/A16", "path": "AA/A16/Mount", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa0_guns", "name": "Guns", "origin": [0.0, 1.05, 0.0], "parent": "AA/A16", "path": "AA/A16/Guns", "visible": true}, {"basis": [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0], "mesh": "taiho_aa_far", "name": "AAFar", "origin": [0.0, 0.0, 0.0], "parent": "", "path": "AAFar", "visible": true}], "scene": "pfkit:taiho"}
+{
+	"aabb": [
+		-21.200000000000003,
+		-10.951630318580555,
+		-130.56,
+		45.1615807296598,
+		51.201630318580555,
+		260.89
+	],
+	"catalog": "ship_models",
+	"id": "taiho",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Taiho",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_lift0",
+			"name": "Lift0",
+			"origin": [
+				0.0,
+				12.55,
+				-75.185
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.0,
+				12.55,
+				89.775
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Turrets",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Turrets",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T0",
+			"origin": [
+				16.6,
+				9.5,
+				-58.1138
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.35,
+				-1.191561005436087
+			],
+			"parent": "Turrets/T0",
+			"path": "Turrets/T0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T1",
+			"origin": [
+				16.6,
+				9.5,
+				42.73840000000001
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				-1.4592413712961058e-16,
+				1.35,
+				1.191561005436087
+			],
+			"parent": "Turrets/T1",
+			"path": "Turrets/T1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T2",
+			"origin": [
+				16.6,
+				9.5,
+				66.1924
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				-1.4592413712961058e-16,
+				1.35,
+				1.191561005436087
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T3",
+			"origin": [
+				-17.4,
+				9.5,
+				-58.1138
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.35,
+				-1.191561005436087
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T4",
+			"origin": [
+				-17.4,
+				9.5,
+				-40.914199999999994
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret0_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.35,
+				-1.191561005436087
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 5.5186,
+				"barrel_r": 0.06,
+				"barrels": 2
+			},
+			"name": "T5",
+			"origin": [
+				-18.2,
+				9.5,
+				59.4168
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				-1.4592413712961058e-16,
+				1.35,
+				1.191561005436087
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_part_mast0",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast0",
+			"origin": [
+				-16.9,
+				9.65,
+				18.76319999999999
+			],
+			"parent": "",
+			"path": "Mast0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_part_mast1",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast1",
+			"origin": [
+				-16.9,
+				9.65,
+				25.278199999999995
+			],
+			"parent": "",
+			"path": "Mast1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_part_mast2",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast2",
+			"origin": [
+				-16.9,
+				9.65,
+				51.59879999999999
+			],
+			"parent": "",
+			"path": "Mast2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_part_mast3",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast3",
+			"origin": [
+				-16.9,
+				9.65,
+				67.44700000000002
+			],
+			"parent": "",
+			"path": "Mast3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "AA",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AA",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 0.0
+			},
+			"name": "A0",
+			"origin": [
+				-3.6,
+				9.4,
+				127.17280000000001
+			],
+			"parent": "AA",
+			"path": "AA/A0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A0",
+			"path": "AA/A0/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 0.0
+			},
+			"name": "A1",
+			"origin": [
+				3.6,
+				9.4,
+				127.17280000000001
+			],
+			"parent": "AA",
+			"path": "AA/A1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A1",
+			"path": "AA/A1/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				-0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 0.0
+			},
+			"name": "A2",
+			"origin": [
+				15.6,
+				12.65,
+				-45.2141
+			],
+			"parent": "AA",
+			"path": "AA/A2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A2",
+			"path": "AA/A2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A3",
+			"origin": [
+				20.9,
+				10.28,
+				-35.702200000000005
+			],
+			"parent": "AA",
+			"path": "AA/A3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A3",
+			"path": "AA/A3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A4",
+			"origin": [
+				20.9,
+				10.28,
+				-31.272000000000002
+			],
+			"parent": "AA",
+			"path": "AA/A4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A4",
+			"path": "AA/A4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A5",
+			"origin": [
+				20.9,
+				10.28,
+				-26.841799999999996
+			],
+			"parent": "AA",
+			"path": "AA/A5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A5",
+			"path": "AA/A5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A6",
+			"origin": [
+				-18.6,
+				10.28,
+				-20.848000000000006
+			],
+			"parent": "AA",
+			"path": "AA/A6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A6",
+			"path": "AA/A6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A7",
+			"origin": [
+				-18.6,
+				10.28,
+				-16.2875
+			],
+			"parent": "AA",
+			"path": "AA/A7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A7",
+			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A8",
+			"origin": [
+				-18.6,
+				10.28,
+				-11.726999999999997
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A9",
+			"origin": [
+				-18.6,
+				10.28,
+				-7.166500000000007
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A10",
+			"origin": [
+				-18.6,
+				10.28,
+				-2.6060000000000025
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A11",
+			"origin": [
+				-19.0,
+				10.28,
+				32.3144
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A12",
+			"origin": [
+				-19.0,
+				10.28,
+				37.265800000000006
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A13",
+			"origin": [
+				-19.0,
+				10.28,
+				42.21720000000001
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A14",
+			"origin": [
+				16.6,
+				10.28,
+				16.417799999999986
+			],
+			"parent": "AA",
+			"path": "AA/A14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A15",
+			"origin": [
+				16.6,
+				10.28,
+				21.49950000000001
+			],
+			"parent": "AA",
+			"path": "AA/A15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "25mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A16",
+			"origin": [
+				16.6,
+				10.28,
+				26.581199999999995
+			],
+			"parent": "AA",
+			"path": "AA/A16",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa0_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.05,
+				0.0
+			],
+			"parent": "AA/A16",
+			"path": "AA/A16/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "taiho_aa_far",
+			"name": "AAFar",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "AAFar",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:taiho"
+}

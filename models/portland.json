@@ -238,16 +238,16 @@
 				1.0
 			],
 			"meta": {
-				"aft": true,
-				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
-				"barrels": 3
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
 			},
 			"name": "T2",
 			"origin": [
-				0.0,
-				5.285405405405406,
-				63.611999999999995
+				-7.8,
+				7.841212121212121,
+				-14.071999999999992
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T2",
@@ -291,12 +291,604 @@
 			"mesh": "portland_turret1_guns",
 			"name": "Guns",
 			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T2",
+			"path": "Turrets/T2/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T3",
+			"origin": [
+				7.8,
+				7.841212121212121,
+				-14.071999999999992
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T3",
+			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T4",
+			"origin": [
+				-7.8,
+				7.841212121212121,
+				-9.979999999999988
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T5",
+			"origin": [
+				7.8,
+				7.841212121212121,
+				-9.979999999999988
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T6",
+			"origin": [
+				-4.4,
+				14.441212121212121,
+				7.740000000000002
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T7",
+			"origin": [
+				4.4,
+				14.441212121212121,
+				7.740000000000002
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T8",
+			"origin": [
+				-4.4,
+				14.441212121212121,
+				21.275999999999982
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret2_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T8",
+			"path": "Turrets/T8/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T8",
+			"path": "Turrets/T8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 2.888,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T9",
+			"origin": [
+				4.4,
+				14.441212121212121,
+				21.275999999999982
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret2_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T9",
+			"path": "Turrets/T9/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret2_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.68,
+				0.0
+			],
+			"parent": "Turrets/T9",
+			"path": "Turrets/T9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 9.3562,
+				"barrel_r": 0.2,
+				"barrels": 3
+			},
+			"name": "T10",
+			"origin": [
+				0.0,
+				5.285405405405406,
+				63.611999999999995
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret3_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T10",
+			"path": "Turrets/T10/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "portland_turret3_guns",
+			"name": "Guns",
+			"origin": [
 				-2.4598747716567103e-16,
 				1.35,
 				2.008640183740627
 			],
-			"parent": "Turrets/T2",
-			"path": "Turrets/T2/Guns",
+			"parent": "Turrets/T10",
+			"path": "Turrets/T10/Guns",
 			"visible": true
 		},
 		{
@@ -342,7 +934,7 @@
 			"origin": [
 				-7.4,
 				13.5,
-				-23.436
+				-18.971999999999998
 			],
 			"parent": "AA",
 			"path": "AA/A0",
@@ -387,7 +979,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A0",
@@ -415,7 +1007,7 @@
 			"origin": [
 				7.4,
 				13.5,
-				-23.436
+				-18.971999999999998
 			],
 			"parent": "AA",
 			"path": "AA/A1",
@@ -460,7 +1052,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A1",
@@ -488,7 +1080,7 @@
 			"origin": [
 				-5.4,
 				10.850000000000001,
-				-16.7865
+				-15.615999999999989
 			],
 			"parent": "AA",
 			"path": "AA/A2",
@@ -544,24 +1136,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
 				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"yaw": -1.5707963267948966
 			},
 			"name": "A3",
 			"origin": [
-				-5.4,
+				5.4,
 				10.850000000000001,
-				-11.671499999999995
+				-15.615999999999989
 			],
 			"parent": "AA",
 			"path": "AA/A3",
@@ -615,26 +1207,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
 				0.0,
-				6.123233995736766e-17
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"kind": "1.1in",
+				"yaw": 3.141592653589793
 			},
 			"name": "A4",
 			"origin": [
-				5.4,
-				10.850000000000001,
-				-16.7865
+				-3.6,
+				9.15,
+				39.059999999999995
 			],
 			"parent": "AA",
 			"path": "AA/A4",
@@ -652,7 +1244,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "portland_aa1_mount",
+			"mesh": "portland_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -675,11 +1267,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "portland_aa1_guns",
+			"mesh": "portland_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A4",
@@ -688,26 +1280,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
 				0.0,
-				6.123233995736766e-17
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"kind": "1.1in",
+				"yaw": 3.141592653589793
 			},
 			"name": "A5",
 			"origin": [
-				5.4,
-				10.850000000000001,
-				-11.671499999999995
+				3.6,
+				9.15,
+				39.059999999999995
 			],
 			"parent": "AA",
 			"path": "AA/A5",
@@ -725,7 +1317,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "portland_aa1_mount",
+			"mesh": "portland_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -748,11 +1340,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "portland_aa1_guns",
+			"mesh": "portland_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A5",
@@ -761,26 +1353,26 @@
 		},
 		{
 			"basis": [
-				-1.0,
+				6.123233995736766e-17,
 				0.0,
-				-1.2246467991473532e-16,
+				-1.0,
 				0.0,
 				1.0,
 				0.0,
-				1.2246467991473532e-16,
+				1.0,
 				0.0,
-				-1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "1.1in",
-				"yaw": 3.141592653589793
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A6",
 			"origin": [
-				-3.6,
-				9.15,
-				39.059999999999995
+				-4.4,
+				8.35,
+				47.616
 			],
 			"parent": "AA",
 			"path": "AA/A6",
@@ -798,7 +1390,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "portland_aa0_mount",
+			"mesh": "portland_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -821,11 +1413,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "portland_aa0_guns",
+			"mesh": "portland_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A6",
@@ -834,26 +1426,26 @@
 		},
 		{
 			"basis": [
-				-1.0,
-				0.0,
-				-1.2246467991473532e-16,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
-				1.2246467991473532e-16,
+				1.0,
 				0.0,
-				-1.0
+				-1.0,
+				0.0,
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "1.1in",
-				"yaw": 3.141592653589793
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
 			},
 			"name": "A7",
 			"origin": [
-				3.6,
-				9.15,
-				39.059999999999995
+				4.4,
+				8.35,
+				47.616
 			],
 			"parent": "AA",
 			"path": "AA/A7",
@@ -871,7 +1463,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "portland_aa0_mount",
+			"mesh": "portland_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -894,161 +1486,15 @@
 				0.0,
 				1.0
 			],
-			"mesh": "portland_aa0_guns",
+			"mesh": "portland_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A7",
 			"path": "AA/A7/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A8",
-			"origin": [
-				-4.4,
-				8.35,
-				47.616
-			],
-			"parent": "AA",
-			"path": "AA/A8",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "portland_aa1_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A8",
-			"path": "AA/A8/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "portland_aa1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A8",
-			"path": "AA/A8/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
-			},
-			"name": "A9",
-			"origin": [
-				4.4,
-				8.35,
-				47.616
-			],
-			"parent": "AA",
-			"path": "AA/A9",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "portland_aa1_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A9",
-			"path": "AA/A9/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "portland_aa1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A9",
-			"path": "AA/A9/Guns",
 			"visible": true
 		},
 		{

@@ -67,6 +67,204 @@
 				0.0,
 				1.0
 			],
+			"name": "Lifts",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Lifts",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hosho_1944_lift0",
+			"name": "Lift0",
+			"origin": [
+				0.0,
+				11.0,
+				-42.65
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hosho_1944_lift1",
+			"name": "Lift1",
+			"origin": [
+				0.0,
+				11.0,
+				34.150000000000006
+			],
+			"parent": "Lifts",
+			"path": "Lifts/Lift1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hosho_1944_part_mast0",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast0",
+			"origin": [
+				-11.749999999999998,
+				8.2,
+				-27.049999999999997
+			],
+			"parent": "",
+			"path": "Mast0",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hosho_1944_part_mast1",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast1",
+			"origin": [
+				-11.749999999999998,
+				8.2,
+				13.950000000000003
+			],
+			"parent": "",
+			"path": "Mast1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hosho_1944_part_mast2",
+			"meta": {
+				"fold": -1.0
+			},
+			"name": "Mast2",
+			"origin": [
+				-11.749999999999998,
+				8.2,
+				48.95
+			],
+			"parent": "",
+			"path": "Mast2",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hosho_1944_part_mast3",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast3",
+			"origin": [
+				11.749999999999998,
+				8.2,
+				13.950000000000003
+			],
+			"parent": "",
+			"path": "Mast3",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "hosho_1944_part_mast4",
+			"meta": {
+				"fold": 1.0
+			},
+			"name": "Mast4",
+			"origin": [
+				11.749999999999998,
+				8.2,
+				35.95
+			],
+			"parent": "",
+			"path": "Mast4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
 			"name": "AA",
 			"origin": [
 				0.0,

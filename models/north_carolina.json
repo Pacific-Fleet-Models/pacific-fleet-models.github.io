@@ -98,7 +98,7 @@
 			"name": "T0",
 			"origin": [
 				0.0,
-				9.577777777777778,
+				10.077777777777778,
 				-53.303999999999995
 			],
 			"parent": "Turrets",
@@ -145,7 +145,7 @@
 			"origin": [
 				0.0,
 				1.85,
-				-3.5558963231900833
+				-2.8558963231900822
 			],
 			"parent": "Turrets/T0",
 			"path": "Turrets/T0/Guns",
@@ -172,7 +172,7 @@
 			"name": "T1",
 			"origin": [
 				0.0,
-				12.571851851851852,
+				13.37185185185185,
 				-31.760300000000004
 			],
 			"parent": "Turrets",
@@ -219,7 +219,7 @@
 			"origin": [
 				0.0,
 				1.85,
-				-3.5558963231900833
+				-2.8558963231900822
 			],
 			"parent": "Turrets/T1",
 			"path": "Turrets/T1/Guns",
@@ -1031,9 +1031,9 @@
 			"mesh": "north_carolina_turret3_guns",
 			"name": "Guns",
 			"origin": [
-				-4.354717050294578e-16,
+				-3.497464290891429e-16,
 				1.85,
-				3.5558963231900833
+				2.8558963231900822
 			],
 			"parent": "Turrets/T12",
 			"path": "Turrets/T12/Guns",
@@ -1063,26 +1063,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				1.0,
 				0.0,
-				-1.0,
+				-0.0,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
 				0.0,
-				6.123233995736766e-17
+				0.0,
+				1.0
 			],
 			"meta": {
-				"elev": 0.3,
-				"kind": "1.1in",
-				"yaw": 1.5707963267948966
+				"elev": 0.35,
+				"kind": "20mm",
+				"yaw": 0.0
 			},
 			"name": "A0",
 			"origin": [
-				-6.6,
-				16.09111111111111,
-				3.1094000000000026
+				-6.3,
+				14.4,
+				-12.437599999999998
 			],
 			"parent": "AA",
 			"path": "AA/A0",
@@ -1127,7 +1127,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A0",
@@ -1136,26 +1136,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
-				0.0,
 				-1.0,
 				0.0,
-				1.0,
+				-1.2246467991473532e-16,
 				0.0,
 				1.0,
 				0.0,
-				6.123233995736766e-17
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
 			],
 			"meta": {
-				"elev": 0.3,
-				"kind": "1.1in",
-				"yaw": 1.5707963267948966
+				"elev": 0.35,
+				"kind": "20mm",
+				"yaw": 3.141592653589793
 			},
 			"name": "A1",
 			"origin": [
-				-6.6,
-				16.09111111111111,
-				20.21109999999999
+				-6.3,
+				14.4,
+				-10.660799999999997
 			],
 			"parent": "AA",
 			"path": "AA/A1",
@@ -1200,7 +1200,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A1",
@@ -1209,26 +1209,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				1.0,
+				0.0,
+				-0.0,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
 				0.0,
-				-1.0,
 				0.0,
-				6.123233995736766e-17
+				1.0
 			],
 			"meta": {
-				"elev": 0.3,
-				"kind": "1.1in",
-				"yaw": -1.5707963267948966
+				"elev": 0.35,
+				"kind": "20mm",
+				"yaw": 0.0
 			},
 			"name": "A2",
 			"origin": [
-				6.6,
-				16.09111111111111,
-				3.1094000000000026
+				6.3,
+				14.4,
+				-12.437599999999998
 			],
 			"parent": "AA",
 			"path": "AA/A2",
@@ -1273,7 +1273,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A2",
@@ -1282,26 +1282,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
 				0.0,
-				6.123233995736766e-17
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
 			],
 			"meta": {
-				"elev": 0.3,
-				"kind": "1.1in",
-				"yaw": -1.5707963267948966
+				"elev": 0.35,
+				"kind": "20mm",
+				"yaw": 3.141592653589793
 			},
 			"name": "A3",
 			"origin": [
-				6.6,
-				16.09111111111111,
-				20.21109999999999
+				6.3,
+				14.4,
+				-10.660799999999997
 			],
 			"parent": "AA",
 			"path": "AA/A3",
@@ -1346,7 +1346,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A3",
@@ -1372,9 +1372,9 @@
 			},
 			"name": "A4",
 			"origin": [
-				-9.6,
-				13.011111111111111,
-				-12.215499999999999
+				-6.6,
+				16.09111111111111,
+				5.3304000000000045
 			],
 			"parent": "AA",
 			"path": "AA/A4",
@@ -1392,7 +1392,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa0_mount",
+			"mesh": "north_carolina_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1415,11 +1415,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa0_guns",
+			"mesh": "north_carolina_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A4",
@@ -1445,9 +1445,9 @@
 			},
 			"name": "A5",
 			"origin": [
-				-8.2,
-				12.577333333333332,
-				41.75479999999999
+				-6.6,
+				16.09111111111111,
+				20.21109999999999
 			],
 			"parent": "AA",
 			"path": "AA/A5",
@@ -1465,7 +1465,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa0_mount",
+			"mesh": "north_carolina_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1488,11 +1488,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa0_guns",
+			"mesh": "north_carolina_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A5",
@@ -1518,9 +1518,9 @@
 			},
 			"name": "A6",
 			"origin": [
-				9.6,
-				13.011111111111111,
-				-12.215499999999999
+				6.6,
+				16.09111111111111,
+				5.3304000000000045
 			],
 			"parent": "AA",
 			"path": "AA/A6",
@@ -1538,7 +1538,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa0_mount",
+			"mesh": "north_carolina_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1561,11 +1561,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa0_guns",
+			"mesh": "north_carolina_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A6",
@@ -1591,9 +1591,9 @@
 			},
 			"name": "A7",
 			"origin": [
-				8.2,
-				12.577333333333332,
-				41.75479999999999
+				6.6,
+				16.09111111111111,
+				20.21109999999999
 			],
 			"parent": "AA",
 			"path": "AA/A7",
@@ -1611,7 +1611,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa0_mount",
+			"mesh": "north_carolina_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1634,11 +1634,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa0_guns",
+			"mesh": "north_carolina_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A7",
@@ -1658,15 +1658,15 @@
 				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.35,
-				"kind": "20mm",
+				"elev": 0.3,
+				"kind": "1.1in",
 				"yaw": 1.5707963267948966
 			},
 			"name": "A8",
 			"origin": [
-				-7.6,
-				14.75,
-				-11.771299999999998
+				-6.4,
+				13.19111111111111,
+				-18.656400000000005
 			],
 			"parent": "AA",
 			"path": "AA/A8",
@@ -1711,7 +1711,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A8",
@@ -1722,24 +1722,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.35,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"elev": 0.3,
+				"kind": "1.1in",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A9",
 			"origin": [
-				7.6,
-				14.75,
-				-11.771299999999998
+				-8.2,
+				12.577333333333332,
+				41.75479999999999
 			],
 			"parent": "AA",
 			"path": "AA/A9",
@@ -1784,7 +1784,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A9",
@@ -1795,24 +1795,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
 				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.35,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"elev": 0.3,
+				"kind": "1.1in",
+				"yaw": -1.5707963267948966
 			},
 			"name": "A10",
 			"origin": [
-				-7.6,
-				11.600000000000001,
-				-18.878500000000003
+				6.4,
+				13.19111111111111,
+				-18.656400000000005
 			],
 			"parent": "AA",
 			"path": "AA/A10",
@@ -1857,7 +1857,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A10",
@@ -1868,24 +1868,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
 				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.35,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"elev": 0.3,
+				"kind": "1.1in",
+				"yaw": -1.5707963267948966
 			},
 			"name": "A11",
 			"origin": [
-				-7.6,
-				11.600000000000001,
-				-15.991200000000001
+				8.2,
+				12.577333333333332,
+				41.75479999999999
 			],
 			"parent": "AA",
 			"path": "AA/A11",
@@ -1930,7 +1930,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A11",
@@ -1939,20 +1939,20 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
-				0.0,
 				-1.0,
 				0.0,
-				1.0,
+				-1.2246467991473532e-16,
 				0.0,
 				1.0,
 				0.0,
-				6.123233995736766e-17
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
 			],
 			"meta": {
 				"elev": 0.35,
 				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"yaw": 3.141592653589793
 			},
 			"name": "A12",
 			"origin": [
@@ -1976,7 +1976,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1999,7 +1999,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2049,7 +2049,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2072,7 +2072,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2085,26 +2085,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
 				0.0,
-				6.123233995736766e-17
+				-1.2246467991473532e-16,
+				0.0,
+				1.0,
+				0.0,
+				1.2246467991473532e-16,
+				0.0,
+				-1.0
 			],
 			"meta": {
 				"elev": 0.35,
 				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"yaw": 3.141592653589793
 			},
 			"name": "A14",
 			"origin": [
 				7.6,
 				11.600000000000001,
-				-18.878500000000003
+				33.75920000000001
 			],
 			"parent": "AA",
 			"path": "AA/A14",
@@ -2122,7 +2122,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2145,7 +2145,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2177,7 +2177,7 @@
 			"origin": [
 				7.6,
 				11.600000000000001,
-				-15.991200000000001
+				36.64650000000001
 			],
 			"parent": "AA",
 			"path": "AA/A15",
@@ -2195,7 +2195,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2218,7 +2218,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2233,24 +2233,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.35,
 				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"yaw": 1.5707963267948966
 			},
 			"name": "A16",
 			"origin": [
-				7.6,
-				11.600000000000001,
-				33.75920000000001
+				-10.169597826086957,
+				9.9,
+				-61.2163125
 			],
 			"parent": "AA",
 			"path": "AA/A16",
@@ -2268,7 +2268,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2291,7 +2291,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2306,24 +2306,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.35,
 				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"yaw": 1.5707963267948966
 			},
 			"name": "A17",
 			"origin": [
-				7.6,
-				11.600000000000001,
-				36.64650000000001
+				-10.169597826086957,
+				9.75,
+				-57.0519375
 			],
 			"parent": "AA",
 			"path": "AA/A17",
@@ -2341,7 +2341,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2364,7 +2364,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2394,9 +2394,9 @@
 			},
 			"name": "A18",
 			"origin": [
-				-10.369597826086956,
-				9.9,
-				-61.2163125
+				-10.169597826086957,
+				9.55,
+				-52.88756250000001
 			],
 			"parent": "AA",
 			"path": "AA/A18",
@@ -2414,7 +2414,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2437,7 +2437,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2467,9 +2467,9 @@
 			},
 			"name": "A19",
 			"origin": [
-				-10.369597826086956,
-				9.75,
-				-57.0519375
+				-10.169597826086957,
+				9.4,
+				-48.723187499999995
 			],
 			"parent": "AA",
 			"path": "AA/A19",
@@ -2487,7 +2487,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2510,7 +2510,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2540,9 +2540,9 @@
 			},
 			"name": "A20",
 			"origin": [
-				-10.369597826086956,
-				9.55,
-				-52.88756250000001
+				-12.766760869565214,
+				8.4,
+				59.226666666666674
 			],
 			"parent": "AA",
 			"path": "AA/A20",
@@ -2560,7 +2560,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2583,7 +2583,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2613,9 +2613,9 @@
 			},
 			"name": "A21",
 			"origin": [
-				-10.369597826086956,
-				9.4,
-				-48.723187499999995
+				-12.766760869565214,
+				8.4,
+				62.188
 			],
 			"parent": "AA",
 			"path": "AA/A21",
@@ -2633,7 +2633,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2656,7 +2656,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2688,7 +2688,7 @@
 			"origin": [
 				-12.766760869565214,
 				8.4,
-				59.226666666666674
+				65.14933333333333
 			],
 			"parent": "AA",
 			"path": "AA/A22",
@@ -2706,7 +2706,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2729,7 +2729,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2759,9 +2759,9 @@
 			},
 			"name": "A23",
 			"origin": [
-				-12.766760869565214,
-				8.4,
-				62.188
+				-10.263007194244604,
+				8.35,
+				77.735
 			],
 			"parent": "AA",
 			"path": "AA/A23",
@@ -2779,7 +2779,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2802,7 +2802,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2832,9 +2832,9 @@
 			},
 			"name": "A24",
 			"origin": [
-				-12.766760869565214,
-				8.4,
-				65.14933333333333
+				-10.263007194244604,
+				8.450000000000001,
+				79.95599999999999
 			],
 			"parent": "AA",
 			"path": "AA/A24",
@@ -2852,7 +2852,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2875,7 +2875,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2906,8 +2906,8 @@
 			"name": "A25",
 			"origin": [
 				-10.263007194244604,
-				8.35,
-				77.735
+				8.3,
+				82.17699999999999
 			],
 			"parent": "AA",
 			"path": "AA/A25",
@@ -2925,7 +2925,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2948,7 +2948,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2978,9 +2978,9 @@
 			},
 			"name": "A26",
 			"origin": [
-				-10.263007194244604,
-				8.450000000000001,
-				79.95599999999999
+				-15.0,
+				8.6,
+				11.660249999999998
 			],
 			"parent": "AA",
 			"path": "AA/A26",
@@ -2998,7 +2998,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3021,7 +3021,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3051,9 +3051,9 @@
 			},
 			"name": "A27",
 			"origin": [
-				-10.263007194244604,
-				8.3,
-				82.17699999999999
+				-15.0,
+				8.6,
+				14.991750000000001
 			],
 			"parent": "AA",
 			"path": "AA/A27",
@@ -3071,7 +3071,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3094,7 +3094,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3109,24 +3109,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
 				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.35,
 				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"yaw": -1.5707963267948966
 			},
 			"name": "A28",
 			"origin": [
-				-15.0,
-				8.6,
-				11.660249999999998
+				10.169597826086957,
+				9.9,
+				-61.2163125
 			],
 			"parent": "AA",
 			"path": "AA/A28",
@@ -3144,7 +3144,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3167,7 +3167,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3182,24 +3182,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
 				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.35,
 				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"yaw": -1.5707963267948966
 			},
 			"name": "A29",
 			"origin": [
-				-15.0,
-				8.6,
-				14.991750000000001
+				10.169597826086957,
+				9.75,
+				-57.0519375
 			],
 			"parent": "AA",
 			"path": "AA/A29",
@@ -3217,7 +3217,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3240,7 +3240,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3270,9 +3270,9 @@
 			},
 			"name": "A30",
 			"origin": [
-				10.369597826086956,
-				9.9,
-				-61.2163125
+				10.169597826086957,
+				9.55,
+				-52.88756250000001
 			],
 			"parent": "AA",
 			"path": "AA/A30",
@@ -3290,7 +3290,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3313,7 +3313,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3343,9 +3343,9 @@
 			},
 			"name": "A31",
 			"origin": [
-				10.369597826086956,
-				9.75,
-				-57.0519375
+				10.169597826086957,
+				9.4,
+				-48.723187499999995
 			],
 			"parent": "AA",
 			"path": "AA/A31",
@@ -3363,7 +3363,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3386,7 +3386,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3416,9 +3416,9 @@
 			},
 			"name": "A32",
 			"origin": [
-				10.369597826086956,
-				9.55,
-				-52.88756250000001
+				12.766760869565214,
+				8.4,
+				59.226666666666674
 			],
 			"parent": "AA",
 			"path": "AA/A32",
@@ -3436,7 +3436,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3459,7 +3459,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3489,9 +3489,9 @@
 			},
 			"name": "A33",
 			"origin": [
-				10.369597826086956,
-				9.4,
-				-48.723187499999995
+				12.766760869565214,
+				8.4,
+				62.188
 			],
 			"parent": "AA",
 			"path": "AA/A33",
@@ -3509,7 +3509,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3532,7 +3532,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3564,7 +3564,7 @@
 			"origin": [
 				12.766760869565214,
 				8.4,
-				59.226666666666674
+				65.14933333333333
 			],
 			"parent": "AA",
 			"path": "AA/A34",
@@ -3582,7 +3582,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3605,7 +3605,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3635,9 +3635,9 @@
 			},
 			"name": "A35",
 			"origin": [
-				12.766760869565214,
-				8.4,
-				62.188
+				10.263007194244604,
+				8.35,
+				77.735
 			],
 			"parent": "AA",
 			"path": "AA/A35",
@@ -3655,7 +3655,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3678,7 +3678,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3708,9 +3708,9 @@
 			},
 			"name": "A36",
 			"origin": [
-				12.766760869565214,
-				8.4,
-				65.14933333333333
+				10.263007194244604,
+				8.450000000000001,
+				79.95599999999999
 			],
 			"parent": "AA",
 			"path": "AA/A36",
@@ -3728,7 +3728,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3751,7 +3751,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3782,8 +3782,8 @@
 			"name": "A37",
 			"origin": [
 				10.263007194244604,
-				8.35,
-				77.735
+				8.3,
+				82.17699999999999
 			],
 			"parent": "AA",
 			"path": "AA/A37",
@@ -3801,7 +3801,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3824,7 +3824,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3854,9 +3854,9 @@
 			},
 			"name": "A38",
 			"origin": [
-				10.263007194244604,
-				8.450000000000001,
-				79.95599999999999
+				15.0,
+				8.6,
+				11.660249999999998
 			],
 			"parent": "AA",
 			"path": "AA/A38",
@@ -3874,7 +3874,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3897,7 +3897,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3927,9 +3927,9 @@
 			},
 			"name": "A39",
 			"origin": [
-				10.263007194244604,
-				8.3,
-				82.17699999999999
+				15.0,
+				8.6,
+				14.991750000000001
 			],
 			"parent": "AA",
 			"path": "AA/A39",
@@ -3947,7 +3947,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_mount",
+			"mesh": "north_carolina_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3970,7 +3970,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "north_carolina_aa1_guns",
+			"mesh": "north_carolina_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3979,152 +3979,6 @@
 			],
 			"parent": "AA/A39",
 			"path": "AA/A39/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.35,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
-			},
-			"name": "A40",
-			"origin": [
-				15.0,
-				8.6,
-				11.660249999999998
-			],
-			"parent": "AA",
-			"path": "AA/A40",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "north_carolina_aa1_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A40",
-			"path": "AA/A40/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "north_carolina_aa1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A40",
-			"path": "AA/A40/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.35,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
-			},
-			"name": "A41",
-			"origin": [
-				15.0,
-				8.6,
-				14.991750000000001
-			],
-			"parent": "AA",
-			"path": "AA/A41",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "north_carolina_aa1_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A41",
-			"path": "AA/A41/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "north_carolina_aa1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A41",
-			"path": "AA/A41/Guns",
 			"visible": true
 		},
 		{

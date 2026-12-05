@@ -4,7 +4,7 @@
 		-9.944,
 		-92.65,
 		33.60577655157278,
-		64.504,
+		66.144,
 		185.6290314501693
 	],
 	"catalog": "hull_variant_models",
@@ -172,7 +172,7 @@
 			"name": "T1",
 			"origin": [
 				0.0,
-				10.724,
+				10.924,
 				-32.2422
 			],
 			"parent": "Turrets",
@@ -191,7 +191,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret1_house",
+			"mesh": "pennsylvania_1942_turret0_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -214,7 +214,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret1_guns",
+			"mesh": "pennsylvania_1942_turret0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -265,7 +265,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret2_house",
+			"mesh": "pennsylvania_1942_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -288,7 +288,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret2_guns",
+			"mesh": "pennsylvania_1942_turret1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -339,7 +339,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret3_house",
+			"mesh": "pennsylvania_1942_turret2_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -362,7 +362,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret3_guns",
+			"mesh": "pennsylvania_1942_turret2_guns",
 			"name": "Guns",
 			"origin": [
 				-1.3953790984513206e-16,
@@ -413,7 +413,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret2_house",
+			"mesh": "pennsylvania_1942_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -436,7 +436,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret2_guns",
+			"mesh": "pennsylvania_1942_turret1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -487,7 +487,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret3_house",
+			"mesh": "pennsylvania_1942_turret2_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -510,7 +510,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret3_guns",
+			"mesh": "pennsylvania_1942_turret2_guns",
 			"name": "Guns",
 			"origin": [
 				-1.3953790984513206e-16,
@@ -561,7 +561,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret2_house",
+			"mesh": "pennsylvania_1942_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -584,7 +584,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret2_guns",
+			"mesh": "pennsylvania_1942_turret1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -635,7 +635,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret3_house",
+			"mesh": "pennsylvania_1942_turret2_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -658,7 +658,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret3_guns",
+			"mesh": "pennsylvania_1942_turret2_guns",
 			"name": "Guns",
 			"origin": [
 				-1.3953790984513206e-16,
@@ -709,7 +709,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret2_house",
+			"mesh": "pennsylvania_1942_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -732,7 +732,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret2_guns",
+			"mesh": "pennsylvania_1942_turret1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -783,7 +783,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret3_house",
+			"mesh": "pennsylvania_1942_turret2_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -806,7 +806,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret3_guns",
+			"mesh": "pennsylvania_1942_turret2_guns",
 			"name": "Guns",
 			"origin": [
 				-1.3953790984513206e-16,
@@ -857,7 +857,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret4_house",
+			"mesh": "pennsylvania_1942_turret3_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -880,7 +880,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret4_guns",
+			"mesh": "pennsylvania_1942_turret3_guns",
 			"name": "Guns",
 			"origin": [
 				-3.3604485592038324e-16,
@@ -931,7 +931,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret5_house",
+			"mesh": "pennsylvania_1942_turret4_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -954,7 +954,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_turret5_guns",
+			"mesh": "pennsylvania_1942_turret4_guns",
 			"name": "Guns",
 			"origin": [
 				-3.3604485592038324e-16,
@@ -989,26 +989,26 @@
 		},
 		{
 			"basis": [
-				1.0,
-				0.0,
-				-0.0,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
+				1.0,
 				0.0,
+				-1.0,
 				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
+				"elev": 0.0,
 				"kind": "40mm",
-				"yaw": 0.0
+				"yaw": -1.5707963267948966
 			},
 			"name": "A0",
 			"origin": [
-				6.6,
-				12.950000000000001,
-				-25.571400000000004
+				13.0,
+				10.001999999999999,
+				-28.165600000000005
 			],
 			"parent": "AA",
 			"path": "AA/A0",
@@ -1053,7 +1053,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A0",
@@ -1079,9 +1079,9 @@
 			},
 			"name": "A1",
 			"origin": [
-				6.6,
-				11.850000000000001,
-				-25.571400000000004
+				4.9,
+				18.550000000000004,
+				-2.4089000000000023
 			],
 			"parent": "AA",
 			"path": "AA/A1",
@@ -1099,7 +1099,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa1_mount",
+			"mesh": "pennsylvania_1942_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1122,11 +1122,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa1_guns",
+			"mesh": "pennsylvania_1942_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A1",
@@ -1135,26 +1135,26 @@
 		},
 		{
 			"basis": [
-				1.0,
-				0.0,
-				-0.0,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
+				1.0,
 				0.0,
+				-1.0,
 				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
+				"elev": 0.0,
 				"kind": "40mm",
-				"yaw": 0.0
+				"yaw": -1.5707963267948966
 			},
 			"name": "A2",
 			"origin": [
 				4.9,
-				18.550000000000004,
-				-2.4089000000000023
+				15.55,
+				10.74740000000001
 			],
 			"parent": "AA",
 			"path": "AA/A2",
@@ -1199,7 +1199,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A2",
@@ -1225,9 +1225,9 @@
 			},
 			"name": "A3",
 			"origin": [
-				4.9,
-				17.45,
-				-2.4089000000000023
+				8.0,
+				9.755223880597015,
+				23.1625
 			],
 			"parent": "AA",
 			"path": "AA/A3",
@@ -1245,7 +1245,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa1_mount",
+			"mesh": "pennsylvania_1942_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1268,11 +1268,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa1_guns",
+			"mesh": "pennsylvania_1942_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A3",
@@ -1281,26 +1281,26 @@
 		},
 		{
 			"basis": [
-				1.0,
-				0.0,
-				-0.0,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
+				1.0,
 				0.0,
+				-1.0,
 				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
+				"elev": 0.0,
 				"kind": "40mm",
-				"yaw": 0.0
+				"yaw": -1.5707963267948966
 			},
 			"name": "A4",
 			"origin": [
-				4.9,
-				15.55,
-				10.74740000000001
+				8.0,
+				8.414925373134329,
+				66.708
 			],
 			"parent": "AA",
 			"path": "AA/A4",
@@ -1345,7 +1345,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A4",
@@ -1366,14 +1366,14 @@
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "40mm",
+				"kind": "20mm",
 				"yaw": -1.5707963267948966
 			},
 			"name": "A5",
 			"origin": [
-				4.9,
-				14.450000000000001,
-				10.74740000000001
+				7.835843749999999,
+				8.1,
+				-60.8015625
 			],
 			"parent": "AA",
 			"path": "AA/A5",
@@ -1418,7 +1418,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A5",
@@ -1427,26 +1427,26 @@
 		},
 		{
 			"basis": [
-				1.0,
-				0.0,
-				-0.0,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
+				1.0,
 				0.0,
+				-1.0,
 				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
-				"kind": "40mm",
-				"yaw": 0.0
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
 			},
 			"name": "A6",
 			"origin": [
-				8.0,
-				9.755223880597015,
-				23.1625
+				8.332475,
+				8.05,
+				-58.2536875
 			],
 			"parent": "AA",
 			"path": "AA/A6",
@@ -1464,7 +1464,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1487,11 +1487,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A6",
@@ -1512,14 +1512,14 @@
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "40mm",
+				"kind": "20mm",
 				"yaw": -1.5707963267948966
 			},
 			"name": "A7",
 			"origin": [
+				8.822524999999999,
 				8.0,
-				8.700000000000001,
-				23.1625
+				-55.70581250000001
 			],
 			"parent": "AA",
 			"path": "AA/A7",
@@ -1564,7 +1564,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A7",
@@ -1573,26 +1573,26 @@
 		},
 		{
 			"basis": [
-				1.0,
-				0.0,
-				-0.0,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
+				1.0,
 				0.0,
+				-1.0,
 				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
-				"kind": "40mm",
-				"yaw": 0.0
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
 			},
 			"name": "A8",
 			"origin": [
-				8.0,
-				8.414925373134329,
-				66.708
+				9.312574999999999,
+				7.95,
+				-53.1579375
 			],
 			"parent": "AA",
 			"path": "AA/A8",
@@ -1610,7 +1610,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1633,11 +1633,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A8",
@@ -1658,14 +1658,14 @@
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "40mm",
+				"kind": "20mm",
 				"yaw": -1.5707963267948966
 			},
 			"name": "A9",
 			"origin": [
-				8.0,
-				7.300000000000001,
-				66.708
+				11.898499999999999,
+				7.75,
+				-38.44975000000001
 			],
 			"parent": "AA",
 			"path": "AA/A9",
@@ -1710,7 +1710,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A9",
@@ -1736,9 +1736,9 @@
 			},
 			"name": "A10",
 			"origin": [
-				8.927499999999998,
-				8.03,
-				-60.8015625
+				12.335899999999999,
+				7.75,
+				-35.67025
 			],
 			"parent": "AA",
 			"path": "AA/A10",
@@ -1756,7 +1756,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1779,7 +1779,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1809,9 +1809,9 @@
 			},
 			"name": "A11",
 			"origin": [
-				8.927499999999998,
-				8.05,
-				-58.2536875
+				12.773299999999999,
+				7.75,
+				-32.89075
 			],
 			"parent": "AA",
 			"path": "AA/A11",
@@ -1829,7 +1829,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1852,7 +1852,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1882,9 +1882,9 @@
 			},
 			"name": "A12",
 			"origin": [
-				8.927499999999998,
-				8.0,
-				-55.70581250000001
+				14.45,
+				7.4,
+				36.59675000000001
 			],
 			"parent": "AA",
 			"path": "AA/A12",
@@ -1902,7 +1902,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1925,7 +1925,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1955,9 +1955,9 @@
 			},
 			"name": "A13",
 			"origin": [
-				8.927499999999998,
-				7.95,
-				-53.1579375
+				14.369,
+				7.4,
+				39.376249999999985
 			],
 			"parent": "AA",
 			"path": "AA/A13",
@@ -1975,7 +1975,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1998,7 +1998,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2028,9 +2028,9 @@
 			},
 			"name": "A14",
 			"origin": [
-				12.685899999999998,
-				7.75,
-				-38.44975000000001
+				14.271799999999999,
+				7.4,
+				42.15575000000001
 			],
 			"parent": "AA",
 			"path": "AA/A14",
@@ -2048,7 +2048,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2071,7 +2071,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2101,9 +2101,9 @@
 			},
 			"name": "A15",
 			"origin": [
-				12.685899999999998,
-				7.75,
-				-35.67025
+				13.133750000000001,
+				7.3500000000000005,
+				56.74812500000001
 			],
 			"parent": "AA",
 			"path": "AA/A15",
@@ -2121,7 +2121,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2144,7 +2144,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2174,9 +2174,9 @@
 			},
 			"name": "A16",
 			"origin": [
-				12.685899999999998,
-				7.75,
-				-32.89075
+				12.769250000000001,
+				7.3500000000000005,
+				59.064375
 			],
 			"parent": "AA",
 			"path": "AA/A16",
@@ -2194,7 +2194,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2217,7 +2217,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2247,9 +2247,9 @@
 			},
 			"name": "A17",
 			"origin": [
-				14.719,
-				7.4,
-				36.59675000000001
+				12.404749999999998,
+				7.3500000000000005,
+				61.38062500000001
 			],
 			"parent": "AA",
 			"path": "AA/A17",
@@ -2267,7 +2267,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2290,7 +2290,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2320,9 +2320,9 @@
 			},
 			"name": "A18",
 			"origin": [
-				14.719,
-				7.4,
-				39.376249999999985
+				12.040249999999999,
+				7.300000000000001,
+				63.696875000000006
 			],
 			"parent": "AA",
 			"path": "AA/A18",
@@ -2340,7 +2340,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2363,7 +2363,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2393,9 +2393,9 @@
 			},
 			"name": "A19",
 			"origin": [
-				14.719,
-				7.4,
-				42.15575000000001
+				6.0,
+				16.45,
+				-17.418199999999995
 			],
 			"parent": "AA",
 			"path": "AA/A19",
@@ -2413,7 +2413,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2436,7 +2436,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2466,9 +2466,9 @@
 			},
 			"name": "A20",
 			"origin": [
-				12.937000000000001,
-				7.3500000000000005,
-				56.74812500000001
+				6.0,
+				16.45,
+				-14.082800000000002
 			],
 			"parent": "AA",
 			"path": "AA/A20",
@@ -2486,7 +2486,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2509,7 +2509,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2539,9 +2539,9 @@
 			},
 			"name": "A21",
 			"origin": [
-				12.937000000000001,
-				7.3500000000000005,
-				59.064375
+				3.9,
+				13.05,
+				25.478749999999994
 			],
 			"parent": "AA",
 			"path": "AA/A21",
@@ -2559,7 +2559,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2582,7 +2582,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2612,9 +2612,9 @@
 			},
 			"name": "A22",
 			"origin": [
-				12.937000000000001,
-				7.3500000000000005,
-				61.38062500000001
+				3.9,
+				13.05,
+				28.258250000000018
 			],
 			"parent": "AA",
 			"path": "AA/A22",
@@ -2632,7 +2632,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2655,7 +2655,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2670,24 +2670,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"kind": "40mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A23",
 			"origin": [
-				12.937000000000001,
-				7.300000000000001,
-				63.696875000000006
+				-13.0,
+				10.001999999999999,
+				-28.165600000000005
 			],
 			"parent": "AA",
 			"path": "AA/A23",
@@ -2705,7 +2705,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2728,11 +2728,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A23",
@@ -2743,24 +2743,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"kind": "40mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A24",
 			"origin": [
-				7.4,
-				13.450000000000001,
-				-16.306400000000004
+				-4.9,
+				18.550000000000004,
+				-2.4089000000000023
 			],
 			"parent": "AA",
 			"path": "AA/A24",
@@ -2778,7 +2778,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2801,11 +2801,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A24",
@@ -2816,24 +2816,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"kind": "40mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A25",
 			"origin": [
-				6.6,
-				16.45,
-				-15.565200000000004
+				-4.9,
+				15.55,
+				10.74740000000001
 			],
 			"parent": "AA",
 			"path": "AA/A25",
@@ -2851,7 +2851,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2874,11 +2874,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A25",
@@ -2889,24 +2889,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"kind": "40mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A26",
 			"origin": [
-				3.9,
-				13.05,
-				25.478749999999994
+				-8.0,
+				9.755223880597015,
+				23.1625
 			],
 			"parent": "AA",
 			"path": "AA/A26",
@@ -2924,7 +2924,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2947,11 +2947,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A26",
@@ -2962,24 +2962,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
 				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"kind": "40mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A27",
 			"origin": [
-				3.9,
-				13.05,
-				28.258250000000018
+				-8.0,
+				8.414925373134329,
+				66.708
 			],
 			"parent": "AA",
 			"path": "AA/A27",
@@ -2997,7 +2997,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3020,11 +3020,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.3,
 				0.0
 			],
 			"parent": "AA/A27",
@@ -3033,26 +3033,26 @@
 		},
 		{
 			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
 				1.0,
 				0.0,
-				-0.0,
-				0.0,
 				1.0,
 				0.0,
-				0.0,
-				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
-				"kind": "40mm",
-				"yaw": 0.0
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A28",
 			"origin": [
-				-6.6,
-				12.950000000000001,
-				-25.571400000000004
+				-7.835843749999999,
+				8.1,
+				-60.8015625
 			],
 			"parent": "AA",
 			"path": "AA/A28",
@@ -3070,7 +3070,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3093,11 +3093,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A28",
@@ -3118,14 +3118,14 @@
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "40mm",
+				"kind": "20mm",
 				"yaw": 1.5707963267948966
 			},
 			"name": "A29",
 			"origin": [
-				-6.6,
-				11.850000000000001,
-				-25.571400000000004
+				-8.332475,
+				8.05,
+				-58.2536875
 			],
 			"parent": "AA",
 			"path": "AA/A29",
@@ -3170,7 +3170,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A29",
@@ -3179,26 +3179,26 @@
 		},
 		{
 			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
 				1.0,
 				0.0,
-				-0.0,
-				0.0,
 				1.0,
 				0.0,
-				0.0,
-				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
-				"kind": "40mm",
-				"yaw": 0.0
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A30",
 			"origin": [
-				-4.9,
-				18.550000000000004,
-				-2.4089000000000023
+				-8.822524999999999,
+				8.0,
+				-55.70581250000001
 			],
 			"parent": "AA",
 			"path": "AA/A30",
@@ -3216,7 +3216,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3239,11 +3239,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A30",
@@ -3264,14 +3264,14 @@
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "40mm",
+				"kind": "20mm",
 				"yaw": 1.5707963267948966
 			},
 			"name": "A31",
 			"origin": [
-				-4.9,
-				17.45,
-				-2.4089000000000023
+				-9.312574999999999,
+				7.95,
+				-53.1579375
 			],
 			"parent": "AA",
 			"path": "AA/A31",
@@ -3316,7 +3316,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A31",
@@ -3325,26 +3325,26 @@
 		},
 		{
 			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
 				1.0,
 				0.0,
-				-0.0,
-				0.0,
 				1.0,
 				0.0,
-				0.0,
-				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
-				"kind": "40mm",
-				"yaw": 0.0
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A32",
 			"origin": [
-				-4.9,
-				15.55,
-				10.74740000000001
+				-11.898499999999999,
+				7.75,
+				-38.44975000000001
 			],
 			"parent": "AA",
 			"path": "AA/A32",
@@ -3362,7 +3362,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3385,11 +3385,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A32",
@@ -3410,14 +3410,14 @@
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "40mm",
+				"kind": "20mm",
 				"yaw": 1.5707963267948966
 			},
 			"name": "A33",
 			"origin": [
-				-4.9,
-				14.450000000000001,
-				10.74740000000001
+				-12.335899999999999,
+				7.75,
+				-35.67025
 			],
 			"parent": "AA",
 			"path": "AA/A33",
@@ -3462,7 +3462,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A33",
@@ -3471,26 +3471,26 @@
 		},
 		{
 			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
 				1.0,
 				0.0,
-				-0.0,
-				0.0,
 				1.0,
 				0.0,
-				0.0,
-				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
-				"kind": "40mm",
-				"yaw": 0.0
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A34",
 			"origin": [
-				-8.0,
-				9.755223880597015,
-				23.1625
+				-12.773299999999999,
+				7.75,
+				-32.89075
 			],
 			"parent": "AA",
 			"path": "AA/A34",
@@ -3508,7 +3508,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3531,11 +3531,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A34",
@@ -3556,14 +3556,14 @@
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "40mm",
+				"kind": "20mm",
 				"yaw": 1.5707963267948966
 			},
 			"name": "A35",
 			"origin": [
-				-8.0,
-				8.700000000000001,
-				23.1625
+				-14.45,
+				7.4,
+				36.59675000000001
 			],
 			"parent": "AA",
 			"path": "AA/A35",
@@ -3608,7 +3608,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A35",
@@ -3617,26 +3617,26 @@
 		},
 		{
 			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
 				1.0,
 				0.0,
-				-0.0,
-				0.0,
 				1.0,
 				0.0,
-				0.0,
-				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.2617993877991494,
-				"kind": "40mm",
-				"yaw": 0.0
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A36",
 			"origin": [
-				-8.0,
-				8.414925373134329,
-				66.708
+				-14.369,
+				7.4,
+				39.376249999999985
 			],
 			"parent": "AA",
 			"path": "AA/A36",
@@ -3654,7 +3654,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3677,11 +3677,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa0_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A36",
@@ -3702,14 +3702,14 @@
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "40mm",
+				"kind": "20mm",
 				"yaw": 1.5707963267948966
 			},
 			"name": "A37",
 			"origin": [
-				-8.0,
-				7.300000000000001,
-				66.708
+				-14.271799999999999,
+				7.4,
+				42.15575000000001
 			],
 			"parent": "AA",
 			"path": "AA/A37",
@@ -3754,7 +3754,7 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.15,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A37",
@@ -3780,9 +3780,9 @@
 			},
 			"name": "A38",
 			"origin": [
-				-8.927499999999998,
-				8.03,
-				-60.8015625
+				-13.133750000000001,
+				7.3500000000000005,
+				56.74812500000001
 			],
 			"parent": "AA",
 			"path": "AA/A38",
@@ -3800,7 +3800,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3823,7 +3823,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3853,9 +3853,9 @@
 			},
 			"name": "A39",
 			"origin": [
-				-8.927499999999998,
-				8.05,
-				-58.2536875
+				-12.769250000000001,
+				7.3500000000000005,
+				59.064375
 			],
 			"parent": "AA",
 			"path": "AA/A39",
@@ -3873,7 +3873,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3896,7 +3896,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3926,9 +3926,9 @@
 			},
 			"name": "A40",
 			"origin": [
-				-8.927499999999998,
-				8.0,
-				-55.70581250000001
+				-12.404749999999998,
+				7.3500000000000005,
+				61.38062500000001
 			],
 			"parent": "AA",
 			"path": "AA/A40",
@@ -3946,7 +3946,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3969,7 +3969,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3999,9 +3999,9 @@
 			},
 			"name": "A41",
 			"origin": [
-				-8.927499999999998,
-				7.95,
-				-53.1579375
+				-12.040249999999999,
+				7.300000000000001,
+				63.696875000000006
 			],
 			"parent": "AA",
 			"path": "AA/A41",
@@ -4019,7 +4019,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -4042,7 +4042,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -4072,9 +4072,9 @@
 			},
 			"name": "A42",
 			"origin": [
-				-12.685899999999998,
-				7.75,
-				-38.44975000000001
+				-6.0,
+				16.45,
+				-17.418199999999995
 			],
 			"parent": "AA",
 			"path": "AA/A42",
@@ -4092,7 +4092,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -4115,7 +4115,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -4145,9 +4145,9 @@
 			},
 			"name": "A43",
 			"origin": [
-				-12.685899999999998,
-				7.75,
-				-35.67025
+				-6.0,
+				16.45,
+				-14.082800000000002
 			],
 			"parent": "AA",
 			"path": "AA/A43",
@@ -4165,7 +4165,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -4188,7 +4188,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -4218,9 +4218,9 @@
 			},
 			"name": "A44",
 			"origin": [
-				-12.685899999999998,
-				7.75,
-				-32.89075
+				-3.9,
+				13.05,
+				25.478749999999994
 			],
 			"parent": "AA",
 			"path": "AA/A44",
@@ -4238,7 +4238,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -4261,7 +4261,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -4291,9 +4291,9 @@
 			},
 			"name": "A45",
 			"origin": [
-				-14.719,
-				7.4,
-				36.59675000000001
+				-3.9,
+				13.05,
+				28.258250000000018
 			],
 			"parent": "AA",
 			"path": "AA/A45",
@@ -4311,7 +4311,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_mount",
+			"mesh": "pennsylvania_1942_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -4334,7 +4334,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "pennsylvania_1942_aa2_guns",
+			"mesh": "pennsylvania_1942_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -4343,736 +4343,6 @@
 			],
 			"parent": "AA/A45",
 			"path": "AA/A45/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A46",
-			"origin": [
-				-14.719,
-				7.4,
-				39.376249999999985
-			],
-			"parent": "AA",
-			"path": "AA/A46",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A46",
-			"path": "AA/A46/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A46",
-			"path": "AA/A46/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A47",
-			"origin": [
-				-14.719,
-				7.4,
-				42.15575000000001
-			],
-			"parent": "AA",
-			"path": "AA/A47",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A47",
-			"path": "AA/A47/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A47",
-			"path": "AA/A47/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A48",
-			"origin": [
-				-12.937000000000001,
-				7.3500000000000005,
-				56.74812500000001
-			],
-			"parent": "AA",
-			"path": "AA/A48",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A48",
-			"path": "AA/A48/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A48",
-			"path": "AA/A48/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A49",
-			"origin": [
-				-12.937000000000001,
-				7.3500000000000005,
-				59.064375
-			],
-			"parent": "AA",
-			"path": "AA/A49",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A49",
-			"path": "AA/A49/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A49",
-			"path": "AA/A49/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A50",
-			"origin": [
-				-12.937000000000001,
-				7.3500000000000005,
-				61.38062500000001
-			],
-			"parent": "AA",
-			"path": "AA/A50",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A50",
-			"path": "AA/A50/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A50",
-			"path": "AA/A50/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A51",
-			"origin": [
-				-12.937000000000001,
-				7.300000000000001,
-				63.696875000000006
-			],
-			"parent": "AA",
-			"path": "AA/A51",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A51",
-			"path": "AA/A51/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A51",
-			"path": "AA/A51/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A52",
-			"origin": [
-				-7.4,
-				13.450000000000001,
-				-16.306400000000004
-			],
-			"parent": "AA",
-			"path": "AA/A52",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A52",
-			"path": "AA/A52/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A52",
-			"path": "AA/A52/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A53",
-			"origin": [
-				-6.6,
-				16.45,
-				-15.565200000000004
-			],
-			"parent": "AA",
-			"path": "AA/A53",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A53",
-			"path": "AA/A53/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A53",
-			"path": "AA/A53/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A54",
-			"origin": [
-				-3.9,
-				13.05,
-				25.478749999999994
-			],
-			"parent": "AA",
-			"path": "AA/A54",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A54",
-			"path": "AA/A54/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A54",
-			"path": "AA/A54/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A55",
-			"origin": [
-				-3.9,
-				13.05,
-				28.258250000000018
-			],
-			"parent": "AA",
-			"path": "AA/A55",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A55",
-			"path": "AA/A55/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_1942_aa2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.45,
-				0.0
-			],
-			"parent": "AA/A55",
-			"path": "AA/A55/Guns",
 			"visible": true
 		},
 		{
