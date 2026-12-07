@@ -588,8 +588,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				2.49,
-				0.0
+				1.66,
+				-0.35
 			],
 			"parent": "Turrets/T6",
 			"path": "Turrets/T6/Guns",
@@ -662,8 +662,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				2.49,
-				0.0
+				1.66,
+				-0.35
 			],
 			"parent": "Turrets/T7",
 			"path": "Turrets/T7/Guns",
@@ -735,9 +735,9 @@
 			"mesh": "yamato_turret5_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				2.49,
-				0.0
+				-4.286263797015736e-17,
+				1.66,
+				0.35
 			],
 			"parent": "Turrets/T8",
 			"path": "Turrets/T8/Guns",
@@ -884,8 +884,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				2.49,
-				0.0
+				1.66,
+				-0.35
 			],
 			"parent": "Turrets/T10",
 			"path": "Turrets/T10/Guns",
@@ -958,8 +958,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				2.49,
-				0.0
+				1.66,
+				-0.35
 			],
 			"parent": "Turrets/T11",
 			"path": "Turrets/T11/Guns",
@@ -1031,9 +1031,9 @@
 			"mesh": "yamato_turret5_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				2.49,
-				0.0
+				-4.286263797015736e-17,
+				1.66,
+				0.35
 			],
 			"parent": "Turrets/T12",
 			"path": "Turrets/T12/Guns",
