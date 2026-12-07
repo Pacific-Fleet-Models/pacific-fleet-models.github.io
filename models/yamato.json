@@ -4,7 +4,7 @@
 		-11.348020334207577,
 		-131.5,
 		40.14706382984218,
-		54.94802033420758,
+		60.444499192081764,
 		263.03
 	],
 	"catalog": "ship_models",
@@ -1074,14 +1074,14 @@
 				0.3623577544766736
 			],
 			"meta": {
-				"elev": 0.4363323129985824,
-				"kind": "25mm",
+				"elev": 0.0,
+				"kind": "13mm",
 				"yaw": 1.2
 			},
 			"name": "A0",
 			"origin": [
 				-6.2,
-				25.3,
+				25.279999999999998,
 				7.232499999999992
 			],
 			"parent": "AA",
@@ -1147,14 +1147,14 @@
 				0.3623577544766736
 			],
 			"meta": {
-				"elev": 0.4363323129985824,
-				"kind": "25mm",
+				"elev": 0.0,
+				"kind": "13mm",
 				"yaw": -1.2
 			},
 			"name": "A1",
 			"origin": [
 				6.2,
-				25.3,
+				25.279999999999998,
 				7.232499999999992
 			],
 			"parent": "AA",
@@ -1246,7 +1246,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_mount",
+			"mesh": "yamato_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1269,12 +1269,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_guns",
+			"mesh": "yamato_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
-				0.0
+				0.75,
+				-0.35
 			],
 			"parent": "AA/A2",
 			"path": "AA/A2/Guns",
@@ -1299,7 +1299,7 @@
 			},
 			"name": "A3",
 			"origin": [
-				-6.4,
+				-6.7,
 				16.157450980392156,
 				35.242000000000004
 			],
@@ -1319,7 +1319,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_mount",
+			"mesh": "yamato_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1342,12 +1342,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_guns",
+			"mesh": "yamato_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
-				0.0
+				0.75,
+				-0.35
 			],
 			"parent": "AA/A3",
 			"path": "AA/A3/Guns",
@@ -1392,7 +1392,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_mount",
+			"mesh": "yamato_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1415,12 +1415,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_guns",
+			"mesh": "yamato_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
-				0.0
+				0.75,
+				-0.35
 			],
 			"parent": "AA/A4",
 			"path": "AA/A4/Guns",
@@ -1445,7 +1445,7 @@
 			},
 			"name": "A5",
 			"origin": [
-				-9.6,
+				-9.9,
 				10.607450980392157,
 				2.4984999999999875
 			],
@@ -1465,7 +1465,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_mount",
+			"mesh": "yamato_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1488,12 +1488,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_guns",
+			"mesh": "yamato_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
-				0.0
+				0.75,
+				-0.35
 			],
 			"parent": "AA/A5",
 			"path": "AA/A5/Guns",
@@ -1538,7 +1538,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_mount",
+			"mesh": "yamato_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1561,12 +1561,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_guns",
+			"mesh": "yamato_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
-				0.0
+				0.75,
+				-0.35
 			],
 			"parent": "AA/A6",
 			"path": "AA/A6/Guns",
@@ -1591,7 +1591,7 @@
 			},
 			"name": "A7",
 			"origin": [
-				6.4,
+				6.7,
 				16.157450980392156,
 				35.242000000000004
 			],
@@ -1611,7 +1611,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_mount",
+			"mesh": "yamato_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1634,12 +1634,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_guns",
+			"mesh": "yamato_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
-				0.0
+				0.75,
+				-0.35
 			],
 			"parent": "AA/A7",
 			"path": "AA/A7/Guns",
@@ -1684,7 +1684,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_mount",
+			"mesh": "yamato_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1707,12 +1707,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_guns",
+			"mesh": "yamato_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
-				0.0
+				0.75,
+				-0.35
 			],
 			"parent": "AA/A8",
 			"path": "AA/A8/Guns",
@@ -1737,7 +1737,7 @@
 			},
 			"name": "A9",
 			"origin": [
-				9.6,
+				9.9,
 				10.607450980392157,
 				2.4984999999999875
 			],
@@ -1757,7 +1757,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_mount",
+			"mesh": "yamato_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1780,12 +1780,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "yamato_aa0_guns",
+			"mesh": "yamato_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.05,
-				0.0
+				0.75,
+				-0.35
 			],
 			"parent": "AA/A9",
 			"path": "AA/A9/Guns",
