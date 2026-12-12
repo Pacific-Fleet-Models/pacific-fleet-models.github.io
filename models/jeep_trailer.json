@@ -1,0 +1,60 @@
+{
+	"aabb": [
+		-0.78,
+		-0.009537044344587159,
+		-1.3838828582392029,
+		1.56,
+		1.0555370443445873,
+		2.688882858239203
+	],
+	"catalog": "cargo_models",
+	"id": "jeep_trailer",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "JeepTrailer",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "jeep_trailer_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:jeep_trailer"
+}

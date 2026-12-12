@@ -1,0 +1,60 @@
+{
+	"aabb": [
+		-1.2680536137483143,
+		-0.004143489035165193,
+		-1.7304041227727571,
+		2.6561072274966286,
+		1.745053857637122,
+		2.620404122772757
+	],
+	"catalog": "cargo_models",
+	"id": "troops_squad",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "TroopsSquad",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "troops_squad_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:troops_squad"
+}

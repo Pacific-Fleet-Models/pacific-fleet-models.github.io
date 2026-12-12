@@ -1,0 +1,60 @@
+{
+	"aabb": [
+		-1.1300000000000001,
+		-0.013452580520811313,
+		-3.1,
+		2.2600000000000002,
+		2.24544624725665,
+		6.205
+	],
+	"catalog": "cargo_models",
+	"id": "m3_halftrack",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "M3Halftrack",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "m3_halftrack_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:m3_halftrack"
+}

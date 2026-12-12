@@ -1,0 +1,60 @@
+{
+	"aabb": [
+		-0.61,
+		0.0,
+		-1.202,
+		1.22,
+		0.985,
+		2.404
+	],
+	"catalog": "cargo_models",
+	"id": "fuel_drums",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "FuelDrums",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "fuel_drums_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:fuel_drums"
+}

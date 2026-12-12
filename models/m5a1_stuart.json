@@ -1,0 +1,116 @@
+{
+	"aabb": [
+		-1.14,
+		-0.018634147588629045,
+		-2.46,
+		2.2897499999999997,
+		3.928791665300774,
+		5.0
+	],
+	"catalog": "ground_unit_models",
+	"id": "m5a1_stuart",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "M5A1Stuart",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "m5a1_stuart_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "m5a1_stuart_part_turret",
+			"meta": {
+				"traverse": 360
+			},
+			"name": "Turret",
+			"origin": [
+				0.0,
+				1.67,
+				-0.16999999999999993
+			],
+			"parent": "",
+			"path": "Turret",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "m5a1_stuart_part_gun",
+			"meta": {
+				"barrel_length": 1.55,
+				"elevation": [
+					-10,
+					20
+				]
+			},
+			"name": "Gun",
+			"origin": [
+				0.0,
+				0.30000000000000004,
+				-0.6
+			],
+			"parent": "Turret",
+			"path": "Turret/Gun",
+			"visible": true
+		}
+	],
+	"scene": "Tools/TankBuilder (m5a1_stuart)"
+}

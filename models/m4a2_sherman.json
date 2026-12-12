@@ -1,0 +1,116 @@
+{
+	"aabb": [
+		-1.326,
+		-0.01050000000000002,
+		-3.2800000000000002,
+		2.6590000000000003,
+		4.590659938450575,
+		6.26
+	],
+	"catalog": "ground_unit_models",
+	"id": "m4a2_sherman",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "M4A2Sherman",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "m4a2_sherman_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "m4a2_sherman_part_turret",
+			"meta": {
+				"traverse": 360
+			},
+			"name": "Turret",
+			"origin": [
+				0.0,
+				1.9,
+				-0.35
+			],
+			"parent": "",
+			"path": "Turret",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "m4a2_sherman_part_gun",
+			"meta": {
+				"barrel_length": 2.45,
+				"elevation": [
+					-10,
+					25
+				]
+			},
+			"name": "Gun",
+			"origin": [
+				0.0,
+				0.31999999999999984,
+				-0.9800000000000001
+			],
+			"parent": "Turret",
+			"path": "Turret/Gun",
+			"visible": true
+		}
+	],
+	"scene": "Tools/TankBuilder (m4a2_sherman)"
+}

@@ -1,0 +1,60 @@
+{
+	"aabb": [
+		-2.45,
+		-0.0035267019214957384,
+		-5.25,
+		4.9,
+		2.9025591824542527,
+		10.75
+	],
+	"catalog": "cargo_models",
+	"id": "f6f_fuselage",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "F6fFuselage",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "f6f_fuselage_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:f6f_fuselage"
+}

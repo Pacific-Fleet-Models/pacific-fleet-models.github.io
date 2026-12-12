@@ -1,0 +1,60 @@
+{
+	"aabb": [
+		-1.65,
+		-0.06445620923000064,
+		-3.975,
+		3.347,
+		3.666945492289616,
+		7.95
+	],
+	"catalog": "ground_unit_models",
+	"id": "lvt2_water_buffalo",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Lvt2WaterBuffalo",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "lvt2_water_buffalo_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		}
+	],
+	"scene": "Tools/TankBuilder (lvt2_water_buffalo)"
+}

@@ -3,26 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Landing Ships and Craft: US amphibious ships, from the LST to the LCT">
+<meta name="description" content="Landing Ships and Craft: US amphibious ships, from the LST to the LCT, with a loading planner and dry dock pictures">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <title>Landing Ships and Craft</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Archivo:wght@500;700&family=Inter:wght@400;500&display=swap">
 <style>
-/* Layout: full-bleed 3D viewport, a slim plate of controls over it, a spec card that folds away on phones. Single dark look by choice. */
+/* Layout: full-bleed 3D viewport, a slim plate of controls over it, a spec card that folds away on phones,
+   the loading panel down the left for ships that carry loads, and the dry dock pictures in a dialog. Single dark look by choice. */
 :root {
   --sea: #101820;
-  --plate: rgba(16, 24, 32, 0.86);
+  --plate: rgba(16, 24, 32, 0.88);
   --line: #2c3a46;
   --ink: #e4e8ea;
   --dim: #8d9aa3;
   --accent: #c9a24a;
+  --bad: #e07a5f;
+  --warn: #e0b05f;
   --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --body: "Inter", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
   color-scheme: dark;
 }
-html, body { height: 100%; }
+html, body { height: 100%; margin: 0; }
 body { background: var(--sea); color: var(--ink); font-family: var(--body); overflow: hidden; }
 #view { position: fixed; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; }
 .bar {
@@ -43,15 +46,15 @@ h1 small { font-family: var(--mono); font-weight: 400; font-size: 0.75rem; color
 }
 .seg button + button { border-left: 1px solid var(--line); }
 .seg button[aria-pressed="true"] { color: var(--sea); background: var(--accent); }
-.seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.seg button:focus-visible, .load button:focus-visible, .load select:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .card {
   position: fixed; z-index: 2; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
   width: min(330px, calc(100% - 32px)); background: var(--plate); border: 1px solid var(--line); border-radius: 8px;
-  padding: 14px 16px; font-size: 0.82rem; line-height: 1.45; backdrop-filter: blur(6px);
+  padding: 14px 16px; font-size: 0.82rem; line-height: 1.45; backdrop-filter: blur(6px); box-sizing: border-box;
 }
-.card dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; margin: 8px 0 0; }
-.card dt { color: var(--dim); font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; padding-top: 2px; }
-.card dd { margin: 0; font-variant-numeric: tabular-nums; min-width: 0; }
+.card dl, .load dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; margin: 8px 0 0; }
+.card dt, .load dt { color: var(--dim); font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; padding-top: 2px; }
+.card dd, .load dd { margin: 0; font-variant-numeric: tabular-nums; min-width: 0; }
 .card p { margin: 10px 0 0; color: var(--dim); font-size: 0.75rem; }
 .card details summary { cursor: pointer; font: 700 0.95rem var(--display); list-style: none; }
 .card details summary::-webkit-details-marker { display: none; }
@@ -62,14 +65,94 @@ h1 small { font-family: var(--mono); font-weight: 400; font-size: 0.75rem; color
   font: 500 0.85rem var(--mono); color: var(--dim); letter-spacing: 0.05em; text-align: center;
 }
 .hint { position: fixed; z-index: 2; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 16px); font: 0.72rem var(--mono); color: var(--dim); }
-@media (max-width: 640px) { .hint { display: none; } h1 small { display: block; margin: 2px 0 0; } }
-body { margin: 0; }
+body.loading-on .hint { display: none; }
+
+/* The loading panel */
+.load {
+  position: fixed; z-index: 2; left: max(16px, env(safe-area-inset-left, 0px)); top: var(--bar-h, 112px);
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 16px); width: 380px; box-sizing: border-box;
+  display: flex; flex-direction: column; background: var(--plate); border: 1px solid var(--line); border-radius: 8px;
+  backdrop-filter: blur(6px); font-size: 0.82rem; line-height: 1.4;
+}
+.load header { display: flex; align-items: baseline; gap: 10px; padding: 12px 16px 8px; border-bottom: 1px solid var(--line); }
+.load h2 { margin: 0; font: 700 1rem var(--display); letter-spacing: 0.02em; flex: 1; }
+.load h2 small { display: block; font: 400 0.72rem var(--body); color: var(--dim); margin-top: 3px; letter-spacing: 0; }
+.load header button { font: 500 0.75rem var(--mono); color: var(--dim); background: transparent; border: 1px solid var(--line); border-radius: 4px; padding: 3px 8px; cursor: pointer; }
+.ld-body { overflow-y: auto; padding: 4px 16px 14px; flex: 1; scrollbar-width: thin; }
+.load h3 { margin: 14px 0 6px; font: 500 0.7rem var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em; }
+.load p { margin: 6px 0 0; color: var(--dim); font-size: 0.75rem; }
+.load .seg { margin-top: 4px; }
+#ldLines { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+#ldLines li {
+  display: grid; grid-template-columns: 22px 1fr; gap: 2px 8px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px;
+  background: rgba(255, 255, 255, 0.02);
+}
+#ldLines li.short { border-color: rgba(224, 122, 95, 0.6); }
+.ln-n { font: 500 0.75rem var(--mono); color: var(--accent); padding-top: 1px; grid-row: span 2; }
+.ln-name b { font-weight: 500; }
+.ln-name small { display: block; color: var(--dim); font-size: 0.72rem; }
+li.short .ln-name small { color: var(--bad); }
+.ln-ctl { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.ln-ctl button {
+  font: 500 0.75rem var(--mono); color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 4px;
+  min-width: 26px; height: 24px; padding: 0 6px; cursor: pointer;
+}
+.ln-ctl button:hover:not(:disabled) { border-color: var(--accent); }
+.ln-ctl button:disabled { color: #4b5862; cursor: default; }
+.ln-ctl output { font: 500 0.8rem var(--mono); min-width: 26px; text-align: center; font-variant-numeric: tabular-nums; }
+.ln-ctl .ln-deck { min-width: 92px; color: var(--accent); margin: 0 4px; }
+.ln-ctl .ln-deck:disabled { color: var(--dim); }
+.ld-add { display: flex; gap: 6px; margin-top: 8px; }
+.ld-add select {
+  flex: 1; min-width: 0; font: 0.8rem var(--body); color: var(--ink); background: var(--sea); border: 1px solid var(--line);
+  border-radius: 6px; padding: 6px 8px;
+}
+.ld-add button { font: 500 0.75rem var(--mono); color: var(--dim); background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: 0 10px; cursor: pointer; }
+.load dd.bad { color: var(--bad); }
+.load dd.warn { color: var(--warn); }
+#ldLeft { margin: 0; padding-left: 18px; color: var(--bad); font-size: 0.78rem; }
+#ldBusy { font-family: var(--mono); }
+
+/* The dry dock pictures */
+dialog.dock {
+  width: min(1180px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 0; box-sizing: border-box;
+  background: var(--sea); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+}
+dialog.dock::backdrop { background: rgba(5, 9, 12, 0.78); }
+.dock-in { display: flex; flex-direction: column; max-height: calc(100vh - 34px); }
+.dock header { display: flex; align-items: baseline; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.dock h2 { margin: 0; font: 700 1.1rem var(--display); flex: 1; }
+.dock h2 small { font: 400 0.75rem var(--mono); color: var(--dim); margin-left: 8px; }
+.dock header button { font: 500 0.8rem var(--mono); color: var(--dim); background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+.dock figure { margin: 0; position: relative; background: #0a1016; min-height: 0; flex: 1; display: flex; align-items: center; justify-content: center; }
+.dock figure img { display: block; max-width: 100%; max-height: calc(100vh - 250px); object-fit: contain; }
+.dock .nav { position: absolute; top: 50%; transform: translateY(-50%); font: 500 1.2rem var(--mono); color: var(--ink); background: var(--plate); border: 1px solid var(--line); border-radius: 6px; width: 40px; height: 56px; cursor: pointer; }
+.dock .prev { left: 10px; } .dock .next { right: 10px; }
+.dock figcaption { padding: 10px 18px 0; font-size: 0.85rem; line-height: 1.45; }
+.dock figcaption b { font-family: var(--display); }
+.dock figcaption span { color: var(--dim); }
+.dock .thumbs { display: flex; gap: 8px; padding: 10px 18px 16px; overflow-x: auto; }
+.dock .thumbs button { padding: 0; border: 2px solid transparent; border-radius: 4px; background: none; cursor: pointer; flex: 0 0 auto; }
+.dock .thumbs button[aria-current="true"] { border-color: var(--accent); }
+.dock .thumbs img { display: block; width: 128px; height: 72px; object-fit: cover; border-radius: 2px; }
+
 .back { font: 500 0.8rem var(--mono); color: var(--dim); text-decoration: none; letter-spacing: 0.04em; border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; background: var(--plate); }
 .back:hover, .back:focus-visible { color: var(--ink); border-color: var(--accent); outline: none; }
+@media (max-width: 640px) {
+  .hint { display: none; }
+  h1 small { display: block; margin: 2px 0 0; }
+  .load { top: auto; left: 8px; right: 8px; width: auto; max-height: 55vh; bottom: calc(env(safe-area-inset-bottom, 0px) + 8px); }
+  .load:not(.open) .ld-body { display: none; }
+  body.loading-on .card { display: none; }
+  .dock figure img { max-height: 50vh; }
+  .dock .thumbs img { width: 96px; height: 54px; }
+  .ln-ctl .ln-deck { min-width: 0; margin: 0 2px; }
+  .ln-ctl button { min-width: 24px; padding: 0 5px; }
+}
+@media (min-width: 641px) { #ldToggle { display: none; } }
 </style>
 </head>
 <body>
-
 <canvas id="view" aria-label="3D model of Landing Ships and Craft"></canvas>
 
 <div class="bar">
@@ -85,10 +168,47 @@ body { margin: 0; }
     <button id="water" aria-pressed="true">Water</button>
     <button id="spin" aria-pressed="false">Turn</button>
   </div>
+  <div class="seg" role="group" aria-label="Pictures">
+    <button id="dockOpen" aria-haspopup="dialog">Dry dock pictures</button>
+  </div>
 </div>
 
 <div class="status" id="status">Loading hull…</div>
 <div class="hint">Drag to orbit · scroll or pinch to zoom · right-drag to pan</div>
+
+<aside class="load" id="load" hidden aria-label="Loading">
+  <header>
+    <h2><span id="ldTitle">Loading</span><small id="ldBlurb"></small></h2>
+    <button id="ldToggle" aria-expanded="false" aria-controls="ldBody">Load ▴</button>
+  </header>
+  <div class="ld-body" id="ldBody">
+    <h3>Ready loads</h3>
+    <div class="seg" id="ldPresets" role="group" aria-label="Ready loads"></div>
+    <h3>Landing order</h3>
+    <ol id="ldLines"></ol>
+    <p id="ldEmpty" hidden>Nothing aboard.</p>
+    <div class="ld-add">
+      <label class="sr" for="ldAdd" hidden>Add a load</label>
+      <select id="ldAdd"></select>
+      <button id="ldClear">Empty</button>
+    </div>
+    <p>The first line lands first. Loads go in from the bow, row by row, as the game stows them.</p>
+    <h3>Stowage</h3>
+    <dl id="ldStow"></dl>
+    <div id="ldLeftBox" hidden>
+      <h3>Left on the pier</h3>
+      <ul id="ldLeft"></ul>
+    </div>
+    <p id="ldTroops"></p>
+    <h3>View</h3>
+    <div class="seg" role="group" aria-label="Loading view">
+      <button id="ldLook">Look in the hold</button>
+      <button id="ldDeck" aria-pressed="false">Hide main deck (H)</button>
+      <button id="ldSee" aria-pressed="false">See-through hull</button>
+    </div>
+    <p id="ldBusy" hidden>Stowing the models…</p>
+  </div>
+</aside>
 
 <aside class="card">
   <details id="spec" open>
@@ -98,11 +218,29 @@ body { margin: 0; }
   </details>
 </aside>
 
+<dialog class="dock" id="dock" aria-labelledby="dockTitle">
+  <div class="dock-in">
+    <header>
+      <h2 id="dockTitle">Dry dock <small id="dockCount"></small></h2>
+      <button id="dockClose">Close (Esc)</button>
+    </header>
+    <figure>
+      <img id="dockImg" alt="">
+      <button class="nav prev" id="dockPrev" aria-label="Previous picture">‹</button>
+      <button class="nav next" id="dockNext" aria-label="Next picture">›</button>
+    </figure>
+    <figcaption id="dockCap"></figcaption>
+    <div class="thumbs" id="dockThumbs"></div>
+  </div>
+</dialog>
+
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
 <script>
 const CONFIG = {"fits": [{"id": "lst", "label": "LST", "title": "Landing Ships and Craft, LST", "rows": [["AA", "6 × 40 mm (2 twin, 2 single); 10 × 20 mm (10 single)"], ["Radar", "18 km"], ["Speed", "11.6 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "99.97 × 15.24 m, 4,080 t"]], "note": "LST-1 class, Landing Ship Tank"}, {"id": "lsd", "label": "LSD", "title": "Landing Ships and Craft, LSD", "rows": [["Main", "1 × 5\" (1 single)"], ["AA", "12 × 40 mm (2 quad, 2 twin); 16 × 20 mm (16 single)"], ["Radar", "20 km"], ["Speed", "15 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "139.5 × 22 m, 7,930 t"]], "note": "Ashland class dock landing ship (LSD)"}, {"id": "lsm", "label": "LSM", "title": "Landing Ships and Craft, LSM", "rows": [["AA", "2 × 40 mm (1 twin); 4 × 20 mm (4 single)"], ["Radar", "none"], ["Speed", "13 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "62 × 10.5 m, 1,095 t"]], "note": "LSM, Landing Ship Medium"}, {"id": "lsm_r", "label": "LSM(R)", "title": "Landing Ships and Craft, LSM(R)", "rows": [["Main", "85 × 5\" (85 single)"], ["Secondary", "1 × 5\" (1 single)"], ["AA", "2 × 40 mm (2 single); 3 × 20 mm (3 single)"], ["Radar", "12 km"], ["Speed", "13 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "62 × 10.5 m, 1,000 t"]], "note": "LSM(R) rocket ship"}, {"id": "lci", "label": "LCI(L)", "title": "Landing Ships and Craft, LCI(L)", "rows": [["AA", "5 × 20 mm (5 single)"], ["Radar", "none"], ["Speed", "16 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "48.3 × 7.2 m, 387 t"]], "note": "LCI(L), Landing Craft Infantry"}, {"id": "lci_g", "label": "LCI(G)", "title": "Landing Ships and Craft, LCI(G)", "rows": [["Main", "10 × 4.5\" (10 single)"], ["Secondary", "2 × 40 mm (2 single)"], ["AA", "4 × 20 mm (4 single)"], ["Radar", "none"], ["Speed", "15 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "48.3 × 7.2 m, 387 t"]], "note": "LCI(G) gunboat"}, {"id": "lct", "label": "LCT", "title": "Landing Ships and Craft, LCT", "rows": [["AA", "2 × 20 mm (2 single)"], ["Radar", "none"], ["Speed", "8 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "36.3 × 9.4 m, 309 t"]], "note": "LCT Mk 6, Landing Craft Tank"}], "length": 139.5, "mid_y": 4.0};
+const CARGO = {"ships":[{"model":"lst","name":"LST-1 class","short":"LST","length_m":99.97,"blurb":"LST-1 class. Tank deck 69 x 8.5 m, main deck above, 163 berths.","troops_note":"Ten Marines a squad. The first 163 sleep in the troop compartments on the wing decks; the rest stand on the main deck.","door_end":"bow","door_label":"Bow doors","berths":163,"ocean_t":2100,"beaching_t":500,"gap_along_m":0.5,"gap_across_m":0.4,"tank_deck":{"name":"tank deck","floor_y":0.3,"headroom_m":3.66,"z0":-43.0,"z1":23.2,"half_width_m":4.0,"max_width_m":4.27,"max_t":1750,"unload_extra_h":0.0},"main_deck":{"name":"main deck","floor_y":4.4,"floor_profile":[[-39.99,5.2],[-19.99,4.6],[49.99,4.4]],"headroom_m":0,"z0":-36.5,"z1":24.0,"half_width_m":4.3,"max_each_t":10,"max_t":350,"unload_extra_h":0.07,"keep_out":[{"z0":-29.2,"z1":-20.8,"half_width_m":2.5}]},"loads":["troops","m4a2_sherman","m5a1_stuart","lvta4","lvt2","dukw","m3_halftrack","cckw","jeep","jeep_trailer","at37","ammo","rations","fuel_drums","f6f_fuselage","aircraft_crate"],"presets":[["Typical","troops:T:16,m4a2_sherman:T:4,m3_halftrack:T:4,cckw:T:6,ammo:T:30,rations:T:20,jeep:M:6,cckw:M:5,ammo:M:10,fuel_drums:M:20"],["Tanks","troops:T:16,m4a2_sherman:T:20,jeep:M:4,cckw:M:6"],["Stores","troops:T:4,ammo:T:90,rations:T:45,cckw:M:8,fuel_drums:M:50"]]},{"model":"lsm","name":"LSM-1 class","short":"LSM","length_m":62.0,"blurb":"LSM-1 class. Open tank deck 30 x 8.4 m behind the bow doors, 54 berths.","troops_note":"Ten Marines a squad. The first 54 sleep in the wing compartments; the rest ride in the tank deck.","door_end":"bow","door_label":"Bow doors","berths":54,"ocean_t":300,"beaching_t":165,"gap_along_m":0.5,"gap_across_m":0.4,"tank_deck":{"name":"tank deck","floor_y":0.4,"headroom_m":0,"z0":-25.4,"z1":4.6,"half_width_m":4.2,"max_width_m":4.0,"max_t":165,"unload_extra_h":0.0},"loads":["troops","m4a2_sherman","m5a1_stuart","lvta4","lvt2","dukw","m3_halftrack","cckw","jeep","jeep_trailer","at37","ammo","rations","fuel_drums"],"presets":[["Typical","troops:T:5,m4a2_sherman:T:2,m3_halftrack:T:2,cckw:T:3,ammo:T:10,jeep:T:2"],["Tanks","troops:T:5,m4a2_sherman:T:5"],["Amtracs","troops:T:5,lvt2:T:6"],["DUKWs","dukw:T:9"]]},{"model":"lct","name":"LCT(6)","short":"LCT","length_m":36.3,"blurb":"LCT Mk 6. Open tank deck 23 x 7 m behind the bow ramp, no berths for troops.","troops_note":"Ten Marines a squad. An LCT has no troop berths: they ride in the tank deck.","door_end":"bow","door_label":"Bow ramp","berths":0,"ocean_t":160,"beaching_t":150,"gap_along_m":0.5,"gap_across_m":0.4,"tank_deck":{"name":"tank deck","floor_y":0.45,"headroom_m":0,"z0":-17.5,"z1":5.3,"half_width_m":3.5,"max_width_m":7.0,"max_t":150,"unload_extra_h":0.0},"loads":["troops","m4a2_sherman","m5a1_stuart","lvta4","lvt2","dukw","m3_halftrack","cckw","jeep","jeep_trailer","at37","ammo","rations","fuel_drums"],"presets":[["Typical","troops:T:3,m4a2_sherman:T:2,cckw:T:2,ammo:T:10"],["Tanks","m4a2_sherman:T:4"],["Trucks","troops:T:2,cckw:T:4,jeep:T:2"],["DUKWs","dukw:T:4"]]},{"model":"lsd","name":"Ashland class","short":"LSD","length_m":139.5,"blurb":"Ashland class dock landing ship. Well 117 x 12.3 m clear, superdeck over its forward part, 240 berths.","troops_note":"Ten Marines a squad. The first 240 sleep in the wing walls' quarters; the rest stand on the superdeck.","door_end":"stern","door_label":"Stern gate","unload_base_h":1.5,"upper_removable":true,"berths":240,"ocean_t":2000,"beaching_t":0,"gap_along_m":0.5,"gap_across_m":0.4,"tank_deck":{"name":"well deck","floor_y":1.6,"headroom_m":0,"z0":-48.7,"z1":68.4,"half_width_m":6.15,"max_width_m":13.0,"max_t":1500,"unload_extra_h":0.0,"only":["craft","lvta4","lvt2","dukw"],"keep_out":[{"z0":-48.8,"z1":0.0,"half_width_m":6.15,"max_h":5.8,"with_upper":true}]},"main_deck":{"name":"superdeck","floor_y":8.6,"headroom_m":0,"z0":-48.3,"z1":-0.5,"half_width_m":6.5,"max_each_t":35,"max_t":400,"unload_extra_h":0.15},"loads":["troops","lcm3_sherman","lcm3_stores","lcvp_jeep","lct6","lvta4","lvt2","dukw","m4a2_sherman","m3_halftrack","cckw","jeep","jeep_trailer","at37","ammo","rations","fuel_drums"],"presets":[["Typical","troops:T:24,lcm3_sherman:T:6,lvta4:T:12,dukw:T:8,cckw:M:8,jeep:M:6,ammo:M:20"],["LCMs","troops:T:24,lcm3_sherman:T:14"],["LCTs","troops:T:24,lct6:T:3"],["Amtracs","troops:T:24,lvt2:T:21,lvta4:T:18"]]}],"loads":[{"id":"troops","name":"Marines (10)","group":"troops","model":"troops_squad","length_m":2.6,"width_m":1.6,"height_m":1.8,"weight_t":1.2,"men":10,"tank_deck":false,"main_deck":true,"unload_h":0.02,"note":"Ten men with packs and rifles. They sleep in the ship's troop berths; more stand on deck or ride in the tank deck."},{"id":"m4a2_sherman","name":"M4A2 Sherman","group":"vehicle","model":"m4a2_sherman","length_m":5.92,"width_m":2.62,"height_m":2.74,"weight_t":31.8,"main_deck":false,"unload_h":0.05,"note":"Medium tank, 75 mm. Twenty fill the tank deck, two abreast. Too heavy for the elevator."},{"id":"m5a1_stuart","name":"M5A1 Stuart","group":"vehicle","model":"m5a1_stuart","length_m":4.84,"width_m":2.29,"height_m":2.3,"weight_t":15.0,"main_deck":false,"unload_h":0.05,"note":"Light tank, 37 mm. Thirty to a tank deck."},{"id":"lvta4","name":"LVT(A)-4 amtank","group":"vehicle","model":"lvta4_amtank","length_m":7.95,"width_m":3.25,"height_m":3.11,"weight_t":18.1,"main_deck":false,"unload_h":0.05,"note":"Armoured amphibian with a 75 mm howitzer. Swims out of the bow doors off the reef."},{"id":"lvt2","name":"LVT-2 Water Buffalo","group":"vehicle","model":"lvt2_water_buffalo","length_m":7.95,"width_m":3.25,"height_m":2.5,"weight_t":9.4,"unload_h":0.05,"note":"Amphibian tractor for 24 men. Seventeen on the tank deck; light enough for the elevator."},{"id":"dukw","name":"DUKW amphibian truck","group":"vehicle","model":"dukw","length_m":9.45,"width_m":2.51,"height_m":2.17,"weight_t":8.8,"unload_h":0.04,"note":"The 'Duck': a six-wheeled truck with a boat hull, 2.3 t aboard. Swims ashore from the ship and drives up the beach."},{"id":"m3_halftrack","name":"M3 half-track","group":"vehicle","model":"m3_halftrack","length_m":6.18,"width_m":2.22,"height_m":2.26,"weight_t":8.0,"unload_h":0.04,"note":"Armoured personnel carrier, a .50 cal on its pedestal. Tows the 37 mm or carries a squad."},{"id":"cckw","name":"GMC CCKW (2.5 t)","group":"vehicle","model":"cckw","length_m":6.86,"width_m":2.24,"height_m":2.79,"weight_t":7.4,"unload_h":0.04,"note":"The deuce and a half, loaded (2.5 t aboard). 33 on the tank deck or 24 on the main deck."},{"id":"jeep","name":"Willys MB jeep","group":"vehicle","model":"jeep","length_m":3.35,"width_m":1.57,"height_m":1.77,"weight_t":1.1,"unload_h":0.03,"note":"Quarter-ton truck. Up to 44 on the main deck."},{"id":"jeep_trailer","name":"1/4 t trailer","group":"vehicle","model":"jeep_trailer","length_m":2.74,"width_m":1.42,"height_m":1.04,"weight_t":0.5,"unload_h":0.03,"note":"The jeep's trailer, loaded."},{"id":"at37","name":"37 mm M3 gun","group":"vehicle","model":"at37_m3","length_m":3.92,"width_m":1.61,"height_m":0.96,"weight_t":0.41,"unload_h":0.03,"note":"Antitank gun, towed by a jeep or half-track."},{"id":"ammo","name":"Ammunition sled","group":"stores","model":"ammo_sled","length_m":1.83,"width_m":1.07,"height_m":0.9,"weight_t":1.0,"unload_h":0.06,"note":"A loading sled of wooden ammunition boxes, about a ton, the most a beach party drags."},{"id":"rations","name":"Ration sled","group":"stores","model":"ration_sled","length_m":1.83,"width_m":1.07,"height_m":0.95,"weight_t":0.67,"unload_h":0.05,"note":"36 cases of K rations: 1,296 meals."},{"id":"fuel_drums","name":"Fuel drums (8)","group":"stores","model":"fuel_drums","length_m":2.4,"width_m":1.2,"height_m":0.92,"weight_t":1.4,"unload_h":0.06,"note":"Eight 55-gallon drums of gasoline on dunnage. Rolled ashore by hand."},{"id":"f6f_fuselage","name":"F6F Hellcat, wings off","group":"aircraft","model":"f6f_fuselage","length_m":10.3,"width_m":4.9,"height_m":3.0,"weight_t":3.6,"tank_deck":false,"unload_h":0.4,"note":"Fuselage and centre section on its wheels, outer wings and propeller off, cocooned against the spray. At 4.9 m across the centre section she is too wide for the bow doors, so she rides on the main deck, lifted on and off by crane at a port."},{"id":"aircraft_crate","name":"Wing and engine crate","group":"aircraft","model":"aircraft_crate","length_m":5.6,"width_m":1.5,"height_m":2.1,"weight_t":1.4,"unload_h":0.2,"note":"The two outer wing panels on edge in a slatted crate, the propeller and spares boxed on top."},{"id":"lcm3_sherman","name":"LCM-3 with a Sherman","group":"craft","model":"lcm3","length_m":15.24,"width_m":4.29,"height_m":4.3,"weight_t":54.0,"cargo_t":31.8,"main_deck":false,"unload_h":0.1,"riders":[{"model":"m4a2_sherman","x":0,"y":1.25,"z":-2.26}],"note":"Landing craft, mechanized, with a medium tank aboard. Floats out of the flooded well and lands the tank on the beach."},{"id":"lcm3_stores","name":"LCM-3 with stores","group":"craft","model":"lcm3","length_m":15.24,"width_m":4.29,"height_m":4.3,"weight_t":40.0,"cargo_t":16.0,"main_deck":false,"unload_h":0.12,"riders":[{"model":"ammo_sled","x":-0.65,"y":1.25,"z":-5.9},{"model":"ammo_sled","x":0.65,"y":1.25,"z":-5.9},{"model":"ammo_sled","x":-0.65,"y":1.25,"z":-3.8},{"model":"ammo_sled","x":0.65,"y":1.25,"z":-3.8},{"model":"ration_sled","x":-0.65,"y":1.25,"z":-1.7},{"model":"ration_sled","x":0.65,"y":1.25,"z":-1.7},{"model":"fuel_drums","x":0,"y":1.25,"z":0.7}],"note":"An LCM loaded with ammunition, rations and fuel on sleds, about 16 t: the beach party drags them off."},{"id":"lcvp_jeep","name":"LCVP with a jeep","group":"craft","model":"lcvp","length_m":11.05,"width_m":3.3,"height_m":3.5,"weight_t":9.3,"cargo_t":1.1,"main_deck":false,"unload_h":0.06,"riders":[{"model":"jeep","x":0,"y":1.2,"z":-1.56}],"note":"The Higgins boat with a jeep in her well."},{"id":"lct6","name":"LCT(6) with 4 Shermans","group":"craft","model":"lct","length_m":36.3,"width_m":9.96,"height_m":14.0,"weight_t":270.0,"cargo_t":127.2,"main_deck":false,"unload_h":0.25,"riders":[{"model":"m4a2_sherman","x":-1.6,"y":1.6,"z":-14.6},{"model":"m4a2_sherman","x":1.6,"y":1.6,"z":-14.6},{"model":"m4a2_sherman","x":-1.6,"y":1.6,"z":-8.2},{"model":"m4a2_sherman","x":1.6,"y":1.6,"z":-8.2}],"note":"A loaded landing craft, tank: three fill the well end to end. Too tall to stand under the superdeck."}]};
+const SHOTS = [{"file": "img/dock_1_yorktown_whole.jpg", "title": "Yorktown in the graving dock, Pearl Harbor", "text": "A full repair after a torpedo hit, 35% done: 280 yard men on the hull plating and the boilers, the rudder work waiting its turn. The right panel lists what a rushed repair would leave."}, {"file": "img/dock_2_yorktown_work.jpg", "title": "At the work", "text": "The camera goes to the job in hand: men on the staging, plates going in over the torpedo hole."}, {"file": "img/dock_3_north_carolina_side.jpg", "title": "North Carolina after a gun battle", "text": "Half way through a 42-day full repair. Hull and plating done; men at the turrets, the bridge and the steering gear."}, {"file": "img/dock_4_fletcher_ard.jpg", "title": "A Fletcher in floating dock ARD-2", "text": "A quick repair after a bomb hit, 38 hours to go. The ARD works at 60% of a home yard’s pace, and a rushed job leaves faults, listed on the left."}, {"file": "img/dock_5_cleveland_absd.jpg", "title": "A Cleveland in sectional dock ABSD-1", "text": "Wrecked: 49 days of work, seen from the bow. Screws and rudders clear of the water, staging up the hull."}];
 const FITS = CONFIG.fits;
 const L = CONFIG.length;
 
@@ -145,27 +283,34 @@ scene.add(water);
 
 const loader = new THREE.GLTFLoader();
 const meshCache = {};
+// Each mesh is its own gzipped .glb, each model its own JSON, shared by every page of the site.
+async function gunzipIf(buf) {
+  if (buf[0] === 0x1f && buf[1] === 0x8b) {
+    return new Uint8Array(await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
+  }
+  return buf;
+}
 function loadMesh(name) {
   if (!meshCache[name]) {
-    // the meshes are stored gzipped
     meshCache[name] = (async () => {
       const r = await fetch("../meshes/" + name + ".glb.gz");
       if (!r.ok) throw new Error(name);
-      let raw = await r.arrayBuffer();
-      const h = new Uint8Array(raw, 0, 2);
-      if (h[0] === 0x1f && h[1] === 0x8b) {
-        raw = await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
-      }
-      return new Promise((resolve, reject) => loader.parse(raw, "", g => resolve(g.scene), reject));
+      const buf = await gunzipIf(new Uint8Array(await r.arrayBuffer()));
+      return new Promise((resolve, reject) => loader.parse(buf.buffer, "", g => resolve(g.scene), reject));
     })();
   }
   return meshCache[name];
+}
+const modelCacheJson = {};
+function getModelJson(id) {
+  if (!modelCacheJson[id]) modelCacheJson[id] = fetch("../models/" + id + ".json").then(r => { if (!r.ok) throw new Error(id); return r.json(); });
+  return modelCacheJson[id];
 }
 
 const ships = {};
 async function buildShip(id) {
   if (ships[id]) return ships[id];
-  const model = await fetch("../models/" + id + ".json").then(r => { if (!r.ok) throw new Error(id); return r.json(); });
+  const model = await getModelJson(id);
   const root = new THREE.Group();
   const groups = { "": root };
   const pending = [];
@@ -174,6 +319,7 @@ async function buildShip(id) {
     const b = n.basis, o = n.origin;
     const g = new THREE.Group();
     g.matrixAutoUpdate = false;
+    g.userData.path = n.path;
     // basis is stored as three columns (x axis, y axis, z axis)
     g.matrix.set(b[0], b[3], b[6], o[0], b[1], b[4], b[7], o[1], b[2], b[5], b[8], o[2], 0, 0, 0, 1);
     (groups[n.parent] || root).add(g);
@@ -223,6 +369,7 @@ async function show(id) {
     dl.append(dt, dd);
   }
   document.getElementById("specNote").textContent = f.note || "";
+  Planner.open(id);
 }
 
 const target = new THREE.Vector3(0, CONFIG.mid_y, 0);
@@ -245,14 +392,521 @@ spinBtn.onclick = () => { controls.autoRotate = !controls.autoRotate; spinBtn.se
 
 if (window.innerWidth < 640) document.getElementById("spec").open = false;
 
+// The dry dock pictures: the game's dry dock screen.
+(() => {
+  const dlg = document.getElementById("dock"), img = document.getElementById("dockImg");
+  const cap = document.getElementById("dockCap"), thumbs = document.getElementById("dockThumbs");
+  let at = 0;
+  const tb = SHOTS.map((s, i) => {
+    const b = document.createElement("button");
+    b.setAttribute("aria-label", s.title);
+    const t = document.createElement("img"); t.src = s.file; t.alt = ""; t.loading = "lazy";
+    b.appendChild(t);
+    b.onclick = () => go(i);
+    thumbs.appendChild(b);
+    return b;
+  });
+  function go(i) {
+    at = (i + SHOTS.length) % SHOTS.length;
+    const s = SHOTS[at];
+    img.src = s.file; img.alt = s.title;
+    cap.innerHTML = "<b></b> <span></span>";
+    cap.querySelector("b").textContent = s.title + ".";
+    cap.querySelector("span").textContent = s.text;
+    document.getElementById("dockCount").textContent = (at + 1) + " of " + SHOTS.length;
+    tb.forEach((b, k) => b.setAttribute("aria-current", String(k === at)));
+  }
+  document.getElementById("dockOpen").onclick = () => { go(at); dlg.showModal(); };
+  document.getElementById("dockClose").onclick = () => dlg.close();
+  document.getElementById("dockPrev").onclick = () => go(at - 1);
+  document.getElementById("dockNext").onclick = () => go(at + 1);
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener("keydown", e => { if (e.key === "ArrowLeft") go(at - 1); if (e.key === "ArrowRight") go(at + 1); });
+})();
+
+// LST loading (the game's loading screen, on the viewer page). The kinds of load, the ships' decks and the packing are
+// the game's own: cargo.json, and FPFCargoLayout::Pack from PFCargo.cpp ported line for line. Model space as the game's
+// kit: metres, X across (+ starboard), Z along (bow at -Z), Y up.
+// Needs from the page: THREE, scene, camera, controls, ships, buildShip, loadMesh, getModelJson, CARGO.
+
+const Cargo = (() => {
+  const loadsById = {};
+  for (const l of CARGO.loads) loadsById[l.id] = l;
+  const shipsByModel = {};
+  for (const s of CARGO.ships) shipsByModel[s.model] = s;
+  const supplyT = t => (t.men || 0) > 0 ? 0 : (t.cargo_t !== undefined && t.cargo_t >= 0 ? t.cargo_t : t.weight_t);
+
+  function deckSpec(ship, which) {
+    const d = (which === "T" ? ship.tank_deck : ship.main_deck) || {};
+    return {
+      name: d.name || "", floorY: d.floor_y || 0, headroom: d.headroom_m || 0, profile: d.floor_profile || [],
+      z0: d.z0 || 0, z1: d.z1 || 0, halfW: d.half_width_m || 4, maxWidth: d.max_width_m || 0, maxEach: d.max_each_t || 0,
+      maxT: d.max_t || 0, unloadExtra: d.unload_extra_h || 0, only: d.only || [],
+      keepOut: (d.keep_out || []).map(k => ({ z0: k.z0, z1: k.z1, halfW: k.half_width_m, maxH: k.max_h || 0, withUpper: !!k.with_upper })),
+    };
+  }
+  const used = d => d.z1 > d.z0 + 0.1;
+  const takes = (d, t) => d.only.length === 0 || d.only.includes(t.id) || d.only.includes(t.group);
+  function floorAt(d, z) {
+    const p = d.profile;
+    if (!p.length) return d.floorY;
+    if (z <= p[0][0]) return p[0][1];
+    for (let i = 1; i < p.length; i++) {
+      if (z <= p[i][0]) return p[i][0] - p[i - 1][0] < 1e-6 ? p[i][1] : p[i - 1][1] + (p[i][1] - p[i - 1][1]) * (z - p[i - 1][0]) / (p[i][0] - p[i - 1][0]);
+    }
+    return p[p.length - 1][1];
+  }
+  const floorUnder = (d, za, zb) => Math.max(floorAt(d, za), floorAt(d, zb));
+
+  // FDeckPacker
+  class Packer {
+    constructor(d, ship, which) {
+      this.d = d; this.ship = ship; this.which = which;
+      this.rowZ = d.z0; this.rowLen = 0; this.rowX = -d.halfW; this.rowLine = -1; this.rowOpen = false;
+      this.area = 0; this.h = 0; this.upper = false; this.gaps = []; this.inRow = [];
+    }
+    blocks(k) { if (k.withUpper && !this.upper) return false; return k.maxH <= 0 || this.h > k.maxH; }
+    clearOf(x, w, z, l) {
+      for (let pass = 0; pass < 4; pass++) {
+        let moved = false;
+        for (const k of this.d.keepOut) {
+          if (!this.blocks(k)) continue;
+          if (z + l <= k.z0 || z >= k.z1) continue;
+          if (x + w <= -k.halfW || x >= k.halfW) continue;
+          x = k.halfW + this.ship.gap_across_m; moved = true;
+        }
+        if (!moved) break;
+      }
+      return { ok: x + w <= this.d.halfW + 1e-6, x };
+    }
+    pastFull(z, l) {
+      for (let pass = 0; pass < 4; pass++) {
+        let moved = false;
+        for (const k of this.d.keepOut) {
+          if (k.halfW < this.d.halfW - 0.01 || !this.blocks(k)) continue;
+          if (z + l <= k.z0 || z >= k.z1) continue;
+          z = k.z1 + this.ship.gap_along_m; moved = true;
+        }
+        if (!moved) break;
+      }
+      return z;
+    }
+    place(line, l, w, h) {
+      this.h = h;
+      const d = this.d;
+      if (w > 2 * d.halfW + 1e-6) return null;
+      const sameRow = this.rowOpen && (line === this.rowLine || Math.abs(l - this.rowLen) < 1.6);
+      if (sameRow) {
+        const c = this.clearOf(this.rowX, w, this.rowZ, l);
+        if (c.ok && this.rowZ + l <= d.z1 + 1e-6) return this.commit(line, l, w, c.x, this.rowZ);
+      }
+      if (this.rowOpen && l <= this.rowLen + 1e-6) {
+        const c = this.clearOf(this.rowX, w, this.rowZ, l);
+        if (c.ok && this.pastFull(this.rowZ, l) === this.rowZ) return this.commit(line, l, w, c.x, this.rowZ);
+      }
+      const b = this.backfill(line, l, w);
+      if (b) return b;
+      this.closeRow();
+      let z = this.rowOpen ? this.rowZ + this.rowLen + this.ship.gap_along_m : this.rowZ;
+      for (let tries = 0; tries < 64; tries++) {
+        z = this.pastFull(z, l);
+        if (z + l > d.z1 + 1e-6) return null;
+        const c = this.clearOf(-d.halfW, w, z, l);
+        if (c.ok) {
+          this.rowZ = z; this.rowLen = 0; this.rowOpen = true;
+          return this.commit(line, l, w, c.x, z);
+        }
+        z += 1;
+      }
+      return null;
+    }
+    closeRow() {
+      if (!this.rowOpen) return;
+      const d = this.d, s = this.ship;
+      if (this.rowX < d.halfW - 0.5) this.gaps.push({ x0: this.rowX, x1: d.halfW, z0: this.rowZ, z1: this.rowZ + this.rowLen });
+      for (const r of this.inRow) {
+        if (r.l < this.rowLen - 1) this.gaps.push({ x0: r.x, x1: r.x + r.w + s.gap_across_m, z0: this.rowZ + r.l + s.gap_along_m, z1: this.rowZ + this.rowLen });
+      }
+      this.inRow = [];
+    }
+    backfill(line, l, w) {
+      const s = this.ship;
+      for (let g = 0; g < this.gaps.length; g++) {
+        const gap = this.gaps[g];
+        if (gap.z1 - gap.z0 < l - 1e-6 || gap.x1 - gap.x0 < w - 1e-6) continue;
+        const c = this.clearOf(gap.x0, w, gap.z0, l);
+        if (!c.ok || c.x + w > gap.x1 + 1e-6 || this.pastFull(gap.z0, l) !== gap.z0) continue;
+        const x = c.x;
+        this.gaps.splice(g, 1);
+        if (gap.x1 - (x + w + s.gap_across_m) > 0.5) this.gaps.splice(g, 0, { x0: x + w + s.gap_across_m, x1: gap.x1, z0: gap.z0, z1: gap.z1 });
+        if (gap.z1 - (gap.z0 + l + s.gap_along_m) > 0.5) this.gaps.push({ x0: x, x1: x + w + s.gap_across_m, z0: gap.z0 + l + s.gap_along_m, z1: gap.z1 });
+        this.gaps.sort((a, b) => a.z0 - b.z0);
+        const keep = [this.rowX, this.rowLen, this.rowLine];
+        const out = this.commit(line, l, w, x, gap.z0, false);
+        [this.rowX, this.rowLen, this.rowLine] = keep;
+        return out;
+      }
+      return null;
+    }
+    commit(line, l, w, x, z, inRow = true) {
+      if (inRow) this.inRow.push({ x, w, l });
+      this.rowX = x + w + this.ship.gap_across_m;
+      this.rowLen = Math.max(this.rowLen, l);
+      this.rowLine = line;
+      this.area += l * w;
+      return { deck: this.which, x: x + w / 2, z: z + l / 2, y: floorUnder(this.d, z, z + l), length: l, width: w };
+    }
+  }
+
+  // FPFCargoLayout::Pack
+  function pack(ship, lines) {
+    const out = { slots: [], left: [], men: 0, menOnDeck: 0, tons: 0, tonsOf: { T: 0, M: 0 }, usedOf: { T: 0, M: 0 }, unloadH: 0, vehicles: 0, supplyT: 0 };
+    const decks = { T: deckSpec(ship, "T"), M: deckSpec(ship, "M") };
+    const packers = { T: new Packer(decks.T, ship, "T"), M: new Packer(decks.M, ship, "M") };
+    const offers = id => !ship.loads || ship.loads.length === 0 || ship.loads.includes(id);
+    let upper = !ship.upper_removable;
+    for (const ln of lines) {
+      const t = loadsById[ln.id];
+      upper = upper || (t && ln.count > 0 && !(t.men > 0) && ln.deck === "M" && offers(t.id) && takes(decks.M, t));
+    }
+    packers.T.upper = packers.M.upper = upper;
+    const hasMain = used(decks.M);
+    let berthsLeft = ship.berths || 0;
+    lines.forEach((ln, lineI) => {
+      const t = loadsById[ln.id];
+      if (!t || ln.count <= 0) { if (ln.count > 0) out.left.push({ line: lineI, id: ln.id, count: ln.count, why: "not a kind of load" }); return; }
+      if (!offers(t.id)) { out.left.push({ line: lineI, id: ln.id, count: ln.count, why: "not carried in an " + ship.short }); return; }
+      let leftN = 0, why = "";
+      for (let i = 0; i < ln.count; i++) {
+        const men = t.men || 0;
+        if (men > 0 && berthsLeft >= men) { berthsLeft -= men; out.men += men; out.tons += t.weight_t; out.unloadH += t.unload_h || 0; continue; }
+        const deck = men > 0 ? (hasMain ? "M" : "T") : ln.deck;
+        const d = decks[deck];
+        const allowed = used(d) && (men > 0 || ((deck === "T" ? t.tank_deck !== false : t.main_deck !== false) && takes(d, t)));
+        if (!allowed) {
+          leftN++;
+          why = used(d) ? "not carried on the " + d.name : "an " + ship.short + " has no " + (deck === "T" ? "lower deck" : "upper deck");
+          continue;
+        }
+        if (d.headroom > 0 && t.height_m > d.headroom) { leftN++; why = "too tall for the " + d.name + " (" + d.headroom.toFixed(1) + " m headroom)"; continue; }
+        if (d.maxWidth > 0 && t.width_m > d.maxWidth) { leftN++; why = "too wide for the way onto the " + d.name; continue; }
+        if (d.maxEach > 0 && t.weight_t > d.maxEach) { leftN++; why = "too heavy for the elevator to the " + d.name + " (" + d.maxEach.toFixed(0) + " t)"; continue; }
+        if (d.maxT > 0 && out.tonsOf[deck] + t.weight_t > d.maxT + 1e-6) { leftN++; why = "the " + d.name + " is loaded to its limit (" + d.maxT.toFixed(0) + " t)"; continue; }
+        const slot = packers[deck].place(lineI, t.length_m, t.width_m, t.height_m);
+        if (!slot) { leftN++; why = "no room left on the " + d.name; continue; }
+        slot.id = t.id; slot.line = lineI; slot.index = i;
+        out.slots.push(slot);
+        out.men += men;
+        if (men > 0) out.menOnDeck += men;
+        out.tons += t.weight_t;
+        out.supplyT += supplyT(t);
+        out.tonsOf[deck] += t.weight_t;
+        out.unloadH += (t.unload_h || 0) + d.unloadExtra;
+        if (t.group === "vehicle") out.vehicles++;
+      }
+      if (leftN > 0) out.left.push({ line: lineI, id: ln.id, count: leftN, why });
+    });
+    for (const k of ["T", "M"]) {
+      const d = decks[k];
+      out.usedOf[k] = packers[k].area / Math.max((d.z1 - d.z0) * 2 * d.halfW, 1);
+    }
+    if (out.slots.length > 0) out.unloadH += ship.unload_base_h || 0;
+    out.upper = upper;
+    return out;
+  }
+
+  // "m4a2_sherman:T:6,jeep:M:4"
+  function fromText(text) {
+    const lines = [];
+    for (const part of (text || "").split(",")) {
+      const [id, deck, n] = part.split(":");
+      if (id && n) lines.push({ id, deck: deck === "M" ? "M" : "T", count: parseInt(n, 10) || 0 });
+    }
+    return lines;
+  }
+  const toText = lines => lines.map(l => l.id + ":" + l.deck + ":" + l.count).join(",");
+
+  return { loadsById, shipsByModel, pack, fromText, toText, deckSpec, used };
+})();
+
+// --- The page side: the panel, and the loads drawn in the hull ---------------------------------------------------
+
+const Planner = (() => {
+  const panel = document.getElementById("load");
+  const els = id => document.getElementById(id);
+  let shipId = null, ship = null, lines = [], layout = null, root = null, buildN = 0;
+  let deckOff = false, seeThrough = false;
+  const modelCache = {};
+  const fmt = (n, d = 0) => n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+
+  async function buildModel(id) {
+    if (!modelCache[id]) {
+      modelCache[id] = (async () => {
+        const model = await getModelJson(id);
+        const g0 = new THREE.Group();
+        const groups = { "": g0 };
+        const pending = [];
+        for (const n of model.nodes) {
+          if (!n.path) continue;
+          const b = n.basis, o = n.origin;
+          const g = new THREE.Group();
+          g.matrixAutoUpdate = false;
+          g.matrix.set(b[0], b[3], b[6], o[0], b[1], b[4], b[7], o[1], b[2], b[5], b[8], o[2], 0, 0, 0, 1);
+          (groups[n.parent] || g0).add(g);
+          groups[n.path] = g;
+          if (n.mesh && n.path !== "AAFar") pending.push(loadMesh(n.mesh).then(src => g.add(src.clone())));
+        }
+        await Promise.all(pending);
+        return { group: g0, bottom: model.aabb ? model.aabb[1] : 0 };
+      })();
+    }
+    return modelCache[id];
+  }
+
+  // The ship's own parts, not the loads stowed in her.
+  function hullTraverse(fn) {
+    const s = ships[shipId];
+    if (!s) return;
+    for (const c of s.children) if (c !== root) c.traverse(fn);
+  }
+
+  function applyView() {
+    const s = ships[shipId];
+    if (!s) return;
+    // The game hides the LST's weather deck (and the LSD's superdeck) to show the deck below.
+    hullTraverse(o => { if (o.userData.path === "WeatherDeck") o.visible = !deckOff; });
+    hullTraverse(o => {
+      if (!o.isMesh) return;
+      const mats = Array.isArray(o.material) ? o.material : [o.material];
+      for (const m of mats) {
+        if (m.userData.op === undefined) m.userData.op = { t: m.transparent, o: m.opacity, d: m.depthWrite };
+        m.transparent = seeThrough || m.userData.op.t;
+        m.opacity = seeThrough ? 0.18 : m.userData.op.o;
+        m.depthWrite = seeThrough ? false : m.userData.op.d;
+        m.needsUpdate = true;
+      }
+    });
+    if (root) for (const c of root.children) c.visible = !(deckOff && c.userData.deck === "M");
+    els("ldDeck").setAttribute("aria-pressed", String(deckOff));
+    els("ldSee").setAttribute("aria-pressed", String(seeThrough));
+    const M = ship && Cargo.deckSpec(ship, "M");
+    els("ldDeck").hidden = !(M && Cargo.used(M));
+    if (M) els("ldDeck").textContent = "Hide " + M.name + " (H)";
+  }
+
+  async function drawLoads() {
+    const n = ++buildN;
+    const g = new THREE.Group();
+    const parts = [];
+    for (const s of layout.slots) {
+      const t = Cargo.loadsById[s.id];
+      parts.push((async () => {
+        const m = await buildModel(t.model);
+        if (n !== buildN) return;
+        const slot = new THREE.Group();
+        slot.position.set(s.x, s.y - m.bottom, s.z);
+        slot.userData.deck = s.deck;
+        slot.add(m.group.clone());
+        for (const r of t.riders || []) {
+          const rm = await buildModel(r.model);
+          if (n !== buildN) return;
+          const rc = rm.group.clone();
+          rc.position.set(r.x, m.bottom + r.y - rm.bottom, r.z);
+          slot.add(rc);
+        }
+        g.add(slot);
+      })().catch(() => {}));
+    }
+    els("ldBusy").hidden = layout.slots.length === 0;
+    await Promise.all(parts);
+    if (n !== buildN) return;
+    els("ldBusy").hidden = true;
+    if (root) scene.remove(root);
+    root = g;
+    const s = ships[shipId];
+    if (s) s.add(root); else scene.add(root);
+    applyView();
+  }
+
+  function render() {
+    layout = Cargo.pack(ship, lines);
+    // Landing order.
+    const list = els("ldLines");
+    list.textContent = "";
+    lines.forEach((ln, i) => {
+      const t = Cargo.loadsById[ln.id];
+      const placed = layout.slots.filter(s => s.line === i).length;
+      const men = t.men > 0;
+      const row = document.createElement("li");
+      const left = layout.left.find(l => l.line === i);
+      row.innerHTML = `<span class="ln-n">${i + 1}</span>
+        <span class="ln-name"><b></b><small></small></span>
+        <span class="ln-ctl">
+          <button data-a="minus" aria-label="One fewer">−</button><output></output><button data-a="plus" aria-label="One more">+</button>
+          <button data-a="deck" class="ln-deck"></button>
+          <button data-a="up" aria-label="Land earlier">▲</button><button data-a="down" aria-label="Land later">▼</button>
+          <button data-a="del" aria-label="Remove">✕</button>
+        </span>`;
+      row.querySelector("b").textContent = t.name;
+      row.querySelector("small").textContent = (men ? t.men * ln.count + " men" : fmt(t.weight_t * ln.count, 1) + " t") + (left ? " · " + left.count + " left: " + left.why : "");
+      if (left) row.classList.add("short");
+      row.querySelector("output").textContent = ln.count;
+      const db = row.querySelector(".ln-deck");
+      db.textContent = men ? "berths" : Cargo.deckSpec(ship, ln.deck).name.replace(" deck", "") + " deck";
+      db.title = men ? "Men go to the troop berths first, then stand on the upper deck" : "Which deck: click to move it";
+      db.disabled = men || !Cargo.used(Cargo.deckSpec(ship, "M"));
+      row.querySelector('[data-a="up"]').disabled = i === 0;
+      row.querySelector('[data-a="down"]').disabled = i === lines.length - 1;
+      row.onclick = e => {
+        const a = e.target.dataset && e.target.dataset.a;
+        if (!a) return;
+        if (a === "plus") ln.count++;
+        else if (a === "minus") ln.count = Math.max(1, ln.count - 1);
+        else if (a === "deck") ln.deck = ln.deck === "T" ? "M" : "T";
+        else if (a === "up" && i > 0) [lines[i - 1], lines[i]] = [lines[i], lines[i - 1]];
+        else if (a === "down" && i < lines.length - 1) [lines[i + 1], lines[i]] = [lines[i], lines[i + 1]];
+        else if (a === "del") lines.splice(i, 1);
+        changed();
+      };
+      list.appendChild(row);
+    });
+    els("ldEmpty").hidden = lines.length > 0;
+    // Stowage.
+    const T = Cargo.deckSpec(ship, "T"), M = Cargo.deckSpec(ship, "M");
+    const rows = [];
+    rows.push(["Aboard", fmt(layout.tons, 0) + " t of " + fmt(ship.ocean_t) + " t at sea", layout.tons > ship.ocean_t + 0.01 ? "bad" : ""]);
+    if (ship.beaching_t > 0) {
+      rows.push(["Beaching", layout.tons <= ship.beaching_t + 0.01 ? "can beach (under " + fmt(ship.beaching_t) + " t)" : "too deep to beach (over " + fmt(ship.beaching_t) + " t)", layout.tons <= ship.beaching_t + 0.01 ? "" : "warn"]);
+    } else {
+      rows.push(["Landing", "floods her well, craft float out", ""]);
+    }
+    rows.push([cap(T.name), fmt(layout.tonsOf.T, 0) + " t of " + fmt(T.maxT) + " t, floor " + Math.round(layout.usedOf.T * 100) + "%", ""]);
+    if (Cargo.used(M) && (layout.upper || !ship.upper_removable)) rows.push([cap(M.name), fmt(layout.tonsOf.M, 0) + " t of " + fmt(M.maxT) + " t, floor " + Math.round(layout.usedOf.M * 100) + "%", ""]);
+    rows.push(["Troops", layout.men ? (layout.men - layout.menOnDeck) + " in berths, " + layout.menOnDeck + " on deck" : "none", ""]);
+    rows.push(["Vehicles", String(layout.vehicles), ""]);
+    rows.push(["Supply", fmt(layout.supplyT, 1) + " t", ""]);
+    rows.push(["To land it", "about " + layout.unloadH.toFixed(1) + " hours", ""]);
+    const dl = els("ldStow");
+    dl.textContent = "";
+    for (const [k, v, tone] of rows) {
+      const dt = document.createElement("dt"); dt.textContent = k;
+      const dd = document.createElement("dd"); dd.textContent = v; if (tone) dd.className = tone;
+      dl.append(dt, dd);
+    }
+    const lp = els("ldLeft");
+    lp.textContent = "";
+    for (const l of layout.left) {
+      const li = document.createElement("li");
+      li.textContent = l.count + " " + Cargo.loadsById[l.id].name + ": " + l.why;
+      lp.appendChild(li);
+    }
+    els("ldLeftBox").hidden = layout.left.length === 0;
+    // Presets.
+    for (const b of els("ldPresets").querySelectorAll("button")) b.setAttribute("aria-pressed", String(Cargo.toText(lines) === b.dataset.text));
+    drawLoads();
+  }
+  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+
+  function changed() {
+    render();
+  }
+
+  function fillPicker() {
+    const sel = els("ldAdd");
+    sel.textContent = "";
+    const o0 = document.createElement("option"); o0.value = ""; o0.textContent = "Add a load…"; sel.appendChild(o0);
+    const groups = {};
+    for (const t of CARGO.loads) {
+      if (ship.loads && ship.loads.length && !ship.loads.includes(t.id)) continue;
+      (groups[t.group] = groups[t.group] || []).push(t);
+    }
+    const names = { troops: "Troops", vehicle: "Vehicles", stores: "Stores", aircraft: "Aircraft", craft: "Landing craft" };
+    for (const g in groups) {
+      const og = document.createElement("optgroup"); og.label = names[g] || g;
+      for (const t of groups[g]) {
+        const o = document.createElement("option"); o.value = t.id;
+        o.textContent = t.name + " · " + t.length_m + " × " + t.width_m + " m, " + t.weight_t + " t";
+        og.appendChild(o);
+      }
+      sel.appendChild(og);
+    }
+  }
+
+  els("ldAdd").onchange = e => {
+    const id = e.target.value;
+    if (!id) return;
+    const t = Cargo.loadsById[id];
+    const M = Cargo.deckSpec(ship, "M");
+    // Where the game would put it: the lower deck if it can go there, else the upper.
+    const deck = t.men > 0 ? "M" : (t.tank_deck !== false && (!Cargo.deckSpec(ship, "T").only.length || Cargo.deckSpec(ship, "T").only.includes(t.id) || Cargo.deckSpec(ship, "T").only.includes(t.group))) || !Cargo.used(M) ? "T" : "M";
+    const have = lines.find(l => l.id === id && l.deck === deck);
+    if (have) have.count++; else lines.push({ id, deck, count: 1 });
+    e.target.value = "";
+    changed();
+  };
+  els("ldClear").onclick = () => { lines = []; changed(); };
+  els("ldDeck").onclick = () => { deckOff = !deckOff; applyView(); };
+  els("ldSee").onclick = () => { seeThrough = !seeThrough; applyView(); };
+  // A close look down into the deck, from the port quarter: the main deck lifted off if she has one.
+  els("ldLook").onclick = () => {
+    const T = Cargo.deckSpec(ship, "T");
+    const mid = (T.z0 + T.z1) / 2, len = T.z1 - T.z0;
+    if (Cargo.used(Cargo.deckSpec(ship, "M")) && !deckOff) { deckOff = true; applyView(); }
+    controls.target.set(0, T.floorY, mid);
+    camera.position.set(-len * 0.5, len * 0.82, mid + len * 0.78);
+    controls.update();
+    ["camQ", "camS", "camT"].forEach(b => document.getElementById(b).setAttribute("aria-pressed", "false"));
+  };
+  window.addEventListener("keydown", e => {
+    if (panel.hidden || e.target.closest("select, input, textarea") || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === "h" || e.key === "H") { deckOff = !deckOff; applyView(); }
+  });
+  els("ldToggle").onclick = () => {
+    const open = panel.classList.toggle("open");
+    els("ldToggle").setAttribute("aria-expanded", String(open));
+    els("ldToggle").textContent = open ? "Hide ▾" : "Load ▴";
+  };
+
+  async function open(id) {
+    const s = Cargo.shipsByModel[id];
+    if (root) { scene.remove(root); if (root.parent) root.parent.remove(root); root = null; }
+    buildN++;
+    // Restore the hull of the ship we leave.
+    if (shipId && ships[shipId]) { const keep = [deckOff, seeThrough]; deckOff = seeThrough = false; applyView(); [deckOff, seeThrough] = keep; }
+    shipId = id; ship = s || null;
+    panel.hidden = !s;
+    document.body.classList.toggle("loading-on", !!s);
+    if (!s) return;
+    els("ldTitle").textContent = s.short + " loading";
+    els("ldBlurb").textContent = s.blurb;
+    els("ldTroops").textContent = s.troops_note || "";
+    const pre = els("ldPresets");
+    pre.textContent = "";
+    for (const [name, text] of s.presets || []) {
+      const b = document.createElement("button"); b.textContent = name; b.dataset.text = text; b.setAttribute("aria-pressed", "false");
+      b.onclick = () => { lines = Cargo.fromText(text); changed(); };
+      pre.appendChild(b);
+    }
+    fillPicker();
+    lines = Cargo.fromText(((s.presets || [])[0] || [])[1]);
+    render();
+  }
+
+  return { open };
+})();
+
+
 function resize() {
   const w = window.innerWidth, h = window.innerHeight;
+  document.documentElement.style.setProperty("--bar-h", (document.querySelector(".bar").offsetHeight + 4) + "px");
   renderer.setSize(w, h, false);
   camera.aspect = w / h;
   camera.fov = w < h ? 48 : 32;
   camera.updateProjectionMatrix();
 }
 window.addEventListener("resize", resize);
+// The bar wraps once its fonts arrive: keep the loading panel below it.
+if (window.ResizeObserver) new ResizeObserver(resize).observe(document.querySelector(".bar"));
 resize();
 cam("q");
 renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
