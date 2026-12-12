@@ -699,7 +699,8 @@ const Planner = (() => {
     await Promise.all(parts);
     if (n !== buildN) return;
     els("ldBusy").hidden = true;
-    if (root) scene.remove(root);
+    // The old loads hang off the ship, not the scene: take them off whatever holds them.
+    if (root && root.parent) root.parent.remove(root);
     root = g;
     const s = ships[shipId];
     if (s) s.add(root); else scene.add(root);
@@ -847,7 +848,7 @@ const Planner = (() => {
 
   async function open(id) {
     const s = Cargo.shipsByModel[id];
-    if (root) { scene.remove(root); if (root.parent) root.parent.remove(root); root = null; }
+    if (root) { if (root.parent) root.parent.remove(root); root = null; }
     buildN++;
     // Restore the hull of the ship we leave.
     if (shipId && ships[shipId]) { const keep = [deckOff, seeThrough]; deckOff = seeThrough = false; applyView(); [deckOff, seeThrough] = keep; }
