@@ -26,6 +26,7 @@
   color-scheme: dark;
 }
 html, body { height: 100%; margin: 0; }
+[hidden] { display: none !important; }
 body { background: var(--sea); color: var(--ink); font-family: var(--body); overflow: hidden; }
 #view { position: fixed; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; }
 .bar {
@@ -125,10 +126,10 @@ dialog.dock::backdrop { background: rgba(5, 9, 12, 0.78); }
 .dock h2 small { font: 400 0.75rem var(--mono); color: var(--dim); margin-left: 8px; }
 .dock header button { font: 500 0.8rem var(--mono); color: var(--dim); background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
 .dock figure { margin: 0; position: relative; background: #0a1016; min-height: 0; flex: 1; display: flex; align-items: center; justify-content: center; }
-.dock figure img { display: block; max-width: 100%; max-height: calc(100vh - 250px); object-fit: contain; }
+.dock figure img { display: block; max-width: 100%; max-height: calc(100vh - 160px); object-fit: contain; }
 .dock .nav { position: absolute; top: 50%; transform: translateY(-50%); font: 500 1.2rem var(--mono); color: var(--ink); background: var(--plate); border: 1px solid var(--line); border-radius: 6px; width: 40px; height: 56px; cursor: pointer; }
 .dock .prev { left: 10px; } .dock .next { right: 10px; }
-.dock figcaption { padding: 10px 18px 0; font-size: 0.85rem; line-height: 1.45; }
+.dock figcaption { padding: 10px 18px 16px; font-size: 0.85rem; line-height: 1.45; }
 .dock figcaption b { font-family: var(--display); }
 .dock figcaption span { color: var(--dim); }
 .dock .thumbs { display: flex; gap: 8px; padding: 10px 18px 16px; overflow-x: auto; }
@@ -169,7 +170,7 @@ dialog.dock::backdrop { background: rgba(5, 9, 12, 0.78); }
     <button id="spin" aria-pressed="false">Turn</button>
   </div>
   <div class="seg" role="group" aria-label="Pictures">
-    <button id="dockOpen" aria-haspopup="dialog">Dry dock pictures</button>
+    <button id="dockOpen" aria-haspopup="dialog">Dry dock</button>
   </div>
 </div>
 
@@ -221,16 +222,11 @@ dialog.dock::backdrop { background: rgba(5, 9, 12, 0.78); }
 <dialog class="dock" id="dock" aria-labelledby="dockTitle">
   <div class="dock-in">
     <header>
-      <h2 id="dockTitle">Dry dock <small id="dockCount"></small></h2>
+      <h2 id="dockTitle">Dry dock</h2>
       <button id="dockClose">Close (Esc)</button>
     </header>
-    <figure>
-      <img id="dockImg" alt="">
-      <button class="nav prev" id="dockPrev" aria-label="Previous picture">‹</button>
-      <button class="nav next" id="dockNext" aria-label="Next picture">›</button>
-    </figure>
+    <figure><img id="dockImg" alt=""></figure>
     <figcaption id="dockCap"></figcaption>
-    <div class="thumbs" id="dockThumbs"></div>
   </div>
 </dialog>
 
@@ -240,7 +236,6 @@ dialog.dock::backdrop { background: rgba(5, 9, 12, 0.78); }
 <script>
 const CONFIG = {"fits": [{"id": "lst", "label": "LST", "title": "Landing Ships and Craft, LST", "rows": [["AA", "6 × 40 mm (2 twin, 2 single); 10 × 20 mm (10 single)"], ["Radar", "18 km"], ["Speed", "11.6 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "99.97 × 15.24 m, 4,080 t"]], "note": "LST-1 class, Landing Ship Tank"}, {"id": "lsd", "label": "LSD", "title": "Landing Ships and Craft, LSD", "rows": [["Main", "1 × 5\" (1 single)"], ["AA", "12 × 40 mm (2 quad, 2 twin); 16 × 20 mm (16 single)"], ["Radar", "20 km"], ["Speed", "15 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "139.5 × 22 m, 7,930 t"]], "note": "Ashland class dock landing ship (LSD)"}, {"id": "lsm", "label": "LSM", "title": "Landing Ships and Craft, LSM", "rows": [["AA", "2 × 40 mm (1 twin); 4 × 20 mm (4 single)"], ["Radar", "none"], ["Speed", "13 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "62 × 10.5 m, 1,095 t"]], "note": "LSM, Landing Ship Medium"}, {"id": "lsm_r", "label": "LSM(R)", "title": "Landing Ships and Craft, LSM(R)", "rows": [["Main", "85 × 5\" (85 single)"], ["Secondary", "1 × 5\" (1 single)"], ["AA", "2 × 40 mm (2 single); 3 × 20 mm (3 single)"], ["Radar", "12 km"], ["Speed", "13 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "62 × 10.5 m, 1,000 t"]], "note": "LSM(R) rocket ship"}, {"id": "lci", "label": "LCI(L)", "title": "Landing Ships and Craft, LCI(L)", "rows": [["AA", "5 × 20 mm (5 single)"], ["Radar", "none"], ["Speed", "16 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "48.3 × 7.2 m, 387 t"]], "note": "LCI(L), Landing Craft Infantry"}, {"id": "lci_g", "label": "LCI(G)", "title": "Landing Ships and Craft, LCI(G)", "rows": [["Main", "10 × 4.5\" (10 single)"], ["Secondary", "2 × 40 mm (2 single)"], ["AA", "4 × 20 mm (4 single)"], ["Radar", "none"], ["Speed", "15 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "48.3 × 7.2 m, 387 t"]], "note": "LCI(G) gunboat"}, {"id": "lct", "label": "LCT", "title": "Landing Ships and Craft, LCT", "rows": [["AA", "2 × 20 mm (2 single)"], ["Radar", "none"], ["Speed", "8 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "36.3 × 9.4 m, 309 t"]], "note": "LCT Mk 6, Landing Craft Tank"}], "length": 139.5, "mid_y": 4.0};
 const CARGO = {"ships":[{"model":"lst","name":"LST-1 class","short":"LST","length_m":99.97,"blurb":"LST-1 class. Tank deck 69 x 8.5 m, main deck above, 163 berths.","troops_note":"Ten Marines a squad. The first 163 sleep in the troop compartments on the wing decks; the rest stand on the main deck.","door_end":"bow","door_label":"Bow doors","berths":163,"ocean_t":2100,"beaching_t":500,"gap_along_m":0.5,"gap_across_m":0.4,"tank_deck":{"name":"tank deck","floor_y":0.3,"headroom_m":3.66,"z0":-43.0,"z1":23.2,"half_width_m":4.0,"max_width_m":4.27,"max_t":1750,"unload_extra_h":0.0},"main_deck":{"name":"main deck","floor_y":4.4,"floor_profile":[[-39.99,5.2],[-19.99,4.6],[49.99,4.4]],"headroom_m":0,"z0":-36.5,"z1":24.0,"half_width_m":4.3,"max_each_t":10,"max_t":350,"unload_extra_h":0.07,"keep_out":[{"z0":-29.2,"z1":-20.8,"half_width_m":2.5}]},"loads":["troops","m4a2_sherman","m5a1_stuart","lvta4","lvt2","dukw","m3_halftrack","cckw","jeep","jeep_trailer","at37","ammo","rations","fuel_drums","f6f_fuselage","aircraft_crate"],"presets":[["Typical","troops:T:16,m4a2_sherman:T:4,m3_halftrack:T:4,cckw:T:6,ammo:T:30,rations:T:20,jeep:M:6,cckw:M:5,ammo:M:10,fuel_drums:M:20"],["Tanks","troops:T:16,m4a2_sherman:T:20,jeep:M:4,cckw:M:6"],["Stores","troops:T:4,ammo:T:90,rations:T:45,cckw:M:8,fuel_drums:M:50"]]},{"model":"lsm","name":"LSM-1 class","short":"LSM","length_m":62.0,"blurb":"LSM-1 class. Open tank deck 30 x 8.4 m behind the bow doors, 54 berths.","troops_note":"Ten Marines a squad. The first 54 sleep in the wing compartments; the rest ride in the tank deck.","door_end":"bow","door_label":"Bow doors","berths":54,"ocean_t":300,"beaching_t":165,"gap_along_m":0.5,"gap_across_m":0.4,"tank_deck":{"name":"tank deck","floor_y":0.4,"headroom_m":0,"z0":-25.4,"z1":4.6,"half_width_m":4.2,"max_width_m":4.0,"max_t":165,"unload_extra_h":0.0},"loads":["troops","m4a2_sherman","m5a1_stuart","lvta4","lvt2","dukw","m3_halftrack","cckw","jeep","jeep_trailer","at37","ammo","rations","fuel_drums"],"presets":[["Typical","troops:T:5,m4a2_sherman:T:2,m3_halftrack:T:2,cckw:T:3,ammo:T:10,jeep:T:2"],["Tanks","troops:T:5,m4a2_sherman:T:5"],["Amtracs","troops:T:5,lvt2:T:6"],["DUKWs","dukw:T:9"]]},{"model":"lct","name":"LCT(6)","short":"LCT","length_m":36.3,"blurb":"LCT Mk 6. Open tank deck 23 x 7 m behind the bow ramp, no berths for troops.","troops_note":"Ten Marines a squad. An LCT has no troop berths: they ride in the tank deck.","door_end":"bow","door_label":"Bow ramp","berths":0,"ocean_t":160,"beaching_t":150,"gap_along_m":0.5,"gap_across_m":0.4,"tank_deck":{"name":"tank deck","floor_y":0.45,"headroom_m":0,"z0":-17.5,"z1":5.3,"half_width_m":3.5,"max_width_m":7.0,"max_t":150,"unload_extra_h":0.0},"loads":["troops","m4a2_sherman","m5a1_stuart","lvta4","lvt2","dukw","m3_halftrack","cckw","jeep","jeep_trailer","at37","ammo","rations","fuel_drums"],"presets":[["Typical","troops:T:3,m4a2_sherman:T:2,cckw:T:2,ammo:T:10"],["Tanks","m4a2_sherman:T:4"],["Trucks","troops:T:2,cckw:T:4,jeep:T:2"],["DUKWs","dukw:T:4"]]},{"model":"lsd","name":"Ashland class","short":"LSD","length_m":139.5,"blurb":"Ashland class dock landing ship. Well 117 x 12.3 m clear, superdeck over its forward part, 240 berths.","troops_note":"Ten Marines a squad. The first 240 sleep in the wing walls' quarters; the rest stand on the superdeck.","door_end":"stern","door_label":"Stern gate","unload_base_h":1.5,"upper_removable":true,"berths":240,"ocean_t":2000,"beaching_t":0,"gap_along_m":0.5,"gap_across_m":0.4,"tank_deck":{"name":"well deck","floor_y":1.6,"headroom_m":0,"z0":-48.7,"z1":68.4,"half_width_m":6.15,"max_width_m":13.0,"max_t":1500,"unload_extra_h":0.0,"only":["craft","lvta4","lvt2","dukw"],"keep_out":[{"z0":-48.8,"z1":0.0,"half_width_m":6.15,"max_h":5.8,"with_upper":true}]},"main_deck":{"name":"superdeck","floor_y":8.6,"headroom_m":0,"z0":-48.3,"z1":-0.5,"half_width_m":6.5,"max_each_t":35,"max_t":400,"unload_extra_h":0.15},"loads":["troops","lcm3_sherman","lcm3_stores","lcvp_jeep","lct6","lvta4","lvt2","dukw","m4a2_sherman","m3_halftrack","cckw","jeep","jeep_trailer","at37","ammo","rations","fuel_drums"],"presets":[["Typical","troops:T:24,lcm3_sherman:T:6,lvta4:T:12,dukw:T:8,cckw:M:8,jeep:M:6,ammo:M:20"],["LCMs","troops:T:24,lcm3_sherman:T:14"],["LCTs","troops:T:24,lct6:T:3"],["Amtracs","troops:T:24,lvt2:T:21,lvta4:T:18"]]}],"loads":[{"id":"troops","name":"Marines (10)","group":"troops","model":"troops_squad","length_m":2.6,"width_m":1.6,"height_m":1.8,"weight_t":1.2,"men":10,"tank_deck":false,"main_deck":true,"unload_h":0.02,"note":"Ten men with packs and rifles. They sleep in the ship's troop berths; more stand on deck or ride in the tank deck."},{"id":"m4a2_sherman","name":"M4A2 Sherman","group":"vehicle","model":"m4a2_sherman","length_m":5.92,"width_m":2.62,"height_m":2.74,"weight_t":31.8,"main_deck":false,"unload_h":0.05,"note":"Medium tank, 75 mm. Twenty fill the tank deck, two abreast. Too heavy for the elevator."},{"id":"m5a1_stuart","name":"M5A1 Stuart","group":"vehicle","model":"m5a1_stuart","length_m":4.84,"width_m":2.29,"height_m":2.3,"weight_t":15.0,"main_deck":false,"unload_h":0.05,"note":"Light tank, 37 mm. Thirty to a tank deck."},{"id":"lvta4","name":"LVT(A)-4 amtank","group":"vehicle","model":"lvta4_amtank","length_m":7.95,"width_m":3.25,"height_m":3.11,"weight_t":18.1,"main_deck":false,"unload_h":0.05,"note":"Armoured amphibian with a 75 mm howitzer. Swims out of the bow doors off the reef."},{"id":"lvt2","name":"LVT-2 Water Buffalo","group":"vehicle","model":"lvt2_water_buffalo","length_m":7.95,"width_m":3.25,"height_m":2.5,"weight_t":9.4,"unload_h":0.05,"note":"Amphibian tractor for 24 men. Seventeen on the tank deck; light enough for the elevator."},{"id":"dukw","name":"DUKW amphibian truck","group":"vehicle","model":"dukw","length_m":9.45,"width_m":2.51,"height_m":2.17,"weight_t":8.8,"unload_h":0.04,"note":"The 'Duck': a six-wheeled truck with a boat hull, 2.3 t aboard. Swims ashore from the ship and drives up the beach."},{"id":"m3_halftrack","name":"M3 half-track","group":"vehicle","model":"m3_halftrack","length_m":6.18,"width_m":2.22,"height_m":2.26,"weight_t":8.0,"unload_h":0.04,"note":"Armoured personnel carrier, a .50 cal on its pedestal. Tows the 37 mm or carries a squad."},{"id":"cckw","name":"GMC CCKW (2.5 t)","group":"vehicle","model":"cckw","length_m":6.86,"width_m":2.24,"height_m":2.79,"weight_t":7.4,"unload_h":0.04,"note":"The deuce and a half, loaded (2.5 t aboard). 33 on the tank deck or 24 on the main deck."},{"id":"jeep","name":"Willys MB jeep","group":"vehicle","model":"jeep","length_m":3.35,"width_m":1.57,"height_m":1.77,"weight_t":1.1,"unload_h":0.03,"note":"Quarter-ton truck. Up to 44 on the main deck."},{"id":"jeep_trailer","name":"1/4 t trailer","group":"vehicle","model":"jeep_trailer","length_m":2.74,"width_m":1.42,"height_m":1.04,"weight_t":0.5,"unload_h":0.03,"note":"The jeep's trailer, loaded."},{"id":"at37","name":"37 mm M3 gun","group":"vehicle","model":"at37_m3","length_m":3.92,"width_m":1.61,"height_m":0.96,"weight_t":0.41,"unload_h":0.03,"note":"Antitank gun, towed by a jeep or half-track."},{"id":"ammo","name":"Ammunition sled","group":"stores","model":"ammo_sled","length_m":1.83,"width_m":1.07,"height_m":0.9,"weight_t":1.0,"unload_h":0.06,"note":"A loading sled of wooden ammunition boxes, about a ton, the most a beach party drags."},{"id":"rations","name":"Ration sled","group":"stores","model":"ration_sled","length_m":1.83,"width_m":1.07,"height_m":0.95,"weight_t":0.67,"unload_h":0.05,"note":"36 cases of K rations: 1,296 meals."},{"id":"fuel_drums","name":"Fuel drums (8)","group":"stores","model":"fuel_drums","length_m":2.4,"width_m":1.2,"height_m":0.92,"weight_t":1.4,"unload_h":0.06,"note":"Eight 55-gallon drums of gasoline on dunnage. Rolled ashore by hand."},{"id":"f6f_fuselage","name":"F6F Hellcat, wings off","group":"aircraft","model":"f6f_fuselage","length_m":10.3,"width_m":4.9,"height_m":3.0,"weight_t":3.6,"tank_deck":false,"unload_h":0.4,"note":"Fuselage and centre section on its wheels, outer wings and propeller off, cocooned against the spray. At 4.9 m across the centre section she is too wide for the bow doors, so she rides on the main deck, lifted on and off by crane at a port."},{"id":"aircraft_crate","name":"Wing and engine crate","group":"aircraft","model":"aircraft_crate","length_m":5.6,"width_m":1.5,"height_m":2.1,"weight_t":1.4,"unload_h":0.2,"note":"The two outer wing panels on edge in a slatted crate, the propeller and spares boxed on top."},{"id":"lcm3_sherman","name":"LCM-3 with a Sherman","group":"craft","model":"lcm3","length_m":15.24,"width_m":4.29,"height_m":4.3,"weight_t":54.0,"cargo_t":31.8,"main_deck":false,"unload_h":0.1,"riders":[{"model":"m4a2_sherman","x":0,"y":1.25,"z":-2.26}],"note":"Landing craft, mechanized, with a medium tank aboard. Floats out of the flooded well and lands the tank on the beach."},{"id":"lcm3_stores","name":"LCM-3 with stores","group":"craft","model":"lcm3","length_m":15.24,"width_m":4.29,"height_m":4.3,"weight_t":40.0,"cargo_t":16.0,"main_deck":false,"unload_h":0.12,"riders":[{"model":"ammo_sled","x":-0.65,"y":1.25,"z":-5.9},{"model":"ammo_sled","x":0.65,"y":1.25,"z":-5.9},{"model":"ammo_sled","x":-0.65,"y":1.25,"z":-3.8},{"model":"ammo_sled","x":0.65,"y":1.25,"z":-3.8},{"model":"ration_sled","x":-0.65,"y":1.25,"z":-1.7},{"model":"ration_sled","x":0.65,"y":1.25,"z":-1.7},{"model":"fuel_drums","x":0,"y":1.25,"z":0.7}],"note":"An LCM loaded with ammunition, rations and fuel on sleds, about 16 t: the beach party drags them off."},{"id":"lcvp_jeep","name":"LCVP with a jeep","group":"craft","model":"lcvp","length_m":11.05,"width_m":3.3,"height_m":3.5,"weight_t":9.3,"cargo_t":1.1,"main_deck":false,"unload_h":0.06,"riders":[{"model":"jeep","x":0,"y":1.2,"z":-1.56}],"note":"The Higgins boat with a jeep in her well."},{"id":"lct6","name":"LCT(6) with 4 Shermans","group":"craft","model":"lct","length_m":36.3,"width_m":9.96,"height_m":14.0,"weight_t":270.0,"cargo_t":127.2,"main_deck":false,"unload_h":0.25,"riders":[{"model":"m4a2_sherman","x":-1.6,"y":1.6,"z":-14.6},{"model":"m4a2_sherman","x":1.6,"y":1.6,"z":-14.6},{"model":"m4a2_sherman","x":-1.6,"y":1.6,"z":-8.2},{"model":"m4a2_sherman","x":1.6,"y":1.6,"z":-8.2}],"note":"A loaded landing craft, tank: three fill the well end to end. Too tall to stand under the superdeck."}]};
-const SHOTS = [{"file": "img/dock_1_yorktown_whole.jpg", "title": "Yorktown in the graving dock, Pearl Harbor", "text": "A full repair after a torpedo hit, 35% done: 280 yard men on the hull plating and the boilers, the rudder work waiting its turn. The right panel lists what a rushed repair would leave."}, {"file": "img/dock_2_yorktown_work.jpg", "title": "At the work", "text": "The camera goes to the job in hand: men on the staging, plates going in over the torpedo hole."}, {"file": "img/dock_3_north_carolina_side.jpg", "title": "North Carolina after a gun battle", "text": "Half way through a 42-day full repair. Hull and plating done; men at the turrets, the bridge and the steering gear."}, {"file": "img/dock_4_fletcher_ard.jpg", "title": "A Fletcher in floating dock ARD-2", "text": "A quick repair after a bomb hit, 38 hours to go. The ARD works at 60% of a home yard’s pace, and a rushed job leaves faults, listed on the left."}, {"file": "img/dock_5_cleveland_absd.jpg", "title": "A Cleveland in sectional dock ABSD-1", "text": "Wrecked: 49 days of work, seen from the bow. Screws and rudders clear of the water, staging up the hull."}];
 const FITS = CONFIG.fits;
 const L = CONFIG.length;
 
@@ -392,36 +387,19 @@ spinBtn.onclick = () => { controls.autoRotate = !controls.autoRotate; spinBtn.se
 
 if (window.innerWidth < 640) document.getElementById("spec").open = false;
 
-// The dry dock pictures: the game's dry dock screen.
+// The dry dock: a still of the ship on show, in the graving dock at Pearl Harbor, rendered in the game.
 (() => {
   const dlg = document.getElementById("dock"), img = document.getElementById("dockImg");
-  const cap = document.getElementById("dockCap"), thumbs = document.getElementById("dockThumbs");
-  let at = 0;
-  const tb = SHOTS.map((s, i) => {
-    const b = document.createElement("button");
-    b.setAttribute("aria-label", s.title);
-    const t = document.createElement("img"); t.src = s.file; t.alt = ""; t.loading = "lazy";
-    b.appendChild(t);
-    b.onclick = () => go(i);
-    thumbs.appendChild(b);
-    return b;
-  });
-  function go(i) {
-    at = (i + SHOTS.length) % SHOTS.length;
-    const s = SHOTS[at];
-    img.src = s.file; img.alt = s.title;
-    cap.innerHTML = "<b></b> <span></span>";
-    cap.querySelector("b").textContent = s.title + ".";
-    cap.querySelector("span").textContent = s.text;
-    document.getElementById("dockCount").textContent = (at + 1) + " of " + SHOTS.length;
-    tb.forEach((b, k) => b.setAttribute("aria-current", String(k === at)));
-  }
-  document.getElementById("dockOpen").onclick = () => { go(at); dlg.showModal(); };
+  document.getElementById("dockOpen").onclick = () => {
+    const f = FITS.find(x => document.getElementById("fit-" + x.id).getAttribute("aria-pressed") === "true") || FITS[0];
+    img.src = "img/dock_" + f.id + ".jpg";
+    img.alt = f.note + " in the graving dock";
+    document.getElementById("dockTitle").textContent = f.label + " in dry dock";
+    document.getElementById("dockCap").textContent = f.note + ", in the graving dock at Pearl Harbor Navy Yard. Rendered in the game's dry dock screen.";
+    dlg.showModal();
+  };
   document.getElementById("dockClose").onclick = () => dlg.close();
-  document.getElementById("dockPrev").onclick = () => go(at - 1);
-  document.getElementById("dockNext").onclick = () => go(at + 1);
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
-  dlg.addEventListener("keydown", e => { if (e.key === "ArrowLeft") go(at - 1); if (e.key === "ArrowRight") go(at + 1); });
 })();
 
 // LST loading (the game's loading screen, on the viewer page). The kinds of load, the ships' decks and the packing are
