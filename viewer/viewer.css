@@ -13,10 +13,13 @@
 }
 * { box-sizing: border-box; }
 html, body { height: 100%; margin: 0; }
-body { background: #6f8596; color: var(--ink); font-family: var(--body); overflow: hidden; overscroll-behavior: none; }
+/* Sky, haze and sea, or the hardstanding under an aircraft, seen until the first picture is drawn. */
+body { background: linear-gradient(#8fabbd, #a9bfcc 23%, #7e9bae 25%, #3c6079 42%, #12354a) no-repeat; color: var(--ink); font-family: var(--body); overflow: hidden; overscroll-behavior: none; }
+body.air { background: linear-gradient(#a3b4c1, #bcc3c5 12%, #c0bdb4 30%, #b9b4a9) no-repeat; }
 [hidden] { display: none !important; }
 #view { position: fixed; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; }
 #view:active { cursor: grabbing; }
+#view.bare { opacity: 0; }
 #view:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
 .bar {
   position: fixed; left: 0; right: 0; top: 0; z-index: 2;
@@ -35,6 +38,8 @@ h1 small { display: block; font: 400 0.8rem var(--body); color: #d7dee2; margin-
 }
 .seg button:hover { color: var(--ink); }
 .seg button[aria-pressed="true"] { color: #17191b; background: var(--accent); }
+/* A line between two that are on side by side. Not "+": buttons that are not shown stand between them. */
+.seg button[aria-pressed="true"] ~ button[aria-pressed="true"] { box-shadow: inset 1px 0 0 rgba(23, 25, 27, 0.45); }
 .seg button:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
 .card {
   position: fixed; z-index: 2; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px);
@@ -61,12 +66,16 @@ h1 small { display: block; font: 400 0.8rem var(--body); color: #d7dee2; margin-
 }
 .status.small { top: auto; bottom: calc(env(safe-area-inset-bottom, 0px) + 18px); transform: translate(-50%, 0); font-size: 0.8rem; color: var(--dim); }
 .status.flat { top: 92px; transform: translate(-50%, 0); }
-.still { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-@media (min-aspect-ratio: 1/1) { .still { object-fit: cover; } }
+.still { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+/* On an upright screen all of the ship, its picture fading into the sky above and the sea below. */
+@media (max-aspect-ratio: 1/1) {
+  body:not(.air) { background: linear-gradient(#8fabbd, #a9bfcc 37%, #6d8ea3 42%, #2f5873 52%, #12354a) no-repeat; }
+  .still { inset: 50% 0 auto; height: auto; transform: translateY(-50%); -webkit-mask-image: linear-gradient(transparent, #000 25%, #000 75%, transparent); mask-image: linear-gradient(transparent, #000 25%, #000 75%, transparent); }
+}
 .back { font: 500 0.8rem var(--body); color: var(--dim); text-decoration: none; border: 1px solid var(--line); border-radius: 7px; padding: 8px 12px; min-height: 36px; background: var(--plate); }
 .back:hover, .back:focus-visible { color: var(--ink); border-color: var(--accent); outline: none; }
 .hint { color: var(--dim); font-size: 0.76rem; }
-@media (max-width: 760px) {
+@media (max-width: 760px), (max-height: 500px) {
   .status.flat { top: 190px; }
   .status.small { bottom: calc(env(safe-area-inset-bottom, 0px) + 64px); }
   /* A long list of fits is one row to push sideways, not a block over the ship. */

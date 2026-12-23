@@ -66,9 +66,11 @@ dialog.dock::backdrop { background: rgba(5, 9, 12, 0.78); }
 .dock figcaption b { font-family: var(--display); }
 .dock figcaption span { color: var(--dim); }
 
-/* The page's own cards beside the panel */
-@media (min-width: 761px) { body.loading-on .light { left: 410px; } }
-@media (max-width: 760px) {
+/* The short messages under the buttons, clear of the panel and the cards */
+body.loading-on .status.small { top: calc(var(--bar-h, 112px) + 12px); bottom: auto; }
+/* The page's own cards beside the panel, where the three fit side by side; else the panel is a sheet at the bottom that folds */
+@media (min-width: 1020px) and (min-height: 501px) { body.loading-on .light { left: 410px; } body.loading-on .status { left: calc(50% + 198px); } }
+@media (max-width: 1019.9px), (max-height: 500px) {
   .load { top: auto; left: 8px; right: 8px; width: auto; max-height: 55vh; bottom: calc(env(safe-area-inset-bottom, 0px) + 8px); z-index: 5; }
   .load:not(.open) .ld-body { display: none; }
   .load:not(.open) header { border-bottom: 0; }
@@ -79,4 +81,4 @@ dialog.dock::backdrop { background: rgba(5, 9, 12, 0.78); }
   .ln-ctl .ln-deck { min-width: 0; margin: 0 2px; }
   .ln-ctl button { min-width: 24px; padding: 0 5px; }
 }
-@media (min-width: 761px) { #ldToggle { display: none; } }
+@media (min-width: 1020px) and (min-height: 501px) { #ldToggle { display: none; } }

@@ -21,6 +21,7 @@ uniform Frame {
   vec4 uFlags;    // welded, planks athwart, strips modelled, shell: 1 wood, 2 a submarine's
   vec4 uBody;     // light coming up out of the water; w: exposure
   vec4 uView;     // width, height, quality, reflection on
+  vec4 uHawse;    // the hawse pipes: z, height over the water, 1 when the model says where they are
 };
 #define PI 3.14159265
 float sat(float x) { return clamp(x, 0.0, 1.0); }
@@ -282,18 +283,18 @@ void paint(vec3 GP, vec3 GN, inout vec3 col, inout float r, inout float metal, i
   vec3 bootc = vec3(0.022, 0.022, 0.024) * alb, redc = vec3(0.20, 0.055, 0.035) * alb;
   col = mix(col, bootc, boot);
   col = mix(col, redc, below);
+  // On a black hull a full layer of rust or salt would be brighter than the paint: a boat would look brown, not worn.
+  float pale = mix(0.1, 1.0, smoothstep(0.004, 0.04, dot(Paint, vec3(0.2126, 0.7152, 0.0722))));
   // A waterline of salt and oil just above the boot topping, and salt dried white in a ragged line.
   float grime = body ? (1.0 - smoothstep(BootHigh, BootHigh + 1.6, y)) * above : 0.0;
   col *= 1.0 - 0.36 * grime * wx;
   float salt = smoothstep(0.45, 0.75, fb(vec3(GP.x * 0.9, GP.y * 4.0, GP.z * 0.9) + 6.2, 4.0)) * (1.0 - smoothstep(BootHigh + 0.2, BootHigh + 1.8, y)) * above;
-  if (body) col = mix(col, col * 0.8 + 0.045, salt * 0.4 * wx);
+  if (body) col = mix(col, col * 0.8 + 0.045 * mix(0.05, 1.0, pale), salt * 0.4 * wx);
   // Growth and slime on the bottom, darker and greener towards the waterline.
   float slime = below * smoothstep(0.4, 0.75, fb(vec3(GP.x * 0.6, GP.y * 0.9, GP.z * 0.16) + 12.0, 0.9)) * (0.35 + 0.65 * smoothstep(-4.0, -0.4, y));
   col = mix(col, col * 0.62 + vec3(0.008, 0.012, 0.006), slime * 0.55 * wx);
   // Thin runs of rust down the topsides.
   float topside = above * vert;
-  // On a black hull a full layer of rust would be brighter than the paint: a boat would look brown, not worn.
-  float pale = mix(0.3, 1.0, smoothstep(0.004, 0.04, dot(Paint, vec3(0.2126, 0.7152, 0.0722))));
   float streak = n1(vec3(GP.x * 7.0, GP.y * 0.5, GP.z * 7.0) + 1.3, 7.0) * n1(vec3(GP.x * 19.0, GP.y * 1.1, GP.z * 19.0) + 4.1, 19.0);
   float run = smoothstep(0.36, 0.62, streak) * topside * 0.72 * smoothstep(0.35, 0.65, n1(GP * 0.25 + 4.4, 0.25)) * wx;
   col = mix(col, col * 0.66 + vec3(0.22, 0.11, 0.06) * 0.2 * pale, run);
@@ -317,14 +318,14 @@ void paint(vec3 GP, vec3 GN, inout vec3 col, inout float r, inout float metal, i
   float film = 0.35 + 0.65 * fb(GP * 0.5 + 1.1, 0.5);
   float drip = smoothstep(0.52, 0.74, fb(vec3(GP.x * 6.0, GP.y * 0.3, GP.z * 6.0) + 9.9, 6.0));
   float spray = sat(bow * hgt * above * (film * 0.45 + drip * 0.55) * (1.0 - 0.7 * wet)) * wx;
-  col = mix(col, min(vec3(0.24, 0.25, 0.25) * alb * 1.5, col * 3.0 + 0.045), spray * 0.32);      // thin on dark paint
+  col = mix(col, min(vec3(0.24, 0.25, 0.25) * alb * 1.5, col * 3.0 + 0.045), spray * 0.32 * mix(0.3, 1.0, pale));      // thin on dark paint
   r = mix(r, 0.92, spray * 0.6);
   // Chips and scrapes down to rust: on the convex edges, and where fenders, tugs and the anchor chain rub.
   float close = 1.0 - smoothstep(0.05, 0.22, px);
   if (close * wx > 0.0) {
     float edge = smoothstep(1.5, 6.0, vAo.z) * (1.0 - smoothstep(36.0, 84.0, vAo.z)) * vAo.y;
     float zone = (1.0 - smoothstep(BootHigh + 0.3, BootHigh + 1.6, y)) * smoothstep(0.62, 0.8, fb(vec3(GP.x * 0.4, GP.y * 1.2, GP.z * 0.18) + 3.3, 1.2));
-    zone = max(zone, (1.0 - smoothstep(0.0, 0.05, f)) * 0.5);
+    zone = max(zone, (1.0 - smoothstep(0.0, 0.05, f)) * 0.5 * pale);
     float nz = fb(GP * 9.0 + 0.7, 9.0);
     float wv = (edge * 0.30 + zone * 0.20) * above * close * wx;
     float bare = smoothstep(0.0, 0.04, wv + nz - 1.0);
@@ -361,14 +362,12 @@ void paint(vec3 GP, vec3 GN, inout vec3 col, inout float r, inout float metal, i
   vec3 stainc = mix(col * 0.42, col * 0.45 + vec3(0.075, 0.036, 0.016) * (wood ? 0.2 : pale), hash(sc + 11.3));
   col = mix(col, stainc, sat(stain * hg));
   r = mix(r, r * 0.9 + 0.08, stain * hg);
-  // Rust under the hawse pipes, from the anchor chain.
-  float hlen = max(bz1 - bz0, 10.0), hfree = min(0.045 * hlen + 2.0, 11.0);
-  if (edgeY > 1.5) hfree = edgeY - BootHigh;
-  float hz = bz0 + clamp(0.075 * hlen, 4.0, 25.0), hy = BootHigh + 0.72 * hfree;
-  float hdown = (hy - y) / max(hy - BootHigh, 0.5), hw = clamp(0.004 * hlen, 0.35, 0.9) * (1.0 + 0.8 * sat(hdown));
+  // Rust under the hawse pipes, from the anchor and its chain.
+  float hlen = max(bz1 - bz0, 10.0), hy = uHawse.y;
+  float hdown = (hy - y) / max(hy - BootHigh, 0.5), hw = clamp(0.004 * hlen, 0.12, 0.9) * (1.0 + 0.8 * sat(hdown));
   hw *= mix(0.45, 1.0, smoothstep(0.0, 0.3, hdown)) * (0.75 + 0.5 * n1(vec3(GP.z * 2.0, y * 1.1, 3.0), 2.0));
-  float hawse = uFlags.w > 1.5 ? 0.0 : (1.0 - smoothstep(hw * 0.4, hw, abs(GP.z - hz + 0.15 * sin(y * 2.3)))) * smoothstep(-0.02, 0.10, hdown) * (1.0 - smoothstep(0.85, 1.05, hdown))
-    * (1.0 - 0.5 * sat(hdown)) * sideFace * smoothstep(30.0, 50.0, hlen) * (0.35 + 0.65 * n1(vec3(GP.z * 9.0, y * 0.4, 5.0), 9.0));
+  float hawse = uHawse.z * (1.0 - smoothstep(hw * 0.4, hw, abs(GP.z - uHawse.x + 0.15 * sin(y * 2.3)))) * smoothstep(-0.02, 0.10, hdown) * (1.0 - smoothstep(0.85, 1.05, hdown))
+    * (1.0 - 0.5 * sat(hdown)) * sideFace * (0.35 + 0.65 * n1(vec3(GP.z * 9.0, y * 0.4, 5.0), 9.0));
   col = mix(col, col * 0.5 + vec3(0.080, 0.038, 0.017) * pale, hawse * 0.85 * above * wx);
   r = mix(r, 0.85, hawse * 0.5 * above * wx);
   // Rust weeping along the top of the boot topping.
@@ -476,10 +475,11 @@ void paint(vec3 P0, vec3 GN, inout vec3 col, inout float rough, inout float meta
   // The paint's own skin is never quite flat.
   if (px < 0.05) bump += (n4(GP * 7.0 + 0.5, 7.0).xyz - 0.5) * 0.020 * seen(0.14);
 
-  // Paint rubbed off the convex edges, down to primer, bare metal and rust.
-  float k = vAo.z;
+  // Paint rubbed off the convex edges, down to primer, bare metal and rust. The curvature is kept at the corners, and on a
+  // small box every corner is an edge: how fast the normal turns here tells the rounded edge from the flat face between.
+  float k = vAo.z, turn = length(fwidth(vLN)) / max(px, 1e-4);
   float edge = smoothstep(wearC * 0.25, wearC, k) * (1.0 - smoothstep(0.06, 0.25, px)) * (1.0 - smoothstep(wearC * 6.0, wearC * 14.0, k))
-    * smoothstep(0.35, 0.8, occl.g) * vAo.y;
+    * smoothstep(0.35, 0.8, occl.g) * vAo.y * smoothstep(0.4 * wearC, 1.2 * wearC, turn);
   if (edge * Wear > 0.0) {
     float nz = n1(GP * 14.0, 14.0) * 0.6 + n1(GP * 45.0, 45.0) * 0.4;
     float w = edge * Wear * 0.78, bare = smoothstep(0.0, 0.04, w + nz - 1.0);
@@ -500,7 +500,8 @@ void paint(vec3 P0, vec3 GN, inout vec3 col, inout float rough, inout float meta
     float run = smoothstep(0.22, 0.5, streak) * vert * wk * 0.8;
     float sel = smoothstep(0.35, 0.7, n1(GP * 0.8 + 14.0, 0.8));      // not everywhere at once
     run *= 0.25 + 0.75 * sel;
-    col = mix(col, col * 0.6 + RustColor * 0.24, run);
+    float pale = mix(0.12, 1.0, smoothstep(0.004, 0.04, dot(Paint, vec3(0.2126, 0.7152, 0.0722))));      // as on the hull: black stays black
+    col = mix(col, col * 0.6 + RustColor * 0.24 * pale, run);
     float patchy = n1(GP * 0.35 + 5.1, 0.35) * 0.65 + n1(GP * 1.1 + 2.3, 1.1) * 0.35;
     col *= mix(1.0, 0.84 + 0.32 * patchy, wk);
     col *= mix(1.0, mix(0.74, 1.0, smoothstep(0.25, 0.75, occl.g)), wk * vert);

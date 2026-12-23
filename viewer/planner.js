@@ -287,17 +287,24 @@ const Planner = (() => {
     const n = ++stowN, slots = layout.slots;
     els("ldBusy").hidden = slots.length === 0;
     const list = [], decks = [];
-    try {
-      await Promise.all(slots.map(async s => {
-        const t = Cargo.loadsById[s.id], m = await View.treeOf(t.model), add = (id, at) => { list.push({ id, at, out: deckOff && s.deck === "M" }); decks.push(s.deck); };
+    let lost = 0;                // what does not come is left out and said, the rest is drawn
+    await Promise.all(slots.map(async s => {
+      const t = Cargo.loadsById[s.id], add = (id, at) => { list.push({ id, at, out: deckOff && s.deck === "M" }); decks.push(s.deck); };
+      try {
+        const m = await View.treeOf(t.model);
         add(t.model, [s.x, s.y - m.box[1], s.z]);
         for (const r of t.riders || []) { const q = await View.treeOf(r.model); add(r.model, [s.x + r.x, s.y + r.y - q.box[1], s.z + r.z]); }
-      }));
-      if (n !== stowN) return;
-      if (!await View.stow(list)) return;
+      } catch (e) { lost++; console.error(e); }
+    }));
+    if (n !== stowN) return;
+    try {
+      const gone = await View.stow(list);
+      if (gone === null) return;
+      lost += gone;
       drawn = decks;
       applyView();
-    } catch (e) { console.error(e); }
+    } catch (e) { lost++; console.error(e); }
+    View.short(lost > 0);
     if (n === stowN) els("ldBusy").hidden = true;
   }
 
@@ -444,6 +451,7 @@ const Planner = (() => {
     stowN++;
     drawn = [];
     View.stow([]);
+    View.short(false);
     shipId = id; ship = s || null;
     // A ship that carries nothing is drawn whole.
     if (s) applyView(); else { View.hide("WeatherDeck", false); View.ghost(false); }

@@ -146,7 +146,7 @@ function tex2D(fmt, w, h, filter, levels) {
 const COLOR = () => HDR ? gl.RGBA16F : gl.RGBA8;
 
 let samplerCmp, samplerRaw, frameBuf, ring, ringCount = 0, floorRing, floorCount = 0, envTex, envFbo, envSize = 128, shadows = [], hullTex, palTex, emptyVao, pickFbo;
-const frame = new Float32Array(156);
+const frame = new Float32Array(160);
 function setup() {
   makeNoise(); makeSlope();
   samplerCmp = gl.createSampler();
@@ -321,7 +321,7 @@ function upload(d) {           // the paints get their slots, the tables go to t
   gl.bindVertexArray(null);
   gl.bindBuffer(gl.ARRAY_BUFFER, v); gl.bufferData(gl.ARRAY_BUFFER, d.vb, gl.STATIC_DRAW);
   gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, e); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, d.ix, gl.STATIC_DRAW);
-  return { v, e, type: wide === 4 ? gl.UNSIGNED_INT : gl.UNSIGNED_SHORT, wide, range: d.range, ni: d.ni, lo: d.lo, size: d.size, dim: d.dim || d.size, hb: d.hb, top: d.top, strips: d.strips,
+  return { v, e, type: wide === 4 ? gl.UNSIGNED_INT : gl.UNSIGNED_SHORT, wide, range: d.range, ni: d.ni, lo: d.lo, size: d.size, dim: d.dim || d.size, hb: d.hb, top: d.top, strips: d.strips, hawse: d.hawse,
     bytes: d.vb.byteLength + d.ix.byteLength, users: 0 };
 }
 function decodeMesh(raw) {     // the layout is written by encode in viewer_gen.py
@@ -484,7 +484,7 @@ function drawModel(p, m, fams) {
       if (!bound) { gl.bindVertexArray(g.vao); gl.uniform3fv(p.u.uLo, g.mesh.lo); gl.uniform3fv(p.u.uSize, g.mesh.size); bound = true; }
       gl.drawElementsInstanced(gl.TRIANGLES, n, g.mesh.type, from * g.mesh.wide, g.shown);
     };
-    if (fams === "all") draw(0, r[0][1] + r[1][1]); else for (const f of fams) draw(r[f][0], r[f][1]);
+    if (fams === "all") draw(0, r[0][1] + r[1][1]); else if (fams === "glass too") draw(0, g.mesh.ni); else for (const f of fams) draw(r[f][0], r[f][1]);
   }
 }
 
@@ -585,17 +585,19 @@ let L = 100, fov = 0.56, W = 1, H = 1, dpr = 1, scaleDown = 1;
 let aside = 0, lift = 0;       // how far the middle of the view stands right of and above the window's, in half widths and heights: clear of a panel
 cam.goal = { yaw: 0, pitch: 0.3, dist: 300, at: [0, 5, 0] };
 function eyeOf(c) { const p = Math.cos(c.pitch); return V.add(c.at, V.mul([Math.sin(c.yaw) * p, Math.sin(c.pitch), -Math.cos(c.yaw) * p], c.dist)); }
+function lowest() { return 1.2 * Math.min(1, L / 60); }      // the eye keeps this high over the sea
 function clampCam(c) {
   const f = current && current.f, up = 1.553;
-  c.dist = Math.min(Math.max(c.dist, Math.max(L * 0.006, 0.7)), L * 5);
+  c.dist = Math.min(Math.max(c.dist, nearest()), L * 5);
   const wet = !f || (state.water && !f.air);
   c.pitch = Math.min(Math.max(c.pitch, wet ? 0.004 : -1.45), up);
   if (f) {
     const b = f.box, m = 0.15 * L;
     for (let k = 0; k < 3; k++) c.at[k] = Math.min(Math.max(c.at[k], b[k] - (k === 1 ? 0 : m)), b[k] + b[k + 3] + (k === 1 ? 0 : m));
-    if (wet) { c.at[1] = Math.max(c.at[1], 0); const lift = c.at[1] + Math.sin(c.pitch) * c.dist; if (lift < 1.2 * Math.min(1, L / 60)) c.pitch = Math.asin(Math.min((1.2 * Math.min(1, L / 60) - c.at[1]) / c.dist, 0.99)); }
+    if (wet) { c.at[1] = Math.max(c.at[1], 0); if (c.at[1] + Math.sin(c.pitch) * c.dist < lowest()) c.pitch = Math.asin(Math.min((lowest() - c.at[1]) / c.dist, 0.99)); }
   }
 }
+function chosen() { const b = document.querySelector('[data-cam][aria-pressed="true"]'); return b ? b.dataset.cam : ""; }      // the view whose button is on
 let framed = null;
 // Another fit of the same ship keeps the part one looks at; a ship of another size is shown whole, from the same side.
 function frameFit(f, keep) {
@@ -603,7 +605,7 @@ function frameFit(f, keep) {
   framed = f;
   L = Math.max(f.box[3], f.box[5]);
   if (!keep) return;
-  if (Math.abs(L / old - 1) > 0.03) { g.at = middle(f); g.dist = Math.max(g.dist * L / old, farOff("q", f)); }
+  if (Math.abs(L / old - 1) > 0.03) { g.at = middle(f); g.dist = Math.max(g.dist * L / old, farOff(chosen() || "q", f)); }
   else if (V.len(V.sub(g.at, middle(was))) < 0.02 * L) { g.at = middle(f); g.dist *= L / old; }
   Object.assign(cam, { dist: g.dist, at: g.at.slice() });
 }
@@ -615,7 +617,8 @@ function middle(f) {
 function farOff(kind, f) {      // the distance from which all of a model is in the picture
   const air = f.air, narrow = W < H ? Math.min(2.1, 1.05 * H / W) : 1, wide = Math.max(1, 1.5 / (W / H)) * (W < H ? 0.82 : 1);
   const k = { q: air ? 1.42 : 1.28, r: air ? 1.42 : 1.28, s: air ? 1.55 : 1.42, t: air ? 1.9 : 1.55 }[kind];
-  return k * L * (kind === "q" || kind === "r" ? Math.sqrt(wide * narrow) * (W < H && !air ? 0.86 : 1) : wide);
+  const room = aside > 0 ? Math.max(1, 1.45 * H / (W * (1 - aside))) : 1;      // beside a panel
+  return room * k * L * (kind === "q" || kind === "r" ? Math.sqrt(wide * narrow) * (W < H && !air ? 0.86 : 1) : wide);
 }
 function setCam(kind, jump) {
   const f = current ? current.f : FITS[0], air = f.air;
@@ -632,16 +635,65 @@ function pressed(group, kind) { for (const b of document.querySelectorAll("[data
 const fingers = new Map();
 let lastTap = 0, moved = 0;
 function basis(c) { const z = V.norm(V.sub(eyeOf(c), c.at)), x = V.norm(V.cross([0, 1, 0], z)); return [x, V.cross(z, x), z]; }
-function pan(dx, dy) { const [x, y] = basis(cam.goal), k = cam.goal.dist * 2 * Math.tan(fov / 2) / canvas.clientHeight; cam.goal.at = V.add(cam.goal.at, V.add(V.mul(x, -dx * k), V.mul(y, dy * k))); }
-function zoom(k, px, py) {     // towards what lies under the pointer
-  const g = cam.goal, old = g.dist;
-  g.dist *= k; clampCam(g);
-  if (px !== undefined && k < 1) { const f = 1 - g.dist / old, r = canvas.getBoundingClientRect(); pan((r.width / 2 * (1 + aside) - (px - r.left)) * f * old / g.dist, (r.height / 2 * (1 - lift) - (py - r.top)) * f * old / g.dist); }
+function pan(dx, dy, far = cam.goal.dist) { const [x, y] = basis(cam.goal), k = far * 2 * Math.tan(fov / 2) / canvas.clientHeight; cam.goal.at = V.add(cam.goal.at, V.add(V.mul(x, -dx * k), V.mul(y, dy * k))); }
+function nearest() { return Math.max(L * 0.006, 0.7); }
+// The point of the model at a place in the window, or null: a cockpit's glass counts, and for the hull under water the
+// ship's side above that place is taken. With the hull drawn as glass the loads in it come first.
+function pointAt(px, py, again) {
+  if (!current) return null;
+  const r = canvas.getBoundingClientRect(), nx = (px - r.left) / r.width * 2 - 1, ny = 1 - (py - r.top) / r.height * 2, m = matrices();
+  const one = new Float32Array([1e3, 0, 0, 0, 0, 1e3, 0, 0, 0, 0, 1, 0, -nx * 1e3, -ny * 1e3, 0, 1]), vp = matMul(one, m.vp), c = new Uint8Array(4);
+  for (const q of scene()) if (q.dirty) placeParts(q);
+  for (const set of ghost && cargo ? [solid(), scene()] : [scene()]) {
+    const p = use("pick");
+    gl.bindFramebuffer(gl.FRAMEBUFFER, pickFbo);
+    gl.viewport(0, 0, 1, 1);
+    gl.enable(gl.DEPTH_TEST); gl.depthMask(true); gl.disable(gl.BLEND);
+    gl.clearColor(1, 1, 1, 1);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.uniformMatrix4fv(p.u.uM, false, vp);
+    drawAll(p, set, "glass too");
+    gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, c);
+    const d = (c[0] / 255 + c[1] / 255 / 255 + c[2] / 255 / 65025) * 4000;
+    if (c[0] === 255 || d > L * 12) continue;
+    const [x, y, z] = basis(cam), t = Math.tan(fov / 2), e = eyeOf(cam), ray = V.sub(V.add(V.mul(x, (nx - aside) * t * W / H), V.mul(y, (ny - lift) * t)), z);
+    const hit = V.add(e, V.mul(ray, d));
+    if (hit[1] > -0.05 || !state.water || current.f.air) return hit;
+    if (again) return null;
+    const q = [hit[0], 0.5, hit[2]], at = i => m.vp[i] * q[0] + m.vp[4 + i] * q[1] + m.vp[8 + i] * q[2] + m.vp[12 + i];
+    return pointAt(r.left + (at(0) / at(3) + 1) * r.width / 2, r.top + (1 - at(1) / at(3)) * r.height / 2, true);
+  }
+  return null;
 }
+// What a zoom goes to: the model under the pointer, else what stands in the middle of the view. Kept while the zoom lasts.
+let aim = { t: -1e9 };
+function aimAt(px, py) {
+  const r = canvas.getBoundingClientRect(), t = performance.now(), mx = r.left + r.width / 2 * (1 + aside), my = r.top + r.height / 2 * (1 - lift);
+  const x = px === undefined ? mx : px, y = py === undefined ? my : py;
+  if (t - aim.t > 400 || Math.hypot(x - aim.x, y - aim.y) > 12) aim = { p: pointAt(x, y) || pointAt(mx, my), x, y };
+  aim.t = t;
+  return aim.p;
+}
+function wayTo(p) { return V.dot(V.sub(eyeOf(cam.goal), p), basis(cam.goal)[2]); }
+// The eye goes to k times its way from p, a point that keeps its place in the picture. So a zoom ends in front of the
+// model's own surface, and never in the sea behind it or inside the hull.
+function zoomTo(p, k) {
+  const g = cam.goal, low = nearest(), y = (p || g.at)[1], h = eyeOf(g)[1];
+  let q = Math.min(Math.max(g.dist * k, low), L * 5) / g.dist;
+  if (p && q < 1) q = Math.max(q, Math.min(1, 0.7 * low / Math.max(wayTo(p), 1e-3)));
+  // Down at the sea it ends where the eye would dip under: the view must not tip over to stay dry.
+  if (q < 1 && state.water && !(current && current.f.air) && y < lowest() && h > y) q = Math.max(q, Math.min(1, (lowest() - y) / (h - y)));
+  g.dist *= q;
+  if (p) g.at = V.add(p, V.mul(V.sub(g.at, p), q));
+  clampCam(g);
+}
+function zoom(k, px, py) { zoomTo(k < 1 ? aimAt(px, py) : null, k); }
+let pinch = null;              // the point of the model between two fingers
 canvas.addEventListener("pointerdown", e => {
   canvas.setPointerCapture(e.pointerId);
   fingers.set(e.pointerId, { x: e.clientX, y: e.clientY, b: e.button, sx: e.clientX, sy: e.clientY });
   if (fingers.size === 1) moved = 0;
+  if (fingers.size === 2) { const [a, b] = [...fingers.values()], r = canvas.getBoundingClientRect(); pinch = pointAt((a.x + b.x) / 2, (a.y + b.y) / 2) || pointAt(r.left + r.width / 2, r.top + r.height / 2); }
 });
 canvas.addEventListener("pointermove", e => {
   const f = fingers.get(e.pointerId);
@@ -653,8 +705,8 @@ canvas.addEventListener("pointermove", e => {
     else { const k = 3.4 / Math.min(canvas.clientHeight, 900); g.yaw -= dx * k; g.pitch += dy * k; }
   } else if (fingers.size === 2) {
     const [a, b] = [...fingers.values()], o = f === a ? b : a, d0 = Math.hypot(f.x - o.x, f.y - o.y), d1 = Math.hypot(e.clientX - o.x, e.clientY - o.y);
-    pan(dx / 2, dy / 2);
-    if (d0 > 8 && d1 > 8) { const k = d0 / d1; g.dist *= k; }
+    pan(dx / 2, dy / 2, pinch ? Math.max(wayTo(pinch), 0.1) : g.dist);
+    if (d0 > 8 && d1 > 8) zoomTo(pinch, d0 / d1);
   }
   f.x = e.clientX; f.y = e.clientY;
   clampCam(g);
@@ -678,22 +730,10 @@ canvas.addEventListener("keydown", e => {
   if (k) { k(); clampCam(g); e.preventDefault(); pressed("cam", ""); wake(); }
 });
 function lookAt(px, py) {      // the point on the model under a double click becomes the point turned about
-  if (!current) return;
-  const r = canvas.getBoundingClientRect(), nx = (px - r.left) / r.width * 2 - 1, ny = 1 - (py - r.top) / r.height * 2, m = matrices();
-  const one = new Float32Array([1e3, 0, 0, 0, 0, 1e3, 0, 0, 0, 0, 1, 0, -nx * 1e3, -ny * 1e3, 0, 1]), p = use("pick");
-  gl.bindFramebuffer(gl.FRAMEBUFFER, pickFbo);
-  gl.viewport(0, 0, 1, 1);
-  gl.enable(gl.DEPTH_TEST); gl.depthMask(true); gl.disable(gl.BLEND);
-  gl.clearColor(1, 1, 1, 1);
-  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-  gl.uniformMatrix4fv(p.u.uM, false, matMul(one, m.vp));
-  drawAll(p, scene(), "all");
-  const c = new Uint8Array(4);
-  gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, c);
-  const d = (c[0] / 255 + c[1] / 255 / 255 + c[2] / 255 / 65025) * 4000;
-  if (c[0] === 255 || d > L * 12) return;
-  const [x, y, z] = basis(cam), t = Math.tan(fov / 2), ray = V.sub(V.add(V.mul(x, (nx - aside) * t * W / H), V.mul(y, (ny - lift) * t)), z);
-  cam.goal.at = V.add(eyeOf(cam), V.mul(ray, d));
+  const p = pointAt(px, py);
+  if (!p) return;
+  const d = V.dot(V.sub(eyeOf(cam), p), basis(cam)[2]);
+  cam.goal.at = p;
   cam.goal.dist = Math.min(cam.goal.dist, Math.max(d * 0.45, L * 0.03));
   clampCam(cam.goal);
   pressed("cam", "");
@@ -730,7 +770,7 @@ function resize() {
   wake();
 }
 function matrices() {
-  const e = eyeOf(cam), [x, y, z] = basis(cam), n = Math.max(cam.dist * 0.012, 0.03), v = viewMat(e, x, y, z), p = perspective(fov, W / H, n, 45000);
+  const e = eyeOf(cam), [x, y, z] = basis(cam), n = Math.max(cam.dist * 0.012, 0.03), v = viewMat(e, x, y, z), p = perspective(fov, W / H, n, 320000);
   p[8] = -aside; p[9] = -lift;
   return { e, v, vp: matMul(p, v), n };
 }
@@ -754,6 +794,7 @@ function fillFrame(vw, vh, m) {
   const to = V.norm(V.sub(cam.at, eyeOf(cam))), back = Math.max(0, to[0] * light.s[0] + to[2] * light.s[2]);
   frame.set([...light.body, light.exposure * (1 + 0.55 * back)], 148);
   frame.set([vw, vh, quality, quality > 0.5 && sea ? 1 : 0], 152);
+  frame.set(f.hawse ? [f.hawse[0], f.hawse[1], 1, 0] : [0, 0, 0, 0], 156);
   gl.bindBuffer(gl.UNIFORM_BUFFER, frameBuf);
   gl.bufferSubData(gl.UNIFORM_BUFFER, 0, frame);
 }
@@ -841,6 +882,7 @@ function render() {
   gl.bindVertexArray(emptyVao);
   gl.drawArrays(gl.TRIANGLES, 0, 3);
   bindTex(UNIT.uHdr, gl.TEXTURE_2D, null);
+  if (bare) unveil();
 }
 function wake() { still = 0; }
 function tick(now) {
@@ -902,6 +944,7 @@ function hullLine(f, mesh) {   // the shell's outline at the waterline and its d
   const t = new Float32Array(512), hb = f.hb || (mesh && mesh.hb), top = f.top || (mesh && mesh.top);
   if (hb && !f.air) for (let i = 0; i < 256; i++) { t[i * 2] = hb[i]; t[i * 2 + 1] = top[i]; }
   if (mesh && mesh.strips) f.strips = true;
+  if (mesh && mesh.hawse) f.hawse = mesh.hawse;
   gl.activeTexture(gl.TEXTURE0 + UNIT.uHull);
   gl.bindTexture(gl.TEXTURE_2D, hullTex);
   gl.texImage2D(gl.TEXTURE_2D, 0, gl.RG16F, 256, 1, 0, gl.RG, gl.FLOAT, t);
@@ -938,7 +981,7 @@ async function show(id) {
     m.tell = null;
     if (wanted !== id) return;
     makeRoom();
-    if (m.lost) say("Some parts did not load. Reload the page to try again.", true); else say("");
+    verdict();
     coming = false;
     ahead();
   } catch (e) {
@@ -988,7 +1031,9 @@ function slider(id, key, text) {
 const FROM = ["the bow", "the starboard bow", "the starboard beam", "the starboard quarter", "the stern", "the port quarter", "the port beam", "the port bow"];
 slider("sunUp", "sunUp", v => v + "°");
 slider("sunFrom", "sunFrom", v => "from " + FROM[Math.round(v / 45) % 8]);
-if (window.innerWidth < 760) { $("spec").open = false; $("lightBox").open = false; }
+if (matchMedia("(max-width: 760px), (max-height: 500px)").matches) {      // as in viewer.css: a phone, upright or on its side
+  $("spec").open = false; $("lightBox").open = false;
+}
 
 window.addEventListener("resize", resize);
 canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); hold = true; say("The graphics were reset. Reload the page."); });
@@ -997,6 +1042,9 @@ canvas.addEventListener("webglcontextrestored", () => {      // a phone takes th
   try { last = +sessionStorage.getItem("pfReset") || 0; sessionStorage.setItem("pfReset", String(Date.now())); } catch (e) { return; }
   if (Date.now() - last > 60000) location.reload();
 });
+// The last word on what is on show: nothing when all of it is there.
+let short = false;             // some loads of the loading page are missing
+function verdict() { say(current && current.lost ? "Some parts did not load. Reload the page to try again." : short ? "Some loads did not load. Reload the page to try again." : "", true); }
 // What the loading page (planner.js) asks of the viewer.
 let loads = 0;
 const View = {
@@ -1006,7 +1054,14 @@ const View = {
   hide(path, yes) { if (yes) off.add(path); else off.delete(path); if (current) current.dirty = true; wake(); },
   ghost(yes) { ghost = yes; wake(); },
   // The pixels covered at the left and at the bottom of the window, less those at the top.
-  aside(left, bottom) { aside = left / Math.max(window.innerWidth, 1); lift = bottom / Math.max(window.innerHeight, 1); wake(); },
+  // A view chosen by its button is framed again in what is left.
+  aside(left, bottom) {
+    const a = left / Math.max(window.innerWidth, 1), l = bottom / Math.max(window.innerHeight, 1);
+    if (a === aside && l === lift) return;
+    aside = a; lift = l;
+    if (current && chosen()) setCam(chosen(), true);
+    wake();
+  },
   look(at, eye) {
     const d = V.sub(eye, at), r = V.len(d);
     cam.goal = { yaw: Math.atan2(d[0], -d[2]), pitch: Math.asin(d[1] / r), dist: r, at: at.slice() };
@@ -1015,12 +1070,14 @@ const View = {
     pressed("cam", "");
     wake();
   },
+  short(yes) { if (yes === short) return; short = yes; if (!coming) verdict(); },
   // list: [{ id, at: [x, y, z], out }], out: not to be drawn. The old load stays until the whole new one is here.
+  // Returns how many of its meshes did not come, or null when another load was asked for meanwhile.
   async stow(list) {
     const n = ++loads;
-    if (!list.length) { if (cargo) release(cargo); cargo = null; wake(); return true; }
+    if (!list.length) { if (cargo) release(cargo); cargo = null; wake(); return 0; }
     const all = await Promise.all(list.map(l => treeOf(l.id)));
-    if (n !== loads) return false;
+    if (n !== loads) return null;
     const nodes = [], cuts = {};
     list.forEach((l, i) => {
       const r = "L" + i;
@@ -1032,20 +1089,38 @@ const View = {
     });
     const c = assemble(nodes, k => cuts[k.mesh] || null);
     c.n = n;
-    await c.all.catch(e => { console.error(e); });
-    if (n !== loads) { release(c); return false; }
+    let bad = 0;
+    await c.all.catch(e => { bad++; console.error(e); });
+    if (n !== loads) { release(c); return null; }
     if (cargo) release(cargo);
     cargo = c;
     wake();
-    return true;
+    return bad + c.lost;
   },
   leaveOut(test) { if (cargo) { for (const k of cargo.nodes) if (k.load !== undefined) k.vis = !test(k.load); cargo.dirty = true; wake(); } },
 };
+// The page's small picture of its first model stands in the view until that model is drawn, or for good if it cannot be.
+let stillPic = null;
+function hangStill() {
+  if (!SITE) return;
+  stillPic = new Image();
+  stillPic.className = "still"; stillPic.alt = "";
+  stillPic.src = ROOT + "thumbs/" + location.pathname.replace(/\/(index\.html)?$/, "").split("/").pop() + ".png";
+  canvas.after(stillPic);
+}
+let bare = true;               // nothing drawn yet: the canvas, which would be black, is not shown
+canvas.classList.add("bare");
+function unveil() {
+  bare = false;
+  canvas.classList.remove("bare");
+  if (stillPic) stillPic.remove();
+  stillPic = null;
+}
 if (!gl) {
   // No WebGL 2: the page's data and a still picture of the model.
   say("This browser or device cannot show the 3D view: WebGL 2 is missing or switched off. A current Chrome, Edge, Firefox or Safari shows it.");
   statusEl.classList.add("flat");
-  if (SITE) { const i = new Image(); i.className = "still"; i.alt = ""; i.src = ROOT + "thumbs/" + location.pathname.replace(/\/(index\.html)?$/, "").split("/").pop() + ".png"; canvas.after(i); }
+  hangStill();
   show(FITS[0].id);
 }
 if (gl) {
@@ -1053,7 +1128,9 @@ if (gl) {
   resize();
   // "#takao" in the address opens that model.
   const asked = () => FITS.find(f => "#" + f.id === location.hash);
-  show((asked() || FITS[0]).id);
+  const first = asked() || FITS[0];
+  if (first === FITS[0]) hangStill();
+  show(first.id);
   window.addEventListener("hashchange", () => { const f = asked(); if (f && f.id !== wanted) show(f.id); });
   requestAnimationFrame(tick);
 }

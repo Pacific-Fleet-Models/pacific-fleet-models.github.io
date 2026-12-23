@@ -4,6 +4,7 @@
 (() => {
   const seg = (label, inner, id) => '<div class="seg" role="group" aria-label="' + label + '"' + (id ? ' id="' + id + '"' : "") + ">" + inner + "</div>";
   const air = !!CONFIG.air;
+  document.body.classList.toggle("air", air);
   document.querySelector(".bar").insertAdjacentHTML("beforeend",
     seg("Model", "", "fits") +
     seg("Camera", '<button data-cam="q" aria-pressed="false">' + (air ? "Nose" : "Bow") + ' quarter</button><button data-cam="r" aria-pressed="false">' + (air ? "Tail" : "Stern") + ' quarter</button>' +

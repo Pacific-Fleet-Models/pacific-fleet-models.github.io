@@ -5,7 +5,7 @@
 "use strict";
 const GLB = (() => {
   const HB = 256;                                                       // stations in the waterline outline
-  const STREAKS = new Set(["PF_paint_4D3629", "PF_paint_262E38"]);      // ShipDetails.RUST and GRIME
+  const RUST = "PF_paint_4D3629", STREAKS = new Set([RUST, "PF_paint_262E38"]);      // ShipDetails.RUST and GRIME
   const TYPES = { 5120: Int8Array, 5121: Uint8Array, 5122: Int16Array, 5123: Uint16Array, 5125: Uint32Array, 5126: Float32Array };
   const WIDTH = { SCALAR: 1, VEC2: 2, VEC3: 3, VEC4: 4 };
   const family = name => { const k = (/^PF_([a-z]+)_/.exec(name) || [0, "paint"])[1]; return k === "hull" ? 0 : k === "glass" ? 2 : 1; };
@@ -61,8 +61,8 @@ const GLB = (() => {
   }
 
   // The triangles without the strips ShipDetails.streak lays on a hull's side for rust and grime: the paint shader draws
-  // those stains. no_streaks in viewer_gen.py is the same sum.
-  function noStreaks(p, X, base) {
+  // those stains. no_streaks in viewer_gen.py is the same sum. The boxes of the strips left out go on the end of gone.
+  function noStreaks(p, X, base, gone) {
     const n = p.P.n, ids = new Int32Array(n), at = new Map(), up = [];
     const root = a => { while (up[a] !== a) { up[a] = up[up[a]]; a = up[a]; } return a; };
     for (let i = 0; i < n; i++) {
@@ -80,12 +80,20 @@ const GLB = (() => {
       else { if (x < b[0]) b[0] = x; if (x > b[1]) b[1] = x; if (y < b[2]) b[2] = y; if (y > b[3]) b[3] = y; if (z < b[4]) b[4] = z; if (z > b[5]) b[5] = z; }
     }
     const drop = new Set();
-    for (const [r, b] of box) { const h = b[3] - b[2], w = b[5] - b[4]; if (h > 0.35 && w < 0.65 && w < 0.5 * h && b[1] - b[0] < 0.05 + 0.75 * h && b[0] > 0.3) drop.add(r); }
+    for (const [r, b] of box) { const h = b[3] - b[2], w = b[5] - b[4]; if (h > 0.35 && w < 0.65 && w < 0.5 * h && b[1] - b[0] < 0.05 + 0.75 * h && b[0] > 0.3) { drop.add(r); gone.push(b); } }
     if (!drop.size) return I;
     const out = new Uint32Array(I.length);
     let k = 0;
     for (let t = 0; t < I.length; t += 3) if (!drop.has(root(ids[I[t]]))) { out[k++] = I[t]; out[k++] = I[t + 1]; out[k++] = I[t + 2]; }
     return out.subarray(0, k);
+  }
+
+  // Where the anchors hang: the recipes lay a rust strip under each, three times as wide as those under the scuppers and on
+  // both sides at the same place. [z, y] of the pipe's mouth, or null when the model does not say.
+  function pipes(gone, z0, z1) {
+    const at = gone.filter(b => b[5] - b[4] > 0.27 && b[4] < z0 + 0.14 * (z1 - z0)).sort((a, b) => b[5] - b[4] - a[5] + a[4]);
+    const a = at.find(b => at.some(c => c !== b && Math.abs(c[4] - b[4]) < 0.05 && Math.abs(c[3] - b[3]) < 0.05));
+    return a ? [(a[4] + a[5]) / 2, a[3] + 0.5] : null;
   }
 
   // At HB stations from z0 to z1: the hull's half breadth at the waterline and the height of its deck edge, metres.
@@ -145,8 +153,9 @@ const GLB = (() => {
     const dim = [0, 1, 2].map(a => hi[a] - lo[a]);
     let from = lo, size = dim.map(v => Math.max(v, 1e-6));
     if (whole) { from = t.map((v, a) => v - s[a] * 32768 / 32767); size = s.map(v => v * 65535 / 32767); }
+    const rust = [];
     let strips = 0;
-    if (cut) for (const p of prims) if (STREAKS.has(p.name)) p.I = noStreaks(p, X, p.base);
+    if (cut) for (const p of prims) if (STREAKS.has(p.name)) p.I = noStreaks(p, X, p.base, p.name === RUST ? rust : []);
     let ni = 0;
     for (const p of prims) ni += p.I.length;
     const vb = new ArrayBuffer(nv * 16), u16 = new Uint16Array(vb), u8 = new Uint8Array(vb), ix = nv > 65535 ? new Uint32Array(ni) : new Uint16Array(ni);
@@ -193,7 +202,7 @@ const GLB = (() => {
       }
     }
     const out = { vb, ix, nv, ni, range, lo: from, size, dim, prims: prims.map(p => ({ m: p.name, c: p.color, nv: p.P.n })), strips: strips >= 12 };
-    if (cut) [out.hb, out.top] = outline(prims, X, cut[0], cut[1]);
+    if (cut) { [out.hb, out.top] = outline(prims, X, cut[0], cut[1]); out.hawse = pipes(rust, cut[0], cut[1]); }
     return out;
   }
   async function load(url, cut, say, high) { return table(await gunzip(await bytes(url, say, high)), cut); }
