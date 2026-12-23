@@ -239,7 +239,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -292,8 +292,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T2",
 			"path": "Turrets/T2/Guns",
@@ -313,7 +313,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -366,8 +366,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T3",
 			"path": "Turrets/T3/Guns",
@@ -387,7 +387,7 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -439,9 +439,9 @@
 			"mesh": "north_carolina_1944_turret2_guns",
 			"name": "Guns",
 			"origin": [
-				-1.3953790984513206e-16,
-				1.35,
-				1.139413502262724
+				-3.110602869834277e-17,
+				1.93,
+				0.254
 			],
 			"parent": "Turrets/T4",
 			"path": "Turrets/T4/Guns",
@@ -461,7 +461,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -514,8 +514,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T5",
 			"path": "Turrets/T5/Guns",
@@ -535,7 +535,7 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -587,9 +587,9 @@
 			"mesh": "north_carolina_1944_turret2_guns",
 			"name": "Guns",
 			"origin": [
-				-1.3953790984513206e-16,
-				1.35,
-				1.139413502262724
+				-3.110602869834277e-17,
+				1.93,
+				0.254
 			],
 			"parent": "Turrets/T6",
 			"path": "Turrets/T6/Guns",
@@ -609,7 +609,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -662,8 +662,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T7",
 			"path": "Turrets/T7/Guns",
@@ -683,7 +683,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -736,8 +736,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T8",
 			"path": "Turrets/T8/Guns",
@@ -757,7 +757,7 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -809,9 +809,9 @@
 			"mesh": "north_carolina_1944_turret2_guns",
 			"name": "Guns",
 			"origin": [
-				-1.3953790984513206e-16,
-				1.35,
-				1.139413502262724
+				-3.110602869834277e-17,
+				1.93,
+				0.254
 			],
 			"parent": "Turrets/T9",
 			"path": "Turrets/T9/Guns",
@@ -831,7 +831,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -884,8 +884,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T10",
 			"path": "Turrets/T10/Guns",
@@ -905,7 +905,7 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -957,9 +957,9 @@
 			"mesh": "north_carolina_1944_turret2_guns",
 			"name": "Guns",
 			"origin": [
-				-1.3953790984513206e-16,
-				1.35,
-				1.139413502262724
+				-3.110602869834277e-17,
+				1.93,
+				0.254
 			],
 			"parent": "Turrets/T11",
 			"path": "Turrets/T11/Guns",
@@ -3344,7 +3344,7 @@
 			"name": "A31",
 			"origin": [
 				-13.4,
-				8.450000000000001,
+				8.5,
 				42.75425
 			],
 			"parent": "AA",
@@ -3490,7 +3490,7 @@
 			"name": "A33",
 			"origin": [
 				12.6,
-				9.05,
+				9.1,
 				-23.875749999999996
 			],
 			"parent": "AA",
@@ -3563,7 +3563,7 @@
 			"name": "A34",
 			"origin": [
 				12.6,
-				9.0,
+				9.05,
 				-20.544250000000005
 			],
 			"parent": "AA",
@@ -3855,7 +3855,7 @@
 			"name": "A38",
 			"origin": [
 				13.4,
-				8.450000000000001,
+				8.5,
 				42.75425
 			],
 			"parent": "AA",
@@ -4950,7 +4950,7 @@
 			"name": "A53",
 			"origin": [
 				-10.263007194244604,
-				8.450000000000001,
+				8.35,
 				79.95599999999999
 			],
 			"parent": "AA",
@@ -5023,7 +5023,7 @@
 			"name": "A54",
 			"origin": [
 				-10.263007194244604,
-				8.3,
+				8.35,
 				82.17699999999999
 			],
 			"parent": "AA",
@@ -5972,7 +5972,7 @@
 			"name": "A67",
 			"origin": [
 				10.263007194244604,
-				8.450000000000001,
+				8.35,
 				79.95599999999999
 			],
 			"parent": "AA",
@@ -6045,7 +6045,7 @@
 			"name": "A68",
 			"origin": [
 				10.263007194244604,
-				8.3,
+				8.35,
 				82.17699999999999
 			],
 			"parent": "AA",

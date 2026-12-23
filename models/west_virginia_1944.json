@@ -239,7 +239,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -292,8 +292,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T2",
 			"path": "Turrets/T2/Guns",
@@ -313,7 +313,7 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -365,9 +365,9 @@
 			"mesh": "west_virginia_1944_turret3_guns",
 			"name": "Guns",
 			"origin": [
-				-1.3953790984513206e-16,
-				1.35,
-				1.139413502262724
+				-3.110602869834277e-17,
+				1.93,
+				0.254
 			],
 			"parent": "Turrets/T3",
 			"path": "Turrets/T3/Guns",
@@ -387,7 +387,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -440,8 +440,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T4",
 			"path": "Turrets/T4/Guns",
@@ -461,7 +461,7 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -513,9 +513,9 @@
 			"mesh": "west_virginia_1944_turret3_guns",
 			"name": "Guns",
 			"origin": [
-				-1.3953790984513206e-16,
-				1.35,
-				1.139413502262724
+				-3.110602869834277e-17,
+				1.93,
+				0.254
 			],
 			"parent": "Turrets/T5",
 			"path": "Turrets/T5/Guns",
@@ -535,7 +535,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -588,8 +588,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T6",
 			"path": "Turrets/T6/Guns",
@@ -609,7 +609,7 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -661,9 +661,9 @@
 			"mesh": "west_virginia_1944_turret3_guns",
 			"name": "Guns",
 			"origin": [
-				-1.3953790984513206e-16,
-				1.35,
-				1.139413502262724
+				-3.110602869834277e-17,
+				1.93,
+				0.254
 			],
 			"parent": "Turrets/T7",
 			"path": "Turrets/T7/Guns",
@@ -683,7 +683,7 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -736,8 +736,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-1.139413502262724
+				1.93,
+				-0.254
 			],
 			"parent": "Turrets/T8",
 			"path": "Turrets/T8/Guns",
@@ -757,7 +757,7 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.6575999999999995,
+				"barrel_len": 4.43,
 				"barrel_r": 0.2,
 				"barrels": 2
 			},
@@ -809,9 +809,9 @@
 			"mesh": "west_virginia_1944_turret3_guns",
 			"name": "Guns",
 			"origin": [
-				-1.3953790984513206e-16,
-				1.35,
-				1.139413502262724
+				-3.110602869834277e-17,
+				1.93,
+				0.254
 			],
 			"parent": "Turrets/T9",
 			"path": "Turrets/T9/Guns",
@@ -3343,7 +3343,7 @@
 			"name": "A32",
 			"origin": [
 				8.91721375,
-				7.75,
+				7.800000000000001,
 				-51.472874999999995
 			],
 			"parent": "AA",

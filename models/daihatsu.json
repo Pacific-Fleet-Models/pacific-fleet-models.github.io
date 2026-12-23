@@ -1,0 +1,83 @@
+{
+	"aabb": [
+		-1.8712457104899207,
+		-0.6870000011345009,
+		-7.381014196437958,
+		3.7424914209798414,
+		3.6420000011345004,
+		14.821014196437957
+	],
+	"catalog": "landing_craft_models",
+	"id": "daihatsu",
+	"nodes": [
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"name": "Daihatsu",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "daihatsu_mesh",
+			"name": "Model",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "",
+			"path": "Model",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "daihatsu_part_ramp",
+			"name": "Ramp",
+			"origin": [
+				0.0,
+				0.66,
+				-6.575
+			],
+			"parent": "",
+			"path": "Ramp",
+			"visible": true
+		}
+	],
+	"scene": "pfkit:daihatsu"
+}

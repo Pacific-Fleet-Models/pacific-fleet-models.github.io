@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Landing Ships and Craft: US amphibious ships, from the LST to the LCT, with a loading planner and dry dock pictures">
+<meta name="description" content="Landing Ships and Craft: US amphibious ships and craft, from the LST to the LCVP, with a loading planner and dry dock pictures">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <title>Landing Ships and Craft</title>
 <link rel="stylesheet" href="../viewer/viewer.css?v=a96363ff">
@@ -15,7 +15,7 @@
 
 <div class="bar">
   <a class="back" href="../">&larr; All ships</a>
-  <h1>Landing Ships and Craft <small>US amphibious ships, from the LST to the LCT</small></h1>
+  <h1>Landing Ships and Craft <small>US amphibious ships and craft, from the LST to the LCVP</small></h1>
 </div>
 <div class="status" id="status" role="status">Loading…</div>
 <noscript><div class="status">The 3D view needs JavaScript.</div></noscript>
@@ -25,10 +25,12 @@ const CONFIG = {"fits": [
 {"id": "lst", "label": "LST", "title": "Landing Ships and Craft, LST", "rows": [["AA", "6 × 40 mm (2 twin, 2 single); 10 × 20 mm (10 single)"], ["Radar", "18 km"], ["Speed", "11.6 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "99.97 × 15.24 m, 4,080 t"]], "note": "LST-1 class, Landing Ship Tank", "length": 100.35, "tris": 143659, "kb": 981, "weld": true},
 {"id": "lsd", "label": "LSD", "title": "Landing Ships and Craft, LSD", "rows": [["Main", "1 × 5\" (1 single)"], ["AA", "12 × 40 mm (2 quad, 2 twin); 16 × 20 mm (16 single)"], ["Radar", "20 km"], ["Speed", "15 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "139.5 × 22 m, 7,930 t"]], "note": "Ashland class dock landing ship (LSD)", "length": 139.5, "tris": 147509, "kb": 963, "weld": true},
 {"id": "lsm", "label": "LSM", "title": "Landing Ships and Craft, LSM", "rows": [["AA", "2 × 40 mm (1 twin); 4 × 20 mm (4 single)"], ["Radar", "none"], ["Speed", "13 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "62 × 10.5 m, 1,095 t"]], "note": "LSM, Landing Ship Medium", "length": 63.54, "tris": 87575, "kb": 616, "weld": true},
-{"id": "lsm_r", "label": "LSM(R)", "title": "Landing Ships and Craft, LSM(R)", "rows": [["Main", "85 × 5\" (85 single)"], ["Secondary", "1 × 5\" (1 single)"], ["AA", "2 × 40 mm (2 single); 3 × 20 mm (3 single)"], ["Radar", "12 km"], ["Speed", "13 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "62 × 10.5 m, 1,000 t"]], "note": "LSM(R) rocket ship", "length": 62.03, "tris": 10081, "kb": 94, "weld": true},
-{"id": "lci", "label": "LCI(L)", "title": "Landing Ships and Craft, LCI(L)", "rows": [["AA", "5 × 20 mm (5 single)"], ["Radar", "none"], ["Speed", "16 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "48.3 × 7.2 m, 387 t"]], "note": "LCI(L), Landing Craft Infantry", "length": 48.33, "tris": 14533, "kb": 89, "weld": true},
-{"id": "lci_g", "label": "LCI(G)", "title": "Landing Ships and Craft, LCI(G)", "rows": [["Main", "10 × 4.5\" (10 single)"], ["Secondary", "2 × 40 mm (2 single)"], ["AA", "4 × 20 mm (4 single)"], ["Radar", "none"], ["Speed", "15 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "48.3 × 7.2 m, 387 t"]], "note": "LCI(G) gunboat", "length": 48.33, "tris": 12485, "kb": 110, "weld": true},
-{"id": "lct", "label": "LCT", "title": "Landing Ships and Craft, LCT", "rows": [["AA", "2 × 20 mm (2 single)"], ["Radar", "none"], ["Speed", "8 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "36.3 × 9.4 m, 309 t"]], "note": "LCT Mk 6, Landing Craft Tank", "length": 36.66, "tris": 34516, "kb": 268, "weld": true}
+{"id": "lsm_r", "label": "LSM(R)", "title": "Landing Ships and Craft, LSM(R)", "rows": [["Main", "85 × 5\" (85 single)"], ["Secondary", "1 × 5\" (1 single)"], ["AA", "2 × 40 mm (2 single); 3 × 20 mm (3 single)"], ["Radar", "12 km"], ["Speed", "13 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "62 × 10.5 m, 1,000 t"]], "note": "LSM(R) rocket ship", "length": 62.71, "tris": 317683, "kb": 2621, "weld": true},
+{"id": "lci", "label": "LCI(L)", "title": "Landing Ships and Craft, LCI(L)", "rows": [["AA", "5 × 20 mm (5 single)"], ["Radar", "none"], ["Speed", "16 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "48.3 × 7.2 m, 387 t"]], "note": "LCI(L), Landing Craft Infantry", "length": 49.08, "tris": 75721, "kb": 645, "weld": true},
+{"id": "lci_g", "label": "LCI(G)", "title": "Landing Ships and Craft, LCI(G)", "rows": [["Main", "10 × 4.5\" (10 single)"], ["Secondary", "2 × 40 mm (2 single)"], ["AA", "4 × 20 mm (4 single)"], ["Radar", "none"], ["Speed", "15 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "48.3 × 7.2 m, 387 t"]], "note": "LCI(G) gunboat", "length": 49.08, "tris": 147187, "kb": 1158, "weld": true},
+{"id": "lct", "label": "LCT", "title": "Landing Ships and Craft, LCT", "rows": [["AA", "2 × 20 mm (2 single)"], ["Radar", "none"], ["Speed", "8 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "36.3 × 9.4 m, 309 t"]], "note": "LCT Mk 6, Landing Craft Tank", "length": 36.66, "tris": 34516, "kb": 268, "weld": true},
+{"id": "lcvp", "label": "LCVP", "title": "Landing Ships and Craft, LCVP", "rows": [["Guns", "2 × .30 cal (2 single)"], ["Load", "36 men, or a jeep, or 3.7 t of stores"], ["Crew", "4"], ["Speed", "9 kn loaded"], ["Size", "10.9 × 3.2 m"]], "note": "LCVP, the Higgins boat that took men from the transports to the beach", "length": 10.91, "tris": 43215, "kb": 418, "weld": true, "wood": true},
+{"id": "lcm3", "label": "LCM(3)", "title": "Landing Ships and Craft, LCM(3)", "rows": [["Guns", "2 × .50 cal (2 single)"], ["Load", "one 30-ton tank, or 60 men, or 27 t of stores"], ["Crew", "4"], ["Speed", "8.5 kn loaded"], ["Size", "15.2 × 4.3 m"]], "note": "LCM(3), Landing Craft Mechanized, for a tank or a truck", "length": 15.24, "tris": 48353, "kb": 429, "weld": true}
 ]};
 </script>
 <script src="../viewer/page.js?v=a96363ff"></script>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Japanese Minecraft and Landing Ships: Okinoshima, W-19, the No. 13 submarine chaser, and the fast transports and landing ships">
+<meta name="description" content="Japanese Minecraft and Landing Ships: Okinoshima, W-19, the No. 13 submarine chaser, the fast transports and landing ships, and the Daihatsu">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <title>Japanese Minecraft and Landing Ships</title>
 <link rel="stylesheet" href="../viewer/viewer.css?v=a96363ff">
@@ -14,7 +14,7 @@
 
 <div class="bar">
   <a class="back" href="../">&larr; All ships</a>
-  <h1>Japanese Minecraft and Landing Ships <small>Okinoshima, W-19, the No. 13 submarine chaser, and the fast transports and landing ships</small></h1>
+  <h1>Japanese Minecraft and Landing Ships <small>Okinoshima, W-19, the No. 13 submarine chaser, the fast transports and landing ships, and the Daihatsu</small></h1>
 </div>
 <div class="status" id="status" role="status">Loading…</div>
 <noscript><div class="status">The 3D view needs JavaScript.</div></noscript>
@@ -22,10 +22,11 @@
 <script>
 const CONFIG = {"fits": [
 {"id": "okinoshima", "label": "Okinoshima", "title": "Japanese Minecraft and Landing Ships, Okinoshima", "rows": [["Main", "4 × 14 cm (2 twin)"], ["Secondary", "2 × 76 mm (2 single)"], ["AA", "2 × 25 mm (1 twin); 4 × 13.2 mm (2 twin)"], ["Radar", "none"], ["Speed", "20 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "124.5 × 15.7 m, 4,290 t"]], "note": "The largest Japanese minelayer, flagship of the Tulagi landing in May 1942. Carried 500 mines", "length": 125.29, "tris": 407181, "kb": 3040},
-{"id": "w19", "label": "W-19", "title": "Japanese Minecraft and Landing Ships, W-19", "rows": [["Main", "3 × 12 cm (3 single)"], ["AA", "2 × 25 mm (1 twin)"], ["Radar", "none"], ["Speed", "20 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "72.5 × 7.85 m, 648 t"]], "note": "Fleet minesweeper that led the invasion convoys in: three 12 cm guns", "length": 73.76, "tris": 142063, "kb": 1098},
-{"id": "subchaser_13", "label": "No. 13 chaser", "title": "Japanese Minecraft and Landing Ships, No. 13 chaser", "rows": [["Main", "1 × 76 mm (1 single)"], ["AA", "2 × 13.2 mm (1 twin)"], ["Radar", "none"], ["Speed", "16 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "51 × 6.7 m, 438 t"]], "note": "Steel submarine chaser: one 8 cm gun and 36 depth charges", "length": 52.46, "tris": 105625, "kb": 844},
+{"id": "w19", "label": "W-19", "title": "Japanese Minecraft and Landing Ships, W-19", "rows": [["Main", "3 × 12 cm (3 single)"], ["AA", "2 × 25 mm (1 twin)"], ["Radar", "none"], ["Speed", "20 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "72.5 × 7.85 m, 648 t"]], "note": "Fleet minesweeper that led the invasion convoys in: three 12 cm guns", "length": 72.54, "tris": 154762, "kb": 1312},
+{"id": "subchaser_13", "label": "No. 13 chaser", "title": "Japanese Minecraft and Landing Ships, No. 13 chaser", "rows": [["Main", "1 × 76 mm (1 single)"], ["AA", "2 × 13.2 mm (1 twin)"], ["Radar", "none"], ["Speed", "16 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "51 × 6.7 m, 438 t"]], "note": "Steel submarine chaser: one 8 cm gun and 36 depth charges", "length": 51.0, "tris": 100124, "kb": 893},
 {"id": "t1_transport", "label": "No. 1 transport", "title": "Japanese Minecraft and Landing Ships, No. 1 transport", "rows": [["Main", "2 × 12.7 cm (1 twin)"], ["AA", "9 × 25 mm (3 triple)"], ["Radar", "12 km"], ["Speed", "22 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "96 × 10.2 m, 1,500 t"]], "note": "Fast transport with a stern ramp that launched its Daihatsu under way. Ormoc and Iwo Jima", "length": 97.05, "tris": 149241, "kb": 1122},
-{"id": "t103_landing_ship", "label": "No. 103 landing ship", "title": "Japanese Minecraft and Landing Ships, No. 103 landing ship", "rows": [["Main", "1 × 76 mm (1 single)"], ["AA", "9 × 25 mm (3 triple)"], ["Radar", "none"], ["Speed", "16 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "80.5 × 9.1 m, 870 t"]], "note": "Beaching landing ship with a bow ramp: nine light tanks, or men and stores", "length": 81.69, "tris": 132245, "kb": 978, "weld": true}
+{"id": "t103_landing_ship", "label": "No. 103 landing ship", "title": "Japanese Minecraft and Landing Ships, No. 103 landing ship", "rows": [["Main", "1 × 76 mm (1 single)"], ["AA", "9 × 25 mm (3 triple)"], ["Radar", "none"], ["Speed", "16 kn"], ["Armor", "belt 0 mm, deck 0 mm, turret 0 mm"], ["Size", "80.5 × 9.1 m, 870 t"]], "note": "Beaching landing ship with a bow ramp: nine light tanks, or men and stores", "length": 80.73, "tris": 128882, "kb": 1119, "weld": true},
+{"id": "daihatsu", "label": "Daihatsu", "title": "Japanese Minecraft and Landing Ships, Daihatsu", "rows": [["Load", "70 men, or a light tank, or 10 t of stores"], ["Speed", "8 kn"], ["Size", "14.9 × 3.4 m"]], "note": "14 m landing craft with a bow ramp. It carried 70 men, a light tank or 10 tons of stores", "length": 14.82, "tris": 66774, "kb": 604}
 ]};
 </script>
 <script src="../viewer/page.js?v=a96363ff"></script>
