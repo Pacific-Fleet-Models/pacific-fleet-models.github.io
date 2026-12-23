@@ -1,0 +1,85 @@
+/* Layout: the 3D view fills the page; a slim row of controls over it, the light at lower left, the data at lower right.
+   Both boxes fold away, and start folded on a phone. */
+:root {
+  --plate: rgba(17, 24, 31, 0.82);
+  --line: rgba(160, 180, 195, 0.24);
+  --ink: #eef1f2;
+  --dim: #a9b5bd;
+  --accent: #d6b35c;
+  --display: "Archivo", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+  --body: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "Roboto Mono", monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: #6f8596; color: var(--ink); font-family: var(--body); overflow: hidden; overscroll-behavior: none; }
+[hidden] { display: none !important; }
+#view { position: fixed; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; }
+#view:active { cursor: grabbing; }
+#view:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+.bar {
+  position: fixed; left: 0; right: 0; top: 0; z-index: 2;
+  padding: calc(env(safe-area-inset-top, 0px) + 12px) max(16px, env(safe-area-inset-right, 0px)) 26px max(16px, env(safe-area-inset-left, 0px));
+  display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center;
+  background: linear-gradient(rgba(17, 24, 31, 0.66), rgba(17, 24, 31, 0));
+  pointer-events: none;
+}
+.bar > * { pointer-events: auto; }
+h1 { margin: 0 6px 0 0; font: 700 1.2rem var(--display); letter-spacing: 0.01em; text-wrap: balance; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45); }
+h1 small { display: block; font: 400 0.8rem var(--body); color: #d7dee2; margin-top: 2px; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; background: var(--plate); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.seg button {
+  font: 500 0.8rem var(--body); color: var(--dim); background: transparent; border: 0; border-right: 1px solid var(--line);
+  margin-right: -1px; padding: 8px 12px; min-height: 34px; cursor: pointer;
+}
+.seg button:hover { color: var(--ink); }
+.seg button[aria-pressed="true"] { color: #17191b; background: var(--accent); }
+.seg button:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
+.card {
+  position: fixed; z-index: 2; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px);
+  background: var(--plate); border: 1px solid var(--line); border-radius: 9px; padding: 11px 14px; font-size: 0.84rem; line-height: 1.45;
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); max-height: 62vh; overflow: auto;
+}
+.data { right: max(14px, env(safe-area-inset-right, 0px)); width: min(340px, calc(100% - 28px)); }
+.light { left: max(14px, env(safe-area-inset-left, 0px)); width: 250px; }
+.card dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; margin: 8px 0 0; }
+.card dt { color: var(--dim); font-size: 0.8rem; }
+.card dd { margin: 0; font-variant-numeric: tabular-nums; min-width: 0; }
+.card p { margin: 10px 0 0; color: var(--dim); font-size: 0.8rem; }
+.card summary { cursor: pointer; font: 700 0.92rem var(--display); list-style: none; }
+.card summary::-webkit-details-marker { display: none; }
+.card summary::after { content: ""; float: right; width: 7px; height: 7px; margin: 6px 3px 0 10px; border: solid var(--dim); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+.card details[open] summary::after { transform: rotate(-135deg); margin-top: 9px; }
+.card summary:focus-visible, .card input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+.card label { display: flex; justify-content: space-between; gap: 8px; margin-top: 10px; color: var(--dim); font-size: 0.8rem; }
+.card output { color: var(--ink); font-variant-numeric: tabular-nums; }
+.card input[type="range"] { width: 100%; margin: 6px 0 0; accent-color: var(--accent); height: 22px; }
+.status {
+  position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 3; max-width: calc(100% - 40px);
+  font: 500 0.9rem var(--body); text-align: center; background: var(--plate); border-radius: 7px; padding: 9px 14px;
+}
+.status.small { top: auto; bottom: calc(env(safe-area-inset-bottom, 0px) + 18px); transform: translate(-50%, 0); font-size: 0.8rem; color: var(--dim); }
+.status.flat { top: 92px; transform: translate(-50%, 0); }
+.still { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+@media (min-aspect-ratio: 1/1) { .still { object-fit: cover; } }
+.back { font: 500 0.8rem var(--body); color: var(--dim); text-decoration: none; border: 1px solid var(--line); border-radius: 7px; padding: 8px 12px; min-height: 36px; background: var(--plate); }
+.back:hover, .back:focus-visible { color: var(--ink); border-color: var(--accent); outline: none; }
+.hint { color: var(--dim); font-size: 0.76rem; }
+@media (max-width: 760px) {
+  .status.flat { top: 190px; }
+  .status.small { bottom: calc(env(safe-area-inset-bottom, 0px) + 64px); }
+  /* A long list of fits is one row to push sideways, not a block over the ship. */
+  #fits { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; scrollbar-width: none; }
+  #fits button { flex: 0 0 auto; }
+  .back { font-size: 0.76rem; padding: 7px 9px; min-height: 0; }
+  .bar { gap: 6px 8px; padding-left: 10px; padding-right: 10px; }
+  h1 { font-size: 1.05rem; flex-basis: 100%; }
+  .back + h1 { flex: 1 1 60%; }
+  .seg button { padding: 8px 9px; font-size: 0.76rem; }
+  .card { bottom: calc(env(safe-area-inset-bottom, 0px) + 10px); max-height: 52vh; }
+  .data { right: 10px; width: calc(100% - 130px); }
+  .data:has(details[open]) { width: calc(100% - 20px); z-index: 4; }
+  .light { left: 10px; width: 102px; }
+  .light:has(details[open]) { width: min(280px, calc(100% - 20px)); z-index: 5; }
+}
