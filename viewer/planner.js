@@ -271,9 +271,16 @@ const Planner = (() => {
   let deckOff = false, seeThrough = false;
   const fmt = (n, d = 0) => n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 
+  // The LSD's superdeck is left ashore for loads in the well that stand taller than it, such as an LCT with her mast up.
+  function unshipped() {
+    if (!ship || !ship.upper_removable || !layout || layout.upper || layout.slots.some(s => s.deck === "M")) return false;
+    const over = Cargo.deckSpec(ship, "T").keepOut.filter(k => k.withUpper);
+    return layout.slots.some(s => over.some(k => Cargo.loadsById[s.id].height_m > k.maxH));
+  }
+
   function applyView() {
     // The game hides the LST's weather deck (and the LSD's superdeck) to show the deck below.
-    View.hide("WeatherDeck", deckOff);
+    View.hide("WeatherDeck", deckOff || unshipped());
     View.ghost(seeThrough);
     View.leaveOut(i => deckOff && drawn[i] === "M");
     els("ldDeck").setAttribute("aria-pressed", String(deckOff));

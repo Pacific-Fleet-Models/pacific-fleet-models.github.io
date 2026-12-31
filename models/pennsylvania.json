@@ -1,11 +1,11 @@
 {
 	"aabb": [
-		-16.810388275429247,
-		-9.944,
+		-16.14353740314057,
+		-8.79,
 		-92.65,
-		33.60577655157278,
-		57.36564451928378,
-		185.6290314501693
+		32.28707480628114,
+		54.39000000000001,
+		185.33
 	],
 	"catalog": "battleships_1941",
 	"id": "pennsylvania",
@@ -91,15 +91,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 13.382399999999999,
+				"barrel_len": 12.4,
 				"barrel_r": 0.21359999999999998,
 				"barrels": 3
 			},
 			"name": "T0",
 			"origin": [
 				0.0,
-				7.7989999999999995,
-				-46.139700000000005
+				8.55,
+				-48.7
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T0",
@@ -144,8 +144,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.55,
-				-2.7440144877229153
+				1.02,
+				-1.75
 			],
 			"parent": "Turrets/T0",
 			"path": "Turrets/T0/Guns",
@@ -165,15 +165,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 13.382399999999999,
+				"barrel_len": 12.4,
 				"barrel_r": 0.21359999999999998,
 				"barrels": 3
 			},
 			"name": "T1",
 			"origin": [
 				0.0,
-				10.924,
-				-32.2422
+				12.1,
+				-34.900000000000006
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T1",
@@ -218,8 +218,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.55,
-				-2.7440144877229153
+				1.02,
+				-1.75
 			],
 			"parent": "Turrets/T1",
 			"path": "Turrets/T1/Guns",
@@ -239,15 +239,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 13.382399999999999,
+				"barrel_len": 12.4,
 				"barrel_r": 0.21359999999999998,
 				"barrels": 3
 			},
 			"name": "T2",
 			"origin": [
 				0.0,
-				10.392537313432836,
-				42.619
+				10.25,
+				39.04999999999999
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T2",
@@ -291,9 +291,9 @@
 			"mesh": "pennsylvania_turret1_guns",
 			"name": "Guns",
 			"origin": [
-				-3.3604485592038324e-16,
-				1.55,
-				2.7440144877229153
+				-2.143131898507868e-16,
+				1.02,
+				1.75
 			],
 			"parent": "Turrets/T2",
 			"path": "Turrets/T2/Guns",
@@ -313,15 +313,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 13.382399999999999,
+				"barrel_len": 12.4,
 				"barrel_r": 0.21359999999999998,
 				"barrels": 3
 			},
 			"name": "T3",
 			"origin": [
 				0.0,
-				7.344776119402985,
-				57.44300000000001
+				6.8,
+				52.60000000000001
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T3",
@@ -365,12 +365,604 @@
 			"mesh": "pennsylvania_turret2_guns",
 			"name": "Guns",
 			"origin": [
-				-3.3604485592038324e-16,
-				1.55,
-				2.7440144877229153
+				-2.143131898507868e-16,
+				1.02,
+				1.75
 			],
 			"parent": "Turrets/T3",
 			"path": "Turrets/T3/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 3.086,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T4",
+			"origin": [
+				-7.46,
+				10.49,
+				-21.660000000000004
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T4",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret3_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret3_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.676,
+				0.0
+			],
+			"parent": "Turrets/T4",
+			"path": "Turrets/T4/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 3.086,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T5",
+			"origin": [
+				7.46,
+				10.49,
+				-21.660000000000004
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T5",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret3_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret3_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.676,
+				0.0
+			],
+			"parent": "Turrets/T5",
+			"path": "Turrets/T5/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 3.086,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T6",
+			"origin": [
+				-9.23,
+				10.49,
+				-13.14
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T6",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret3_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret3_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.676,
+				0.0
+			],
+			"parent": "Turrets/T6",
+			"path": "Turrets/T6/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": false,
+				"barrel_len": 3.086,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T7",
+			"origin": [
+				9.23,
+				10.49,
+				-13.14
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T7",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret3_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret3_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.676,
+				0.0
+			],
+			"parent": "Turrets/T7",
+			"path": "Turrets/T7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 3.086,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T8",
+			"origin": [
+				-11.14,
+				10.49,
+				-3.5100000000000002
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T8",
+			"path": "Turrets/T8/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.676,
+				0.0
+			],
+			"parent": "Turrets/T8",
+			"path": "Turrets/T8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 3.086,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T9",
+			"origin": [
+				11.14,
+				10.49,
+				-3.5100000000000002
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T9",
+			"path": "Turrets/T9/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.676,
+				0.0
+			],
+			"parent": "Turrets/T9",
+			"path": "Turrets/T9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 3.086,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T10",
+			"origin": [
+				-9.33,
+				10.49,
+				6.089999999999998
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T10",
+			"path": "Turrets/T10/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.676,
+				0.0
+			],
+			"parent": "Turrets/T10",
+			"path": "Turrets/T10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"aft": true,
+				"barrel_len": 3.086,
+				"barrel_r": 0.0762,
+				"barrels": 1
+			},
+			"name": "T11",
+			"origin": [
+				9.33,
+				10.49,
+				6.089999999999998
+			],
+			"parent": "Turrets",
+			"path": "Turrets/T11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret4_house",
+			"name": "House",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T11",
+			"path": "Turrets/T11/House",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "pennsylvania_turret4_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.676,
+				0.0
+			],
+			"parent": "Turrets/T11",
+			"path": "Turrets/T11/Guns",
 			"visible": true
 		},
 		{
@@ -397,26 +989,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				0.7648421872844885,
+				0.0,
+				0.644217687237691,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
+				-0.644217687237691,
 				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
+				0.7648421872844885
 			],
 			"meta": {
-				"elev": 0.0,
+				"elev": 0.25,
 				"kind": "50cal",
-				"yaw": -1.5707963267948966
+				"yaw": -0.7
 			},
 			"name": "A0",
 			"origin": [
-				4.5,
-				13.05,
-				-6.670799999999996
+				1.45,
+				28.0,
+				-18.1
 			],
 			"parent": "AA",
 			"path": "AA/A0",
@@ -470,26 +1062,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				0.7648421872844885,
+				0.0,
+				-0.644217687237691,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
+				0.644217687237691,
 				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
+				0.7648421872844885
 			],
 			"meta": {
-				"elev": 0.0,
+				"elev": 0.25,
 				"kind": "50cal",
-				"yaw": -1.5707963267948966
+				"yaw": 0.7
 			},
 			"name": "A1",
 			"origin": [
-				4.5,
-				13.05,
-				-4.447200000000004
+				-1.45,
+				28.0,
+				-18.1
 			],
 			"parent": "AA",
 			"path": "AA/A1",
@@ -543,26 +1135,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				0.8525245220595057,
+				0.0,
+				0.5226872289306592,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
+				-0.5226872289306592,
 				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
+				0.8525245220595057
 			],
 			"meta": {
-				"elev": 0.0,
+				"elev": 0.25,
 				"kind": "50cal",
-				"yaw": -1.5707963267948966
+				"yaw": -0.55
 			},
 			"name": "A2",
 			"origin": [
-				5.5,
-				13.05,
-				11.118000000000011
+				1.5,
+				38.0,
+				21.0
 			],
 			"parent": "AA",
 			"path": "AA/A2",
@@ -616,26 +1208,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				-0.7373937155412454,
+				0.0,
+				0.675463180551151,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
+				-0.675463180551151,
 				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
+				-0.7373937155412454
 			],
 			"meta": {
-				"elev": 0.0,
+				"elev": 0.25,
 				"kind": "50cal",
-				"yaw": -1.5707963267948966
+				"yaw": -2.4
 			},
 			"name": "A3",
 			"origin": [
-				5.5,
-				13.05,
-				13.341599999999993
+				1.5,
+				38.0,
+				24.35
 			],
 			"parent": "AA",
 			"path": "AA/A3",
@@ -689,26 +1281,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				0.8525245220595057,
+				0.0,
+				-0.5226872289306592,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
+				0.5226872289306592,
 				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
+				0.8525245220595057
 			],
 			"meta": {
-				"elev": 0.0,
+				"elev": 0.25,
 				"kind": "50cal",
-				"yaw": -1.5707963267948966
+				"yaw": 0.55
 			},
 			"name": "A4",
 			"origin": [
-				6.7,
-				13.450000000000001,
-				-17.603499999999997
+				-1.5,
+				38.0,
+				21.0
 			],
 			"parent": "AA",
 			"path": "AA/A4",
@@ -762,26 +1354,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				-0.7373937155412454,
+				0.0,
+				-0.675463180551151,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
+				0.675463180551151,
 				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
+				-0.7373937155412454
 			],
 			"meta": {
-				"elev": 0.0,
+				"elev": 0.25,
 				"kind": "50cal",
-				"yaw": -1.5707963267948966
+				"yaw": 2.4
 			},
 			"name": "A5",
 			"origin": [
-				6.7,
-				13.450000000000001,
-				-14.824000000000003
+				-1.5,
+				38.0,
+				24.35
 			],
 			"parent": "AA",
 			"path": "AA/A5",
@@ -837,24 +1429,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
 				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.0,
+				"elev": 0.25,
 				"kind": "50cal",
-				"yaw": 1.5707963267948966
+				"yaw": -1.5707963267948966
 			},
 			"name": "A6",
 			"origin": [
-				-4.5,
-				13.05,
-				-6.670799999999996
+				4.0,
+				19.5,
+				-5.4
 			],
 			"parent": "AA",
 			"path": "AA/A6",
@@ -919,15 +1511,15 @@
 				6.123233995736766e-17
 			],
 			"meta": {
-				"elev": 0.0,
+				"elev": 0.25,
 				"kind": "50cal",
 				"yaw": 1.5707963267948966
 			},
 			"name": "A7",
 			"origin": [
-				-4.5,
-				13.05,
-				-4.447200000000004
+				-4.0,
+				19.5,
+				-5.4
 			],
 			"parent": "AA",
 			"path": "AA/A7",
@@ -981,298 +1573,6 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "50cal",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A8",
-			"origin": [
-				-5.5,
-				13.05,
-				11.118000000000011
-			],
-			"parent": "AA",
-			"path": "AA/A8",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_aa0_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A8",
-			"path": "AA/A8/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_aa0_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.25,
-				0.0
-			],
-			"parent": "AA/A8",
-			"path": "AA/A8/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "50cal",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A9",
-			"origin": [
-				-5.5,
-				13.05,
-				13.341599999999993
-			],
-			"parent": "AA",
-			"path": "AA/A9",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_aa0_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A9",
-			"path": "AA/A9/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_aa0_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.25,
-				0.0
-			],
-			"parent": "AA/A9",
-			"path": "AA/A9/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "50cal",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A10",
-			"origin": [
-				-6.7,
-				13.450000000000001,
-				-17.603499999999997
-			],
-			"parent": "AA",
-			"path": "AA/A10",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_aa0_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A10",
-			"path": "AA/A10/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_aa0_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.25,
-				0.0
-			],
-			"parent": "AA/A10",
-			"path": "AA/A10/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				6.123233995736766e-17,
-				0.0,
-				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
-				0.0,
-				6.123233995736766e-17
-			],
-			"meta": {
-				"elev": 0.0,
-				"kind": "50cal",
-				"yaw": 1.5707963267948966
-			},
-			"name": "A11",
-			"origin": [
-				-6.7,
-				13.450000000000001,
-				-14.824000000000003
-			],
-			"parent": "AA",
-			"path": "AA/A11",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_aa0_mount",
-			"name": "Mount",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "AA/A11",
-			"path": "AA/A11/Mount",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "pennsylvania_aa0_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.25,
-				0.0
-			],
-			"parent": "AA/A11",
-			"path": "AA/A11/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
 				1.0,
 				0.0,
 				0.0,
@@ -1292,103 +1592,6 @@
 			],
 			"parent": "",
 			"path": "AAFar",
-			"visible": true
-		},
-		{
-			"basis": [
-				-1.0,
-				0.0,
-				-1.2246467991473532e-16,
-				0.0,
-				1.0,
-				0.0,
-				1.2246467991473532e-16,
-				0.0,
-				-1.0
-			],
-			"meta": {
-				"plane": "os2u"
-			},
-			"name": "P0",
-			"origin": [
-				-3.061616997868383e-16,
-				4.824999999999999,
-				1.5
-			],
-			"parent": "Turrets/T2/House",
-			"path": "Turrets/T2/House/P0",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"catalog": "aircraft_models",
-			"mesh": "os2u_mesh",
-			"name": "Plane",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T2/House/P0",
-			"path": "Turrets/T2/House/P0/Plane",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"catalog": "aircraft_models",
-			"mesh": "os2u_part_prop",
-			"name": "Prop",
-			"origin": [
-				0.0,
-				2.9,
-				-2.98
-			],
-			"parent": "Turrets/T2/House/P0",
-			"path": "Turrets/T2/House/P0/Prop",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"catalog": "aircraft_models",
-			"mesh": "os2u_part_cradle",
-			"name": "Cradle",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T2/House/P0",
-			"path": "Turrets/T2/House/P0/Cradle",
 			"visible": true
 		},
 		{
@@ -1415,27 +1618,27 @@
 		},
 		{
 			"basis": [
-				-0.9800665778412415,
+				1.0,
 				0.0,
-				-0.19866933079506152,
 				0.0,
-				0.9999999999999999,
 				0.0,
-				0.19866933079506152,
+				1.0,
 				0.0,
-				-0.9800665778412415
+				0.0,
+				0.0,
+				1.0
 			],
 			"meta": {
 				"plane": "os2u"
 			},
-			"name": "P1",
+			"name": "P0",
 			"origin": [
-				0.38447779594810144,
-				7.094565217391304,
-				78.70881148636374
+				0.0,
+				7.35,
+				76.2
 			],
 			"parent": "Planes",
-			"path": "Planes/P1",
+			"path": "Planes/P0",
 			"visible": true
 		},
 		{
@@ -1458,8 +1661,8 @@
 				0.0,
 				0.0
 			],
-			"parent": "Planes/P1",
-			"path": "Planes/P1/Plane",
+			"parent": "Planes/P0",
+			"path": "Planes/P0/Plane",
 			"visible": true
 		},
 		{
@@ -1482,8 +1685,8 @@
 				2.9,
 				-2.98
 			],
-			"parent": "Planes/P1",
-			"path": "Planes/P1/Prop",
+			"parent": "Planes/P0",
+			"path": "Planes/P0/Prop",
 			"visible": true
 		},
 		{
@@ -1506,8 +1709,105 @@
 				0.0,
 				0.0
 			],
-			"parent": "Planes/P1",
-			"path": "Planes/P1/Cradle",
+			"parent": "Planes/P0",
+			"path": "Planes/P0/Cradle",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"meta": {
+				"plane": "os2u"
+			},
+			"name": "P1",
+			"origin": [
+				2.5,
+				4.479999999999999,
+				-2.0
+			],
+			"parent": "Turrets/T2/House",
+			"path": "Turrets/T2/House/P1",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_mesh",
+			"name": "Plane",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2/House/P1",
+			"path": "Turrets/T2/House/P1/Plane",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_prop",
+			"name": "Prop",
+			"origin": [
+				0.0,
+				2.9,
+				-2.98
+			],
+			"parent": "Turrets/T2/House/P1",
+			"path": "Turrets/T2/House/P1/Prop",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"catalog": "aircraft_models",
+			"mesh": "os2u_part_cradle",
+			"name": "Cradle",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "Turrets/T2/House/P1",
+			"path": "Turrets/T2/House/P1/Cradle",
 			"visible": true
 		}
 	],

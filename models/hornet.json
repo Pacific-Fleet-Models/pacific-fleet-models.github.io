@@ -1,11 +1,11 @@
 {
 	"aabb": [
-		-16.85441052631579,
-		-7.9,
-		-125.7,
-		35.504410526315795,
-		57.9,
-		251.80778588807794
+		-16.926539285714284,
+		-7.90263365138087,
+		-125.75,
+		39.32653928571428,
+		53.78263365138087,
+		251.4
 	],
 	"catalog": "ship_models",
 	"id": "hornet",
@@ -182,15 +182,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T0",
 			"origin": [
-				13.1,
-				14.0,
-				-86.65450121654501
+				13.15,
+				13.46,
+				-87.13775999999999
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T0",
@@ -235,8 +235,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.37,
-				0.0
+				1.867,
+				0.04
 			],
 			"parent": "Turrets/T0",
 			"path": "Turrets/T0/Guns",
@@ -256,15 +256,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T1",
 			"origin": [
-				13.1,
-				14.0,
-				-78.2948905109489
+				13.35,
+				13.46,
+				-78.96912
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T1",
@@ -282,7 +282,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret1_house",
+			"mesh": "hornet_turret0_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -305,12 +305,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret1_guns",
+			"mesh": "hornet_turret0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.37,
-				0.0
+				1.867,
+				0.04
 			],
 			"parent": "Turrets/T1",
 			"path": "Turrets/T1/Guns",
@@ -330,15 +330,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T2",
 			"origin": [
 				13.35,
-				14.0,
-				95.31995133819952
+				13.46,
+				94.2792
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T2",
@@ -356,7 +356,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret2_house",
+			"mesh": "hornet_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -379,12 +379,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret2_guns",
+			"mesh": "hornet_turret1_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.37,
-				0.0
+				4.898587196589413e-18,
+				1.867,
+				-0.04
 			],
 			"parent": "Turrets/T2",
 			"path": "Turrets/T2/Guns",
@@ -404,15 +404,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T3",
 			"origin": [
-				13.35,
-				14.0,
-				103.6795620437956
+				13.1,
+				13.46,
+				102.81360000000001
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T3",
@@ -430,7 +430,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret3_house",
+			"mesh": "hornet_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -453,12 +453,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret3_guns",
+			"mesh": "hornet_turret1_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.37,
-				0.0
+				4.898587196589413e-18,
+				1.867,
+				-0.04
 			],
 			"parent": "Turrets/T3",
 			"path": "Turrets/T3/Guns",
@@ -478,15 +478,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T4",
 			"origin": [
-				-13.1,
-				14.0,
-				-86.65450121654501
+				-13.15,
+				13.46,
+				-87.13775999999999
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T4",
@@ -504,7 +504,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret4_house",
+			"mesh": "hornet_turret0_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -527,12 +527,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret4_guns",
+			"mesh": "hornet_turret0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.37,
-				0.0
+				1.867,
+				0.04
 			],
 			"parent": "Turrets/T4",
 			"path": "Turrets/T4/Guns",
@@ -552,15 +552,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T5",
 			"origin": [
-				-13.1,
-				14.0,
-				-78.2948905109489
+				-13.35,
+				13.46,
+				-78.96912
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T5",
@@ -605,8 +605,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.37,
-				0.0
+				1.867,
+				0.04
 			],
 			"parent": "Turrets/T5",
 			"path": "Turrets/T5/Guns",
@@ -626,15 +626,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T6",
 			"origin": [
-				-13.65,
-				14.0,
-				95.31995133819952
+				-13.35,
+				13.46,
+				94.2792
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T6",
@@ -652,7 +652,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret2_house",
+			"mesh": "hornet_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -675,12 +675,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret2_guns",
+			"mesh": "hornet_turret1_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.37,
-				0.0
+				4.898587196589413e-18,
+				1.867,
+				-0.04
 			],
 			"parent": "Turrets/T6",
 			"path": "Turrets/T6/Guns",
@@ -700,15 +700,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T7",
 			"origin": [
-				-13.65,
-				14.0,
-				103.6795620437956
+				-13.1,
+				13.46,
+				102.81360000000001
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T7",
@@ -726,7 +726,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret5_house",
+			"mesh": "hornet_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -749,12 +749,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_turret5_guns",
+			"mesh": "hornet_turret1_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.37,
-				0.0
+				4.898587196589413e-18,
+				1.867,
+				-0.04
 			],
 			"parent": "Turrets/T7",
 			"path": "Turrets/T7/Guns",
@@ -801,9 +801,9 @@
 			},
 			"name": "A0",
 			"origin": [
-				14.6,
-				19.700000000000003,
-				-35.375425790754264
+				12.9,
+				18.95,
+				-40.3
 			],
 			"parent": "AA",
 			"path": "AA/A0",
@@ -874,9 +874,9 @@
 			},
 			"name": "A1",
 			"origin": [
-				14.2,
+				14.35,
 				16.7,
-				-41.084428223844284
+				-44.6
 			],
 			"parent": "AA",
 			"path": "AA/A1",
@@ -947,9 +947,9 @@
 			},
 			"name": "A2",
 			"origin": [
-				14.5,
-				18.900000000000002,
-				13.354987834549874
+				14.55,
+				17.8,
+				14.5
 			],
 			"parent": "AA",
 			"path": "AA/A2",
@@ -1020,9 +1020,9 @@
 			},
 			"name": "A3",
 			"origin": [
-				14.3,
+				14.4,
 				16.7,
-				18.656204379562027
+				19.75
 			],
 			"parent": "AA",
 			"path": "AA/A3",
@@ -1093,9 +1093,9 @@
 			},
 			"name": "A4",
 			"origin": [
-				13.474745762711864,
+				14.132173913043477,
 				14.9,
-				-69.62944038929442
+				-66.89999999999999
 			],
 			"parent": "AA",
 			"path": "AA/A4",
@@ -1166,9 +1166,9 @@
 			},
 			"name": "A5",
 			"origin": [
-				13.474745762711864,
+				14.132173913043477,
 				14.9,
-				-66.21423357664233
+				-63.074999999999996
 			],
 			"parent": "AA",
 			"path": "AA/A5",
@@ -1186,7 +1186,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1209,7 +1209,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1239,9 +1239,9 @@
 			},
 			"name": "A6",
 			"origin": [
-				13.474745762711864,
+				14.132173913043477,
 				14.9,
-				-62.79902676399027
+				-60.025
 			],
 			"parent": "AA",
 			"path": "AA/A6",
@@ -1259,7 +1259,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1282,7 +1282,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1312,9 +1312,9 @@
 			},
 			"name": "A7",
 			"origin": [
-				13.474745762711864,
+				14.132173913043477,
 				14.9,
-				-59.38381995133821
+				-56.974999999999994
 			],
 			"parent": "AA",
 			"path": "AA/A7",
@@ -1332,7 +1332,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1355,7 +1355,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1385,9 +1385,9 @@
 			},
 			"name": "A8",
 			"origin": [
-				13.474745762711864,
+				14.132173913043477,
 				14.9,
-				-55.96861313868612
+				-53.925
 			],
 			"parent": "AA",
 			"path": "AA/A8",
@@ -1405,7 +1405,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1428,7 +1428,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1458,9 +1458,9 @@
 			},
 			"name": "A9",
 			"origin": [
-				13.093970588235294,
+				13.492481962481964,
 				14.9,
-				43.531143552311434
+				44.160000000000004
 			],
 			"parent": "AA",
 			"path": "AA/A9",
@@ -1478,7 +1478,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1501,7 +1501,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1531,9 +1531,9 @@
 			},
 			"name": "A10",
 			"origin": [
-				13.093970588235294,
+				13.492481962481964,
 				14.9,
-				46.997323600973246
+				47.28
 			],
 			"parent": "AA",
 			"path": "AA/A10",
@@ -1551,7 +1551,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1574,7 +1574,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1604,9 +1604,9 @@
 			},
 			"name": "A11",
 			"origin": [
-				13.093970588235294,
+				13.492481962481964,
 				14.9,
-				50.36155717761555
+				50.400000000000006
 			],
 			"parent": "AA",
 			"path": "AA/A11",
@@ -1624,7 +1624,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1647,7 +1647,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1677,9 +1677,9 @@
 			},
 			"name": "A12",
 			"origin": [
-				13.093970588235294,
+				13.492481962481964,
 				14.9,
-				53.827737226277364
+				53.52
 			],
 			"parent": "AA",
 			"path": "AA/A12",
@@ -1750,9 +1750,9 @@
 			},
 			"name": "A13",
 			"origin": [
-				13.093970588235294,
+				13.492481962481964,
 				14.9,
-				57.1919708029197
+				56.64
 			],
 			"parent": "AA",
 			"path": "AA/A13",
@@ -1770,7 +1770,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1793,7 +1793,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -1823,9 +1823,9 @@
 			},
 			"name": "A14",
 			"origin": [
-				-15.13421052631579,
+				-15.206339285714286,
 				14.9,
-				-69.62944038929442
+				-69.36
 			],
 			"parent": "AA",
 			"path": "AA/A14",
@@ -1896,9 +1896,9 @@
 			},
 			"name": "A15",
 			"origin": [
-				-15.13421052631579,
+				-15.206339285714286,
 				14.9,
-				-66.21423357664233
+				-66.08
 			],
 			"parent": "AA",
 			"path": "AA/A15",
@@ -1969,9 +1969,9 @@
 			},
 			"name": "A16",
 			"origin": [
-				-15.13421052631579,
+				-15.206339285714286,
 				14.9,
-				-62.79902676399027
+				-62.8
 			],
 			"parent": "AA",
 			"path": "AA/A16",
@@ -2042,9 +2042,9 @@
 			},
 			"name": "A17",
 			"origin": [
-				-15.13421052631579,
+				-15.206339285714286,
 				14.9,
-				-59.38381995133821
+				-59.519999999999996
 			],
 			"parent": "AA",
 			"path": "AA/A17",
@@ -2062,7 +2062,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2085,7 +2085,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2115,9 +2115,9 @@
 			},
 			"name": "A18",
 			"origin": [
-				-15.13421052631579,
+				-15.206339285714286,
 				14.9,
-				-55.96861313868612
+				-56.24
 			],
 			"parent": "AA",
 			"path": "AA/A18",
@@ -2135,7 +2135,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2158,7 +2158,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2188,9 +2188,9 @@
 			},
 			"name": "A19",
 			"origin": [
-				-14.92575,
+				-15.114803921568628,
 				14.9,
-				43.531143552311434
+				44.160000000000004
 			],
 			"parent": "AA",
 			"path": "AA/A19",
@@ -2208,7 +2208,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2231,7 +2231,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2261,9 +2261,9 @@
 			},
 			"name": "A20",
 			"origin": [
-				-14.92575,
+				-15.114803921568628,
 				14.9,
-				46.997323600973246
+				47.28
 			],
 			"parent": "AA",
 			"path": "AA/A20",
@@ -2281,7 +2281,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2304,7 +2304,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2334,9 +2334,9 @@
 			},
 			"name": "A21",
 			"origin": [
-				-14.92575,
+				-15.114803921568628,
 				14.9,
-				50.36155717761555
+				50.400000000000006
 			],
 			"parent": "AA",
 			"path": "AA/A21",
@@ -2354,7 +2354,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2377,7 +2377,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2407,9 +2407,9 @@
 			},
 			"name": "A22",
 			"origin": [
-				-14.92575,
+				-15.114803921568628,
 				14.9,
-				53.827737226277364
+				53.52
 			],
 			"parent": "AA",
 			"path": "AA/A22",
@@ -2480,9 +2480,9 @@
 			},
 			"name": "A23",
 			"origin": [
-				-14.92575,
+				-15.114803921568628,
 				14.9,
-				57.1919708029197
+				56.64
 			],
 			"parent": "AA",
 			"path": "AA/A23",
@@ -2536,26 +2536,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				1.0,
+				0.0,
+				-0.0,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
 				0.0,
-				-1.0,
 				0.0,
-				6.123233995736766e-17
+				1.0
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"yaw": 0.0
 			},
 			"name": "A24",
 			"origin": [
-				15.25,
-				16.6,
-				-17.573023114355237
+				1.75,
+				13.05,
+				-117.6
 			],
 			"parent": "AA",
 			"path": "AA/A24",
@@ -2573,7 +2573,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2596,7 +2596,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa3_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2609,26 +2609,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				1.0,
+				0.0,
+				-0.0,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
 				0.0,
-				-1.0,
 				0.0,
-				6.123233995736766e-17
+				1.0
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"yaw": 0.0
 			},
 			"name": "A25",
 			"origin": [
-				15.25,
-				16.6,
-				-14.591088807785894
+				-1.75,
+				13.05,
+				-117.6
 			],
 			"parent": "AA",
 			"path": "AA/A25",
@@ -2699,9 +2699,9 @@
 			},
 			"name": "A26",
 			"origin": [
-				15.25,
+				15.75,
 				16.6,
-				-11.609154501216551
+				-34.2
 			],
 			"parent": "AA",
 			"path": "AA/A26",
@@ -2719,7 +2719,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa1_mount",
+			"mesh": "hornet_aa2_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2742,7 +2742,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa1_guns",
+			"mesh": "hornet_aa2_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2772,9 +2772,9 @@
 			},
 			"name": "A27",
 			"origin": [
-				15.25,
+				15.75,
 				16.6,
-				-8.627220194647222
+				-31.6
 			],
 			"parent": "AA",
 			"path": "AA/A27",
@@ -2845,9 +2845,9 @@
 			},
 			"name": "A28",
 			"origin": [
-				15.25,
+				15.75,
 				16.6,
-				-5.645285888077865
+				-29.0
 			],
 			"parent": "AA",
 			"path": "AA/A28",
@@ -2918,9 +2918,9 @@
 			},
 			"name": "A29",
 			"origin": [
-				15.25,
+				15.75,
 				16.6,
-				-2.663351581508522
+				-26.4
 			],
 			"parent": "AA",
 			"path": "AA/A29",
@@ -2938,7 +2938,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -2961,7 +2961,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -2991,9 +2991,9 @@
 			},
 			"name": "A30",
 			"origin": [
-				15.25,
+				15.75,
 				16.6,
-				0.3185827250608213
+				-4.4
 			],
 			"parent": "AA",
 			"path": "AA/A30",
@@ -3064,9 +3064,9 @@
 			},
 			"name": "A31",
 			"origin": [
-				15.25,
+				15.75,
 				16.6,
-				3.30051703163015
+				-1.8
 			],
 			"parent": "AA",
 			"path": "AA/A31",
@@ -3084,7 +3084,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3107,7 +3107,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3120,26 +3120,26 @@
 		},
 		{
 			"basis": [
-				1.0,
-				0.0,
-				-0.0,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
+				1.0,
 				0.0,
+				-1.0,
 				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "20mm",
-				"yaw": 0.0
+				"yaw": -1.5707963267948966
 			},
 			"name": "A32",
 			"origin": [
-				10.0,
-				15.4,
-				-120.70462287104623
+				15.75,
+				16.6,
+				0.8
 			],
 			"parent": "AA",
 			"path": "AA/A32",
@@ -3157,7 +3157,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_mount",
+			"mesh": "hornet_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3180,7 +3180,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa2_guns",
+			"mesh": "hornet_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
@@ -3193,26 +3193,26 @@
 		},
 		{
 			"basis": [
-				1.0,
-				0.0,
-				-0.0,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
+				1.0,
 				0.0,
+				-1.0,
 				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "20mm",
-				"yaw": 0.0
+				"yaw": -1.5707963267948966
 			},
 			"name": "A33",
 			"origin": [
-				-10.0,
-				15.4,
-				-120.70462287104623
+				15.75,
+				16.6,
+				3.4
 			],
 			"parent": "AA",
 			"path": "AA/A33",
@@ -3230,7 +3230,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa1_mount",
+			"mesh": "hornet_aa2_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -3253,7 +3253,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "hornet_aa1_guns",
+			"mesh": "hornet_aa2_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,

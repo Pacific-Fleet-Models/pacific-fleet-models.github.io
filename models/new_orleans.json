@@ -1,11 +1,11 @@
 {
 	"aabb": [
-		-9.59717562497151,
-		-7.461650351030616,
-		-89.6,
-		19.19435124994302,
-		46.17165035103062,
-		179.55953145016926
+		-10.1402,
+		-6.620000000000001,
+		-89.64,
+		20.2804,
+		43.425,
+		179.315
 	],
 	"catalog": "cruiser_models",
 	"id": "new_orleans",
@@ -92,14 +92,14 @@
 			"meta": {
 				"aft": false,
 				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
+				"barrel_r": 0.1218,
 				"barrels": 3
 			},
 			"name": "T0",
 			"origin": [
 				0.0,
-				8.52,
-				-48.7424
+				7.72,
+				-55.226960000000005
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T0",
@@ -144,8 +144,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.4,
-				-1.5556880764206027
+				1.35,
+				-1.482192267257004
 			],
 			"parent": "Turrets/T0",
 			"path": "Turrets/T0/Guns",
@@ -166,14 +166,14 @@
 			"meta": {
 				"aft": false,
 				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
+				"barrel_r": 0.1218,
 				"barrels": 3
 			},
 			"name": "T1",
 			"origin": [
 				0.0,
-				11.402222222222221,
-				-39.96159999999999
+				10.34,
+				-40.8404
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T1",
@@ -218,8 +218,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.4,
-				-1.5556880764206027
+				1.35,
+				-1.482192267257004
 			],
 			"parent": "Turrets/T1",
 			"path": "Turrets/T1/Guns",
@@ -238,16 +238,16 @@
 				1.0
 			],
 			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
+				"aft": true,
+				"barrel_len": 9.3562,
+				"barrel_r": 0.1218,
+				"barrels": 3
 			},
 			"name": "T2",
 			"origin": [
-				-7.0,
-				8.02,
-				-17.023999999999994
+				0.0,
+				5.31,
+				57.9148
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T2",
@@ -291,604 +291,12 @@
 			"mesh": "new_orleans_turret1_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.68,
-				0.0
+				-1.8151620158172482e-16,
+				1.35,
+				1.482192267257004
 			],
 			"parent": "Turrets/T2",
 			"path": "Turrets/T2/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T3",
-			"origin": [
-				7.0,
-				8.02,
-				-17.023999999999994
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T3",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret1_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T3",
-			"path": "Turrets/T3/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T3",
-			"path": "Turrets/T3/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T4",
-			"origin": [
-				-7.0,
-				8.02,
-				-9.855999999999998
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T4",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret1_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T4",
-			"path": "Turrets/T4/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T4",
-			"path": "Turrets/T4/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T5",
-			"origin": [
-				7.0,
-				8.02,
-				-9.855999999999998
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T5",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret1_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T5",
-			"path": "Turrets/T5/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T5",
-			"path": "Turrets/T5/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": true,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T6",
-			"origin": [
-				-7.0,
-				8.02,
-				0.8960000000000007
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T6",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret2_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T6",
-			"path": "Turrets/T6/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T6",
-			"path": "Turrets/T6/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": true,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T7",
-			"origin": [
-				7.0,
-				8.02,
-				0.8960000000000007
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T7",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret2_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T7",
-			"path": "Turrets/T7/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T7",
-			"path": "Turrets/T7/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": true,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T8",
-			"origin": [
-				-7.0,
-				8.02,
-				8.064000000000007
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T8",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret2_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T8",
-			"path": "Turrets/T8/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T8",
-			"path": "Turrets/T8/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": true,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T9",
-			"origin": [
-				7.0,
-				8.02,
-				8.064000000000007
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T9",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret2_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T9",
-			"path": "Turrets/T9/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T9",
-			"path": "Turrets/T9/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": true,
-				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
-				"barrels": 3
-			},
-			"name": "T10",
-			"origin": [
-				0.0,
-				5.526666666666666,
-				55.55200000000001
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T10",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret3_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T10",
-			"path": "Turrets/T10/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "new_orleans_turret3_guns",
-			"name": "Guns",
-			"origin": [
-				-1.905168423260194e-16,
-				1.4,
-				1.5556880764206027
-			],
-			"parent": "Turrets/T10",
-			"path": "Turrets/T10/Guns",
 			"visible": true
 		},
 		{
@@ -915,26 +323,26 @@
 		},
 		{
 			"basis": [
-				1.0,
-				0.0,
-				-0.0,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
+				1.0,
 				0.0,
+				-1.0,
 				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "1.1in",
-				"yaw": 0.0
+				"yaw": -1.5707963267948966
 			},
 			"name": "A0",
 			"origin": [
-				-7.2,
-				13.75,
-				-24.192
+				3.82,
+				17.929999999999996,
+				-23.75
 			],
 			"parent": "AA",
 			"path": "AA/A0",
@@ -988,26 +396,26 @@
 		},
 		{
 			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
 				1.0,
 				0.0,
-				-0.0,
-				0.0,
 				1.0,
 				0.0,
-				0.0,
-				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "1.1in",
-				"yaw": 0.0
+				"yaw": 1.5707963267948966
 			},
 			"name": "A1",
 			"origin": [
-				7.2,
-				13.75,
-				-24.192
+				-3.82,
+				17.929999999999996,
+				-23.75
 			],
 			"parent": "AA",
 			"path": "AA/A1",
@@ -1061,26 +469,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				-0.45399049973954675,
 				0.0,
-				-1.0,
-				0.0,
-				1.0,
+				-0.8910065241883679,
 				0.0,
 				1.0,
 				0.0,
-				6.123233995736766e-17
+				0.8910065241883679,
+				0.0,
+				-0.45399049973954675
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"kind": "1.1in",
+				"yaw": 2.0420352248333655
 			},
 			"name": "A2",
 			"origin": [
-				-5.0,
-				11.0,
-				-12.245333333333337
+				3.62,
+				4.800000000000001,
+				76.6
 			],
 			"parent": "AA",
 			"path": "AA/A2",
@@ -1098,7 +506,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "new_orleans_aa1_mount",
+			"mesh": "new_orleans_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1121,11 +529,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "new_orleans_aa1_guns",
+			"mesh": "new_orleans_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A2",
@@ -1134,26 +542,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				-0.4539904997395469,
 				0.0,
-				-1.0,
-				0.0,
-				1.0,
+				0.8910065241883678,
 				0.0,
 				1.0,
 				0.0,
-				6.123233995736766e-17
+				-0.8910065241883678,
+				0.0,
+				-0.4539904997395469
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"kind": "1.1in",
+				"yaw": 4.241150082346221
 			},
 			"name": "A3",
 			"origin": [
-				-5.0,
-				11.0,
-				-4.480000000000004
+				-3.62,
+				4.800000000000001,
+				76.6
 			],
 			"parent": "AA",
 			"path": "AA/A3",
@@ -1171,7 +579,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "new_orleans_aa1_mount",
+			"mesh": "new_orleans_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1194,11 +602,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "new_orleans_aa1_guns",
+			"mesh": "new_orleans_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A3",
@@ -1207,26 +615,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				0.6216099682706644,
 				0.0,
-				-1.0,
-				0.0,
-				1.0,
+				0.7833269096274834,
 				0.0,
 				1.0,
 				0.0,
-				6.123233995736766e-17
+				-0.7833269096274834,
+				0.0,
+				0.6216099682706644
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"yaw": -0.9
 			},
 			"name": "A4",
 			"origin": [
-				-5.0,
-				11.0,
-				3.2853333333333294
+				1.95,
+				19.950000000000003,
+				-30.35
 			],
 			"parent": "AA",
 			"path": "AA/A4",
@@ -1280,26 +688,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				0.6216099682706644,
+				0.0,
+				-0.7833269096274834,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
+				0.7833269096274834,
 				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
+				0.6216099682706644
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"yaw": 0.9
 			},
 			"name": "A5",
 			"origin": [
-				5.0,
-				11.0,
-				-12.245333333333337
+				-1.95,
+				19.950000000000003,
+				-30.35
 			],
 			"parent": "AA",
 			"path": "AA/A5",
@@ -1370,9 +778,9 @@
 			},
 			"name": "A6",
 			"origin": [
-				5.0,
-				11.0,
-				-4.480000000000004
+				8.42,
+				10.200000000000001,
+				31.95
 			],
 			"parent": "AA",
 			"path": "AA/A6",
@@ -1443,9 +851,9 @@
 			},
 			"name": "A7",
 			"origin": [
-				5.0,
-				11.0,
-				3.2853333333333294
+				7.4,
+				10.200000000000001,
+				38.15
 			],
 			"parent": "AA",
 			"path": "AA/A7",
@@ -1499,26 +907,26 @@
 		},
 		{
 			"basis": [
-				-1.0,
+				6.123233995736766e-17,
 				0.0,
-				-1.2246467991473532e-16,
+				-1.0,
 				0.0,
 				1.0,
 				0.0,
-				1.2246467991473532e-16,
+				1.0,
 				0.0,
-				-1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "1.1in",
-				"yaw": 3.141592653589793
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A8",
 			"origin": [
-				-3.6,
-				6.37,
-				38.52799999999999
+				-8.42,
+				10.200000000000001,
+				31.95
 			],
 			"parent": "AA",
 			"path": "AA/A8",
@@ -1536,7 +944,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "new_orleans_aa0_mount",
+			"mesh": "new_orleans_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1559,11 +967,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "new_orleans_aa0_guns",
+			"mesh": "new_orleans_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.2,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A8",
@@ -1572,26 +980,26 @@
 		},
 		{
 			"basis": [
-				-1.0,
+				6.123233995736766e-17,
 				0.0,
-				-1.2246467991473532e-16,
+				-1.0,
 				0.0,
 				1.0,
 				0.0,
-				1.2246467991473532e-16,
+				1.0,
 				0.0,
-				-1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "1.1in",
-				"yaw": 3.141592653589793
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A9",
 			"origin": [
-				3.6,
-				6.37,
-				38.52799999999999
+				-7.4,
+				10.200000000000001,
+				38.15
 			],
 			"parent": "AA",
 			"path": "AA/A9",
@@ -1609,7 +1017,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "new_orleans_aa0_mount",
+			"mesh": "new_orleans_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1632,15 +1040,453 @@
 				0.0,
 				1.0
 			],
-			"mesh": "new_orleans_aa0_guns",
+			"mesh": "new_orleans_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.2,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A9",
 			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A10",
+			"origin": [
+				3.78,
+				13.4,
+				49.25
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.9004471023526769,
+				0.0,
+				0.43496553411123023,
+				0.0,
+				1.0,
+				0.0,
+				-0.43496553411123023,
+				0.0,
+				-0.9004471023526769
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 3.5915926535897933
+			},
+			"name": "A11",
+			"origin": [
+				1.95,
+				13.4,
+				51.95
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A12",
+			"origin": [
+				-3.78,
+				13.4,
+				49.25
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.9004471023526768,
+				0.0,
+				-0.43496553411123046,
+				0.0,
+				1.0,
+				0.0,
+				0.43496553411123046,
+				0.0,
+				-0.9004471023526768
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 2.691592653589793
+			},
+			"name": "A13",
+			"origin": [
+				-1.95,
+				13.4,
+				51.95
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.30901699437494745,
+				0.0,
+				0.9510565162951535,
+				0.0,
+				1.0,
+				0.0,
+				-0.9510565162951535,
+				0.0,
+				0.30901699437494745
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.2566370614359172
+			},
+			"name": "A14",
+			"origin": [
+				4.95,
+				8.65,
+				-33.2
+			],
+			"parent": "AA",
+			"path": "AA/A14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				0.30901699437494745,
+				0.0,
+				-0.9510565162951535,
+				0.0,
+				1.0,
+				0.0,
+				0.9510565162951535,
+				0.0,
+				0.30901699437494745
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.2566370614359172
+			},
+			"name": "A15",
+			"origin": [
+				-4.95,
+				8.65,
+				-33.2
+			],
+			"parent": "AA",
+			"path": "AA/A15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "new_orleans_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Guns",
 			"visible": true
 		},
 		{
@@ -1690,24 +1536,24 @@
 		},
 		{
 			"basis": [
-				0.9887710779360422,
+				0.9983358167892457,
 				0.0,
-				-0.14943813247359922,
+				-0.0576679886570502,
 				0.0,
 				1.0,
 				0.0,
-				0.14943813247359922,
+				0.0576679886570502,
 				0.0,
-				0.9887710779360422
+				0.9983358167892457
 			],
 			"meta": {
 				"plane": "os2u"
 			},
 			"name": "P0",
 			"origin": [
-				-5.9971791577528375,
-				11.745,
-				10.274427758615193
+				7.257521327736492,
+				11.05,
+				19.200006552314736
 			],
 			"parent": "Planes",
 			"path": "Planes/P0",
@@ -1787,24 +1633,24 @@
 		},
 		{
 			"basis": [
-				0.9887710779360422,
+				0.9983358167892457,
 				0.0,
-				0.14943813247359922,
+				0.0576679886570502,
 				0.0,
 				1.0,
 				0.0,
-				-0.14943813247359922,
+				-0.0576679886570502,
 				0.0,
-				0.9887710779360422
+				0.9983358167892457
 			],
 			"meta": {
 				"plane": "os2u"
 			},
 			"name": "P1",
 			"origin": [
-				5.9971791577528375,
-				11.745,
-				10.274427758615193
+				-7.257521327736492,
+				11.05,
+				19.200006552314736
 			],
 			"parent": "Planes",
 			"path": "Planes/P1",

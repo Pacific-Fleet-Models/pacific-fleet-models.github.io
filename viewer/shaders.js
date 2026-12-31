@@ -354,12 +354,12 @@ void paint(vec3 GP, vec3 GN, inout vec3 col, inout float r, inout float metal, i
   float ytop = edgeY > 1.0 ? edgeY - 0.25 - 0.2 * sh3 : BootHigh + (2.5 + 9.0 * sh3) * scale;
   float slen = max(ytop - BootHigh, 0.5) * (0.30 + 0.70 * sh4 * sh4);
   float sdown = sat((ytop - y) / max(slen, 0.1));
-  float swide = (0.10 + 0.30 * sh2 * sh2) * (0.6 + 0.9 * sdown) * mix(scale, 1.0, 0.4);
-  float swob = 0.12 * sin(y * 1.7 + sh1 * 6.28) + 0.06 * sin(y * 4.1 + sh2 * 6.28);
-  float stain = (1.0 - smoothstep(swide * 0.35, swide, abs(along - (scol + 0.25 + 0.5 * sh1) * 4.5 + swob)))
+  float swide = (0.20 + 0.34 * sh2 * sh2) * (0.6 + 0.9 * sdown) * mix(scale, 1.0, 0.4);
+  float swob = 0.03 * sin(y * 0.9 + sh1 * 6.28);                    // water runs straight: a wobble reads as a crack
+  float stain = (1.0 - smoothstep(0.0, swide, abs(along - (scol + 0.25 + 0.5 * sh1) * 4.5 + swob)))
     * (1.0 - smoothstep(ytop - 0.12, ytop + 0.05, y)) * (1.0 - smoothstep(0.55, 1.0, sdown)) * (1.0 - 0.55 * sdown) * step(sh5, 0.7)
     * (0.35 + 0.65 * n1(vec3(along * 11.0, y * 0.5, hside) + hseed, 11.0)) * sideFace;
-  vec3 stainc = mix(col * 0.42, col * 0.45 + vec3(0.075, 0.036, 0.016) * (wood ? 0.2 : pale), hash(sc + 11.3));
+  vec3 stainc = mix(col * 0.68, col * 0.45 + vec3(0.075, 0.036, 0.016) * (wood ? 0.2 : pale), hash(sc + 11.3));
   col = mix(col, stainc, sat(stain * hg));
   r = mix(r, r * 0.9 + 0.08, stain * hg);
   // Rust under the hawse pipes, from the anchor and its chain.

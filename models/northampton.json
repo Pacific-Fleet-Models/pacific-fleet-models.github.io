@@ -1,11 +1,11 @@
 {
 	"aabb": [
-		-10.1721315165281,
-		-6.832517684574564,
-		-91.45,
-		20.3442630330562,
-		56.33016474339809,
-		183.24103145016926
+		-10.387,
+		-6.55,
+		-91.48,
+		20.774,
+		52.63999999999999,
+		182.995
 	],
 	"catalog": "cruiser_models",
 	"id": "northampton",
@@ -92,14 +92,14 @@
 			"meta": {
 				"aft": false,
 				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
+				"barrel_r": 0.1218,
 				"barrels": 3
 			},
 			"name": "T0",
 			"origin": [
 				0.0,
-				8.315555555555555,
-				-49.565900000000006
+				9.12,
+				-54.6
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T0",
@@ -144,8 +144,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-2.008640183740627
+				1.65,
+				-1.0
 			],
 			"parent": "Turrets/T0",
 			"path": "Turrets/T0/Guns",
@@ -166,14 +166,14 @@
 			"meta": {
 				"aft": false,
 				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
+				"barrel_r": 0.1218,
 				"barrels": 3
 			},
 			"name": "T1",
 			"origin": [
 				0.0,
-				11.197777777777777,
-				-40.6038
+				11.92,
+				-39.550000000000004
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T1",
@@ -218,8 +218,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.35,
-				-2.008640183740627
+				1.65,
+				-1.0
 			],
 			"parent": "Turrets/T1",
 			"path": "Turrets/T1/Guns",
@@ -238,16 +238,16 @@
 				1.0
 			],
 			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
+				"aft": true,
+				"barrel_len": 9.3562,
+				"barrel_r": 0.1218,
+				"barrels": 3
 			},
 			"name": "T2",
 			"origin": [
-				-7.8,
-				7.863529411764706,
-				-17.047999999999995
+				0.0,
+				5.82,
+				63.79999999999999
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T2",
@@ -291,604 +291,12 @@
 			"mesh": "northampton_turret1_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.68,
-				0.0
+				-1.2246467991473532e-16,
+				1.65,
+				1.0
 			],
 			"parent": "Turrets/T2",
 			"path": "Turrets/T2/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T3",
-			"origin": [
-				7.8,
-				7.863529411764706,
-				-17.047999999999995
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T3",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T3",
-			"path": "Turrets/T3/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T3",
-			"path": "Turrets/T3/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T4",
-			"origin": [
-				-7.8,
-				7.863529411764706,
-				-13.024199999999992
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T4",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T4",
-			"path": "Turrets/T4/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T4",
-			"path": "Turrets/T4/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T5",
-			"origin": [
-				7.8,
-				7.863529411764706,
-				-13.024199999999992
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T5",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T5",
-			"path": "Turrets/T5/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T5",
-			"path": "Turrets/T5/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T6",
-			"origin": [
-				-4.4,
-				14.463529411764705,
-				7.460999999999988
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T6",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T6",
-			"path": "Turrets/T6/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T6",
-			"path": "Turrets/T6/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": false,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T7",
-			"origin": [
-				4.4,
-				14.463529411764705,
-				7.460999999999988
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T7",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T7",
-			"path": "Turrets/T7/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret1_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T7",
-			"path": "Turrets/T7/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": true,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T8",
-			"origin": [
-				-4.4,
-				14.463529411764705,
-				21.071399999999997
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T8",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret2_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T8",
-			"path": "Turrets/T8/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T8",
-			"path": "Turrets/T8/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": true,
-				"barrel_len": 2.888,
-				"barrel_r": 0.0762,
-				"barrels": 1
-			},
-			"name": "T9",
-			"origin": [
-				4.4,
-				14.463529411764705,
-				21.071399999999997
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T9",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret2_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T9",
-			"path": "Turrets/T9/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret2_guns",
-			"name": "Guns",
-			"origin": [
-				0.0,
-				1.68,
-				0.0
-			],
-			"parent": "Turrets/T9",
-			"path": "Turrets/T9/Guns",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"meta": {
-				"aft": true,
-				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
-				"barrels": 3
-			},
-			"name": "T10",
-			"origin": [
-				0.0,
-				5.285555555555556,
-				63.2834
-			],
-			"parent": "Turrets",
-			"path": "Turrets/T10",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret3_house",
-			"name": "House",
-			"origin": [
-				0.0,
-				0.0,
-				0.0
-			],
-			"parent": "Turrets/T10",
-			"path": "Turrets/T10/House",
-			"visible": true
-		},
-		{
-			"basis": [
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
-			],
-			"mesh": "northampton_turret3_guns",
-			"name": "Guns",
-			"origin": [
-				-2.4598747716567103e-16,
-				1.35,
-				2.008640183740627
-			],
-			"parent": "Turrets/T10",
-			"path": "Turrets/T10/Guns",
 			"visible": true
 		},
 		{
@@ -915,26 +323,26 @@
 		},
 		{
 			"basis": [
+				0.24868988716485496,
+				0.0,
+				0.9685831611286311,
+				0.0,
 				1.0,
 				0.0,
-				-0.0,
+				-0.9685831611286311,
 				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
+				0.24868988716485496
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "1.1in",
-				"yaw": 0.0
+				"yaw": -1.319468914507713
 			},
 			"name": "A0",
 			"origin": [
-				-7.4,
-				13.51764705882353,
-				-21.948
+				7.15,
+				11.299999999999999,
+				-23.25
 			],
 			"parent": "AA",
 			"path": "AA/A0",
@@ -988,26 +396,26 @@
 		},
 		{
 			"basis": [
+				0.24868988716485496,
+				0.0,
+				-0.9685831611286311,
+				0.0,
 				1.0,
 				0.0,
-				-0.0,
+				0.9685831611286311,
 				0.0,
-				1.0,
-				0.0,
-				0.0,
-				0.0,
-				1.0
+				0.24868988716485496
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "1.1in",
-				"yaw": 0.0
+				"yaw": 1.319468914507713
 			},
 			"name": "A1",
 			"origin": [
-				7.4,
-				13.51764705882353,
-				-21.948
+				-7.15,
+				11.299999999999999,
+				-23.25
 			],
 			"parent": "AA",
 			"path": "AA/A1",
@@ -1061,26 +469,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				-0.24868988716485463,
 				0.0,
-				-1.0,
-				0.0,
-				1.0,
+				0.9685831611286312,
 				0.0,
 				1.0,
 				0.0,
-				6.123233995736766e-17
+				-0.9685831611286312,
+				0.0,
+				-0.24868988716485463
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"kind": "1.1in",
+				"yaw": -1.82212373908208
 			},
 			"name": "A2",
 			"origin": [
-				-5.4,
-				10.850000000000001,
-				-18.460249999999995
+				6.95,
+				9.63,
+				26.0
 			],
 			"parent": "AA",
 			"path": "AA/A2",
@@ -1098,7 +506,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "northampton_aa1_mount",
+			"mesh": "northampton_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1121,11 +529,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "northampton_aa1_guns",
+			"mesh": "northampton_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A2",
@@ -1134,26 +542,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				-0.24868988716485463,
+				0.0,
+				-0.9685831611286312,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
+				0.9685831611286312,
 				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
+				-0.24868988716485463
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"kind": "1.1in",
+				"yaw": 1.82212373908208
 			},
 			"name": "A3",
 			"origin": [
-				5.4,
-				10.850000000000001,
-				-18.460249999999995
+				-6.95,
+				9.63,
+				26.0
 			],
 			"parent": "AA",
 			"path": "AA/A3",
@@ -1171,7 +579,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "northampton_aa1_mount",
+			"mesh": "northampton_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1194,11 +602,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "northampton_aa1_guns",
+			"mesh": "northampton_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A3",
@@ -1207,26 +615,26 @@
 		},
 		{
 			"basis": [
-				-1.0,
+				0.4539904997395468,
 				0.0,
-				-1.2246467991473532e-16,
+				0.8910065241883678,
 				0.0,
 				1.0,
 				0.0,
-				1.2246467991473532e-16,
+				-0.8910065241883678,
 				0.0,
-				-1.0
+				0.4539904997395468
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "1.1in",
-				"yaw": 3.141592653589793
+				"kind": "20mm",
+				"yaw": -1.0995574287564276
 			},
 			"name": "A4",
 			"origin": [
-				-3.6,
-				9.15,
-				38.40899999999999
+				5.08,
+				11.299999999999999,
+				-31.55
 			],
 			"parent": "AA",
 			"path": "AA/A4",
@@ -1244,7 +652,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "northampton_aa0_mount",
+			"mesh": "northampton_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1267,11 +675,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "northampton_aa0_guns",
+			"mesh": "northampton_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.2,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A4",
@@ -1280,26 +688,26 @@
 		},
 		{
 			"basis": [
-				-1.0,
+				0.5877852522924731,
 				0.0,
-				-1.2246467991473532e-16,
+				0.8090169943749475,
 				0.0,
 				1.0,
 				0.0,
-				1.2246467991473532e-16,
+				-0.8090169943749475,
 				0.0,
-				-1.0
+				0.5877852522924731
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "1.1in",
-				"yaw": 3.141592653589793
+				"kind": "20mm",
+				"yaw": -0.9424777960769379
 			},
 			"name": "A5",
 			"origin": [
-				3.6,
-				9.15,
-				38.40899999999999
+				5.35,
+				8.3004640084,
+				-44.9
 			],
 			"parent": "AA",
 			"path": "AA/A5",
@@ -1317,7 +725,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "northampton_aa0_mount",
+			"mesh": "northampton_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1340,11 +748,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "northampton_aa0_guns",
+			"mesh": "northampton_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.2,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A5",
@@ -1353,26 +761,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				0.4539904997395468,
 				0.0,
-				-1.0,
-				0.0,
-				1.0,
+				-0.8910065241883678,
 				0.0,
 				1.0,
 				0.0,
-				6.123233995736766e-17
+				0.8910065241883678,
+				0.0,
+				0.4539904997395468
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"yaw": 1.0995574287564276
 			},
 			"name": "A6",
 			"origin": [
-				-4.4,
-				8.35,
-				46.8224
+				-5.08,
+				11.299999999999999,
+				-31.55
 			],
 			"parent": "AA",
 			"path": "AA/A6",
@@ -1426,26 +834,26 @@
 		},
 		{
 			"basis": [
-				6.123233995736766e-17,
+				0.5877852522924731,
+				0.0,
+				-0.8090169943749475,
 				0.0,
 				1.0,
 				0.0,
-				1.0,
+				0.8090169943749475,
 				0.0,
-				-1.0,
-				0.0,
-				6.123233995736766e-17
+				0.5877852522924731
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "20mm",
-				"yaw": -1.5707963267948966
+				"yaw": 0.9424777960769379
 			},
 			"name": "A7",
 			"origin": [
-				4.4,
-				8.35,
-				46.8224
+				-5.35,
+				8.3004640084,
+				-44.9
 			],
 			"parent": "AA",
 			"path": "AA/A7",
@@ -1499,6 +907,590 @@
 		},
 		{
 			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A8",
+			"origin": [
+				4.2,
+				16.7,
+				-24.55
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A9",
+			"origin": [
+				-4.2,
+				16.7,
+				-24.55
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A10",
+			"origin": [
+				2.36,
+				10.4,
+				54.5
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.24868988716485463,
+				0.0,
+				0.9685831611286312,
+				0.0,
+				1.0,
+				0.0,
+				-0.9685831611286312,
+				0.0,
+				-0.24868988716485463
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.82212373908208
+			},
+			"name": "A11",
+			"origin": [
+				1.62,
+				10.4,
+				57.0
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A12",
+			"origin": [
+				-2.36,
+				10.4,
+				54.5
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.24868988716485463,
+				0.0,
+				-0.9685831611286312,
+				0.0,
+				1.0,
+				0.0,
+				0.9685831611286312,
+				0.0,
+				-0.24868988716485463
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.82212373908208
+			},
+			"name": "A13",
+			"origin": [
+				-1.62,
+				10.4,
+				57.0
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.6374239897486897,
+				0.0,
+				0.7705132427757893,
+				0.0,
+				1.0,
+				0.0,
+				-0.7705132427757893,
+				0.0,
+				-0.6374239897486897
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -2.261946710584651
+			},
+			"name": "A14",
+			"origin": [
+				2.35,
+				5.519246883933028,
+				82.3
+			],
+			"parent": "AA",
+			"path": "AA/A14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				-0.6374239897486897,
+				0.0,
+				-0.7705132427757893,
+				0.0,
+				1.0,
+				0.0,
+				0.7705132427757893,
+				0.0,
+				-0.6374239897486897
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 2.261946710584651
+			},
+			"name": "A15",
+			"origin": [
+				-2.35,
+				5.519246883933028,
+				82.3
+			],
+			"parent": "AA",
+			"path": "AA/A15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "northampton_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
 				1.0,
 				0.0,
 				0.0,
@@ -1544,24 +1536,24 @@
 		},
 		{
 			"basis": [
-				0.9950041652780258,
+				0.9998000066665778,
 				0.0,
-				-0.09983341664682815,
+				-0.01999866669333308,
 				0.0,
 				1.0,
 				0.0,
-				0.09983341664682815,
+				0.01999866669333308,
 				0.0,
-				0.9950041652780258
+				0.9998000066665778
 			],
 			"meta": {
 				"plane": "os2u"
 			},
 			"name": "P0",
 			"origin": [
-				-5.872524654518125,
-				12.588529411764705,
-				-7.28865632815373
+				7.491987842918214,
+				11.55,
+				-4.19999975682594
 			],
 			"parent": "Planes",
 			"path": "Planes/P0",
@@ -1641,24 +1633,24 @@
 		},
 		{
 			"basis": [
-				0.9950041652780258,
+				0.9998000066665778,
 				0.0,
-				0.09983341664682815,
+				0.01999866669333308,
 				0.0,
 				1.0,
 				0.0,
-				-0.09983341664682815,
+				-0.01999866669333308,
 				0.0,
-				0.9950041652780258
+				0.9998000066665778
 			],
 			"meta": {
 				"plane": "os2u"
 			},
 			"name": "P1",
 			"origin": [
-				5.872524654518125,
-				12.588529411764705,
-				-7.28865632815373
+				-7.491987842918214,
+				11.55,
+				-4.19999975682594
 			],
 			"parent": "Planes",
 			"path": "Planes/P1",

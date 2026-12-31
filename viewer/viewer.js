@@ -226,6 +226,8 @@ const palette = new Map(), palRows = [];
 let palDirty = true;
 function slot(name, c) {
   if (palette.has(name)) return palette.get(name);
+  const hex = /_([0-9A-F]{6})$/i.exec(name);                                  // the tank and submarine kits write every base colour as white: the name has the true one,
+  if (hex && c[0] + c[1] + c[2] > 2.999) c = [0, 2, 4].map(i => linear(parseInt(hex[1].slice(i, i + 2), 16) / 255));     // and the first model aboard sets it for all
   let kind = (/^PF_([a-z]+)_/.exec(name) || [0, "paint"])[1];
   const lum = 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
   if (kind === "linoleum") kind = "lino";
@@ -438,7 +440,9 @@ function makeRoom() {          // the models looked at longest ago leave the gra
 const on = { gear: true, stores: true };
 const off = new Set();         // paths the page has taken out of the picture
 const isOff = p => { for (const q of off) if (p === q || p.startsWith(q + "/")) return true; return false; };
-function hiddenPart(p) { return isOff(p) || (!on.gear && /^(GearDown|Cradle)(\/|$)/.test(p)) || (!on.stores && /^(Stores|Torpedo|Ohka)(\/|$)/.test(p)); }
+const STORES = /(^|\/)(Stores[LR]?|Torpedo|Ohka)(\/|$)/;      // under a folding wing too: WingL/StoresL
+// GearUp: the wheels and doors as they lie in flight. It stands for GearDown when the wheels are up.
+function hiddenPart(p) { return isOff(p) || (on.gear ? /^GearUp(\/|$)/ : /^(GearDown|Cradle)(\/|$)/).test(p) || (!on.stores && STORES.test(p)); }
 function placeParts(m) {       // walks the tree: every part's matrix, then the table of places for each mesh
   const world = { "": [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0] };
   const get = n => {
@@ -1008,7 +1012,7 @@ function buttons() {
   $("water").hidden = f.air;
   $("gear").hidden = !(p.has("GearDown") || p.has("Cradle"));
   $("gear").textContent = p.has("Cradle") ? "Cradle" : "Wheels";
-  $("stores").hidden = !(p.has("Stores") || p.has("Torpedo") || p.has("Ohka"));
+  $("stores").hidden = ![...p].some(q => STORES.test(q));
   $("stores").textContent = p.has("Ohka") ? "Ohka" : p.has("Torpedo") && !p.has("Stores") ? "Torpedo" : "Stores";
   $("props").hidden = !f.air || !current.nodes.some(n => /^Prop\d*$/.test(n.path) || /^Prop\d*$/.test(n.parent));
   document.querySelector("[data-cam=q]").textContent = f.air ? "Nose quarter" : "Bow quarter";

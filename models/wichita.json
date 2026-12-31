@@ -1,11 +1,11 @@
 {
 	"aabb": [
-		-9.697175624971509,
-		-7.694150351030614,
-		-92.7,
-		19.394351249943018,
-		47.43415035103061,
-		185.72853145016927
+		-10.025,
+		-6.950000000000001,
+		-92.74,
+		20.05,
+		43.540000000000006,
+		185.8851056516295
 	],
 	"catalog": "cruiser_models",
 	"id": "wichita",
@@ -91,15 +91,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
+				"barrel_len": 8.95,
+				"barrel_r": 0.1218,
 				"barrels": 3
 			},
 			"name": "T0",
 			"origin": [
 				0.0,
-				8.219999999999999,
-				-47.277
+				7.62,
+				-51.20000000000001
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T0",
@@ -144,8 +144,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.5,
-				-2.1339745962155616
+				1.42,
+				-1.55
 			],
 			"parent": "Turrets/T0",
 			"path": "Turrets/T0/Guns",
@@ -165,15 +165,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
+				"barrel_len": 8.95,
+				"barrel_r": 0.1218,
 				"barrels": 3
 			},
 			"name": "T1",
 			"origin": [
 				0.0,
-				11.376,
-				-35.967600000000004
+				10.65,
+				-38.9
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T1",
@@ -191,7 +191,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret0_house",
+			"mesh": "wichita_turret1_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -214,12 +214,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret0_guns",
+			"mesh": "wichita_turret1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.5,
-				-2.1339745962155616
+				1.42,
+				-1.55
 			],
 			"parent": "Turrets/T1",
 			"path": "Turrets/T1/Guns",
@@ -239,15 +239,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.544,
-				"barrel_r": 0.13,
+				"barrel_len": 4.458,
+				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T2",
 			"origin": [
-				-6.6,
-				10.428571428571427,
-				-10.197
+				-7.1,
+				9.049999999999999,
+				-17.0
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T2",
@@ -265,7 +265,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret1_house",
+			"mesh": "wichita_turret2_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -288,12 +288,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret1_guns",
+			"mesh": "wichita_turret2_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.37,
-				0.0
+				1.603,
+				-0.1
 			],
 			"parent": "Turrets/T2",
 			"path": "Turrets/T2/Guns",
@@ -312,16 +312,16 @@
 				1.0
 			],
 			"meta": {
-				"aft": true,
-				"barrel_len": 4.544,
-				"barrel_r": 0.13,
+				"aft": false,
+				"barrel_len": 4.458,
+				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T3",
 			"origin": [
-				-6.6,
-				10.428571428571427,
-				18.539999999999996
+				0.0,
+				12.22,
+				-27.799999999999994
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T3",
@@ -366,8 +366,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.37,
-				0.0
+				1.603,
+				-0.1
 			],
 			"parent": "Turrets/T3",
 			"path": "Turrets/T3/Guns",
@@ -387,15 +387,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T4",
 			"origin": [
-				-7.5,
-				7.428571428571428,
-				-7.230599999999996
+				-7.35,
+				6.409999999999999,
+				10.400000000000011
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T4",
@@ -440,8 +440,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.37,
-				0.0
+				1.867,
+				0.04
 			],
 			"parent": "Turrets/T4",
 			"path": "Turrets/T4/Guns",
@@ -461,15 +461,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T5",
 			"origin": [
-				-7.5,
-				7.428571428571428,
-				12.050999999999991
+				-7.35,
+				6.409999999999999,
+				25.4
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T5",
@@ -513,9 +513,9 @@
 			"mesh": "wichita_turret4_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.37,
-				0.0
+				4.898587196589413e-18,
+				1.867,
+				-0.04
 			],
 			"parent": "Turrets/T5",
 			"path": "Turrets/T5/Guns",
@@ -535,15 +535,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.544,
-				"barrel_r": 0.13,
+				"barrel_len": 4.458,
+				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T6",
 			"origin": [
-				6.6,
-				10.428571428571427,
-				-10.197
+				7.1,
+				9.049999999999999,
+				-17.0
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T6",
@@ -561,7 +561,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret1_house",
+			"mesh": "wichita_turret2_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -584,12 +584,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret1_guns",
+			"mesh": "wichita_turret2_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.37,
-				0.0
+				1.603,
+				-0.1
 			],
 			"parent": "Turrets/T6",
 			"path": "Turrets/T6/Guns",
@@ -609,15 +609,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.544,
-				"barrel_r": 0.13,
+				"barrel_len": 4.458,
+				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T7",
 			"origin": [
-				6.6,
-				10.428571428571427,
-				18.539999999999996
+				0.0,
+				9.549999999999999,
+				40.99999999999999
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T7",
@@ -635,7 +635,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret2_house",
+			"mesh": "wichita_turret5_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -658,12 +658,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret2_guns",
+			"mesh": "wichita_turret5_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.37,
-				0.0
+				-1.2246467991473533e-17,
+				1.603,
+				0.1
 			],
 			"parent": "Turrets/T7",
 			"path": "Turrets/T7/Guns",
@@ -683,15 +683,15 @@
 			],
 			"meta": {
 				"aft": false,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T8",
 			"origin": [
-				7.5,
-				7.428571428571428,
-				-7.230599999999996
+				7.35,
+				6.409999999999999,
+				10.400000000000011
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T8",
@@ -736,8 +736,8 @@
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.37,
-				0.0
+				1.867,
+				0.04
 			],
 			"parent": "Turrets/T8",
 			"path": "Turrets/T8/Guns",
@@ -757,15 +757,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 4.544,
+				"barrel_len": 4.61,
 				"barrel_r": 0.0762,
 				"barrels": 1
 			},
 			"name": "T9",
 			"origin": [
-				7.5,
-				7.428571428571428,
-				12.050999999999991
+				7.35,
+				6.409999999999999,
+				25.4
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T9",
@@ -809,9 +809,9 @@
 			"mesh": "wichita_turret4_guns",
 			"name": "Guns",
 			"origin": [
-				0.0,
-				1.37,
-				0.0
+				4.898587196589413e-18,
+				1.867,
+				-0.04
 			],
 			"parent": "Turrets/T9",
 			"path": "Turrets/T9/Guns",
@@ -831,15 +831,15 @@
 			],
 			"meta": {
 				"aft": true,
-				"barrel_len": 9.3562,
-				"barrel_r": 0.2,
+				"barrel_len": 8.95,
+				"barrel_r": 0.1218,
 				"barrels": 3
 			},
 			"name": "T10",
 			"origin": [
 				0.0,
-				10.53142857142857,
-				42.2712
+				7.72,
+				51.70000000000002
 			],
 			"parent": "Turrets",
 			"path": "Turrets/T10",
@@ -857,7 +857,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret5_house",
+			"mesh": "wichita_turret6_house",
 			"name": "House",
 			"origin": [
 				0.0,
@@ -880,12 +880,12 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_turret5_guns",
+			"mesh": "wichita_turret6_guns",
 			"name": "Guns",
 			"origin": [
-				-2.613365158717153e-16,
-				1.5,
-				2.1339745962155616
+				-1.8982025386783975e-16,
+				1.42,
+				1.55
 			],
 			"parent": "Turrets/T10",
 			"path": "Turrets/T10/Guns",
@@ -915,26 +915,26 @@
 		},
 		{
 			"basis": [
-				1.0,
-				0.0,
-				-0.0,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
+				1.0,
 				0.0,
+				-1.0,
 				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "1.1in",
-				"yaw": 0.0
+				"yaw": -1.5707963267948966
 			},
 			"name": "A0",
 			"origin": [
-				-7.3,
-				13.059999999999999,
-				-19.467
+				6.45,
+				7.300000000000001,
+				-3.6
 			],
 			"parent": "AA",
 			"path": "AA/A0",
@@ -988,26 +988,26 @@
 		},
 		{
 			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
 				1.0,
 				0.0,
-				-0.0,
-				0.0,
 				1.0,
 				0.0,
-				0.0,
-				0.0,
-				1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
 				"kind": "1.1in",
-				"yaw": 0.0
+				"yaw": 1.5707963267948966
 			},
 			"name": "A1",
 			"origin": [
-				7.3,
-				13.059999999999999,
-				-19.467
+				-6.45,
+				7.300000000000001,
+				-3.6
 			],
 			"parent": "AA",
 			"path": "AA/A1",
@@ -1063,24 +1063,24 @@
 			"basis": [
 				6.123233995736766e-17,
 				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
 				-1.0,
-				0.0,
-				1.0,
-				0.0,
-				1.0,
 				0.0,
 				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
-				"yaw": 1.5707963267948966
+				"kind": "1.1in",
+				"yaw": -1.5707963267948966
 			},
 			"name": "A2",
 			"origin": [
-				-5.4,
-				10.450000000000001,
-				2.085749999999997
+				4.55,
+				11.93,
+				34.8
 			],
 			"parent": "AA",
 			"path": "AA/A2",
@@ -1098,7 +1098,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_aa1_mount",
+			"mesh": "wichita_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1121,11 +1121,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_aa1_guns",
+			"mesh": "wichita_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A2",
@@ -1146,14 +1146,14 @@
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "20mm",
+				"kind": "1.1in",
 				"yaw": 1.5707963267948966
 			},
 			"name": "A3",
 			"origin": [
-				-5.4,
-				10.450000000000001,
-				6.257250000000011
+				-4.55,
+				11.93,
+				34.8
 			],
 			"parent": "AA",
 			"path": "AA/A3",
@@ -1171,7 +1171,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_aa1_mount",
+			"mesh": "wichita_aa0_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1194,11 +1194,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_aa1_guns",
+			"mesh": "wichita_aa0_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.45,
+				1.2,
 				0.0
 			],
 			"parent": "AA/A3",
@@ -1224,9 +1224,9 @@
 			},
 			"name": "A4",
 			"origin": [
-				5.4,
-				10.450000000000001,
-				2.085749999999997
+				4.95,
+				11.85,
+				31.0
 			],
 			"parent": "AA",
 			"path": "AA/A4",
@@ -1297,9 +1297,9 @@
 			},
 			"name": "A5",
 			"origin": [
-				5.4,
-				10.450000000000001,
-				6.257250000000011
+				4.72,
+				8.950000000000001,
+				38.55
 			],
 			"parent": "AA",
 			"path": "AA/A5",
@@ -1353,26 +1353,26 @@
 		},
 		{
 			"basis": [
-				-1.0,
-				0.0,
-				-1.2246467991473532e-16,
+				6.123233995736766e-17,
 				0.0,
 				1.0,
 				0.0,
-				1.2246467991473532e-16,
+				1.0,
 				0.0,
-				-1.0
+				-1.0,
+				0.0,
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "1.1in",
-				"yaw": 3.141592653589793
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
 			},
 			"name": "A6",
 			"origin": [
-				-3.2,
-				11.015714285714285,
-				31.332600000000006
+				4.72,
+				8.950000000000001,
+				41.05
 			],
 			"parent": "AA",
 			"path": "AA/A6",
@@ -1390,7 +1390,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_aa0_mount",
+			"mesh": "wichita_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1413,11 +1413,11 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_aa0_guns",
+			"mesh": "wichita_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.2,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A6",
@@ -1426,26 +1426,26 @@
 		},
 		{
 			"basis": [
-				-1.0,
+				6.123233995736766e-17,
 				0.0,
-				-1.2246467991473532e-16,
+				-1.0,
 				0.0,
 				1.0,
 				0.0,
-				1.2246467991473532e-16,
+				1.0,
 				0.0,
-				-1.0
+				6.123233995736766e-17
 			],
 			"meta": {
 				"elev": 0.0,
-				"kind": "1.1in",
-				"yaw": 3.141592653589793
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
 			},
 			"name": "A7",
 			"origin": [
-				3.2,
-				11.015714285714285,
-				31.332600000000006
+				-4.95,
+				11.85,
+				31.0
 			],
 			"parent": "AA",
 			"path": "AA/A7",
@@ -1463,7 +1463,7 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_aa0_mount",
+			"mesh": "wichita_aa1_mount",
 			"name": "Mount",
 			"origin": [
 				0.0,
@@ -1486,15 +1486,599 @@
 				0.0,
 				1.0
 			],
-			"mesh": "wichita_aa0_guns",
+			"mesh": "wichita_aa1_guns",
 			"name": "Guns",
 			"origin": [
 				0.0,
-				1.2,
+				1.45,
 				0.0
 			],
 			"parent": "AA/A7",
 			"path": "AA/A7/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A8",
+			"origin": [
+				-4.72,
+				8.950000000000001,
+				38.55
+			],
+			"parent": "AA",
+			"path": "AA/A8",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A8",
+			"path": "AA/A8/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A9",
+			"origin": [
+				-4.72,
+				8.950000000000001,
+				41.05
+			],
+			"parent": "AA",
+			"path": "AA/A9",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A9",
+			"path": "AA/A9/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A10",
+			"origin": [
+				5.75,
+				6.3500000000000005,
+				-32.75
+			],
+			"parent": "AA",
+			"path": "AA/A10",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A10",
+			"path": "AA/A10/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A11",
+			"origin": [
+				5.6,
+				6.3500000000000005,
+				-35.7
+			],
+			"parent": "AA",
+			"path": "AA/A11",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A11",
+			"path": "AA/A11/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A12",
+			"origin": [
+				-5.75,
+				6.3500000000000005,
+				-32.75
+			],
+			"parent": "AA",
+			"path": "AA/A12",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A12",
+			"path": "AA/A12/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A13",
+			"origin": [
+				-5.6,
+				6.3500000000000005,
+				-35.7
+			],
+			"parent": "AA",
+			"path": "AA/A13",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A13",
+			"path": "AA/A13/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				-1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": -1.5707963267948966
+			},
+			"name": "A14",
+			"origin": [
+				4.75,
+				7.452829823715006,
+				88.1
+			],
+			"parent": "AA",
+			"path": "AA/A14",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A14",
+			"path": "AA/A14/Guns",
+			"visible": true
+		},
+		{
+			"basis": [
+				6.123233995736766e-17,
+				0.0,
+				-1.0,
+				0.0,
+				1.0,
+				0.0,
+				1.0,
+				0.0,
+				6.123233995736766e-17
+			],
+			"meta": {
+				"elev": 0.0,
+				"kind": "20mm",
+				"yaw": 1.5707963267948966
+			},
+			"name": "A15",
+			"origin": [
+				-4.75,
+				7.452829823715006,
+				88.1
+			],
+			"parent": "AA",
+			"path": "AA/A15",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_mount",
+			"name": "Mount",
+			"origin": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Mount",
+			"visible": true
+		},
+		{
+			"basis": [
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0,
+				0.0,
+				0.0,
+				0.0,
+				1.0
+			],
+			"mesh": "wichita_aa1_guns",
+			"name": "Guns",
+			"origin": [
+				0.0,
+				1.45,
+				0.0
+			],
+			"parent": "AA/A15",
+			"path": "AA/A15/Guns",
 			"visible": true
 		},
 		{
@@ -1544,24 +2128,24 @@
 		},
 		{
 			"basis": [
-				0.9663899781345132,
+				0.9999280008639958,
 				0.0,
-				-0.2570805518921551,
+				0.011999712002073594,
 				0.0,
 				1.0,
 				0.0,
-				0.2570805518921551,
+				-0.011999712002073594,
 				0.0,
-				0.9663899781345132
+				0.9999280008639958
 			],
 			"meta": {
 				"plane": "os2u"
 			},
 			"name": "P0",
 			"origin": [
-				-5.844851042893603,
-				8.721,
-				66.17394426861433
+				6.4356011000649485,
+				9.065264949597399,
+				74.50000001320142
 			],
 			"parent": "Planes",
 			"path": "Planes/P0",
@@ -1641,24 +2225,24 @@
 		},
 		{
 			"basis": [
-				0.9663899781345132,
+				0.9999280008639958,
 				0.0,
-				0.2570805518921551,
+				-0.011999712002073594,
 				0.0,
 				1.0,
 				0.0,
-				-0.2570805518921551,
+				0.011999712002073594,
 				0.0,
-				0.9663899781345132
+				0.9999280008639958
 			],
 			"meta": {
 				"plane": "os2u"
 			},
 			"name": "P1",
 			"origin": [
-				5.844851042893603,
-				8.721,
-				66.17394426861433
+				-6.4356011000649485,
+				9.065264949597399,
+				74.50000001320142
 			],
 			"parent": "Planes",
 			"path": "Planes/P1",
